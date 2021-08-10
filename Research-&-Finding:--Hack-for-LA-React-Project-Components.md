@@ -138,4 +138,4 @@ The projects have in-house components such as header and footer, made with UI co
 
 Current projects use UI component libraries, we do not need to reinvent the wheel by creating in-house UI component kit.
 
-Dev's Next steps: try various documentation tools with one in-house button component. 
+**Dev's Next steps: try various documentation tools with one in-house button component.** 
