@@ -123,7 +123,9 @@ Lucky Parking creates in-house components
 
 2. Uses SASS for all their styling
 
-## Finding Summary
+## Conclusion: 
+
+
  
 ### After we answer the previous questions, our next step is figuring out what would be the starter components for the design system repo. 
 
@@ -131,7 +133,7 @@ Lucky Parking creates in-house components
 2. Should we reinvent the wheel?
 3. What is our next step in making a design system MVP?
 
-### Conclusion: 
+### Research Finding Summary
 The projects have in-house components such as header and footer, made with UI component library’s components, ie. button, input, container, typography, etc... 
 
 Current projects use UI component libraries, we do not need to reinvent the wheel by creating in-house UI component kit.
