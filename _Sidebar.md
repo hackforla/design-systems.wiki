@@ -19,7 +19,7 @@
 
 <br>
 
-+ **Put your link here**
++ **[Contributing to the Design Systems Repository](Product-Manager-Contributing-Guide)**
 
 </details>
 
