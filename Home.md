@@ -7,7 +7,7 @@
 * [Stage 1 Research and Findings - Hack for LA React Project Components](https://github.com/hackforla/design-systems/wiki/Research-&-Finding:--Hack-for-LA-React-Project-Components)
 
 ## PMs' Guide:
-* Put your link here
+* [Contributing to the Design Systems Repository](Product-Manager-Contributing-Guide)
 
 ## UI Designers' Guide
 
