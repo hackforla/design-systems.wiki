@@ -133,9 +133,10 @@ Lucky Parking creates in-house components
 2. Should we reinvent the wheel?
 3. What is our next step in making a design system MVP?
 
-### Research Finding Summary
-The projects have in-house components such as header and footer, made with UI component library’s components, ie. button, input, container, typography, etc... 
+### Component Research Findings Summary 
 
-Current projects use UI component libraries, we do not need to reinvent the wheel by creating in-house UI component kit.
+Current Hack for LA React projects use UI component libraries, such as Material-UI and Semantic-UI, to build their in-house components.
 
-**Dev's Next steps: try various documentation tools with one in-house button component.** 
+With our research, we have no need to create a full-fledged UI component library. We plan to document our Design System with tools like Storybook with a handful of simple components.
+
+Our next steps in making the design system MVP is to finalize tech stack and explore various documentation tools with one in-house button component. 
