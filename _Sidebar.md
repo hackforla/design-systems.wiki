@@ -3,6 +3,16 @@
 **Click the arrow below each category to view links** (or view original alphabetical list by clicking "Pages" above) :
 
 ## Onboarding
+
+
+<details>
+<summary>PMs' Guide</summary>
+
+<br>
+
++ **[Contributing to the Design Systems Repository](Product-Manager-Contributing-Guide)**
+
+</details>
 <details>
 <summary>Developers' Guides</summary>
 
@@ -14,14 +24,7 @@
 
 </details>
 
-<details>
-<summary>PMs' Guide</summary>
 
-<br>
-
-+ **[Contributing to the Design Systems Repository](Product-Manager-Contributing-Guide)**
-
-</details>
 
 <details>
 <summary>UI Designers' Guide</summary>
