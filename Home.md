@@ -8,7 +8,7 @@
 * Add yourself to the Team Roster. Then, Slack our PM with "Added to Roster".
 * Enable Two Factor Authentication on your Github Account
 * Review our Project Management Board to get familiar with current initiatives.
-* Weekly team meetings will be Mondays 5PM - 6PM (times listed in PST).
+* Weekly team meetings will be Mondays 6:30PM - 7:30PM (times listed in PST).
 
 
 ## Developers' Guide:
