@@ -3,8 +3,8 @@
 #Getting Started
 * Read the Project One Sheet (WIP)
 * Slack our PM [Hana Stevenson]() asking if there is availability for your role on the project.
-* Join the #Design Systems slack channel and introduce yourself
-* Accept your Google Drive invite to access the shared folder and begin reviewing the content.
+* Join the [#Design Systems](https://hackforla.slack.com/archives/CH2U1CB9Q) slack channel and introduce yourself
+* Accept your [Google Drive](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp?usp=sharing) invite to access the shared folder and begin reviewing the content.
 * Add yourself to the Team Roster. Then, Slack our PM with "Added to Roster".
 * Enable Two Factor Authentication on your Github Account
 * Review our Project Management Board to get familiar with current initiatives.
