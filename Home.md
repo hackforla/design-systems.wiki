@@ -1,7 +1,7 @@
 # Welcome to the design-systems wiki!
 
 # Getting Started
-* Read the Project One Sheet (WIP)
+* Read the [Project One Sheet](https://docs.google.com/document/d/1DsKRts479ibNi2EIdOzGeWv9sEY_eMMmy6mw_x6fFqo/edit#)
 * Slack our PM [Hana Stevenson]() asking if there is availability for your role on the project.
 * Join the [#Design Systems](https://hackforla.slack.com/archives/CH2U1CB9Q) slack channel and introduce yourself
 * Accept your [Google Drive](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp?usp=sharing) invite to access the shared folder and begin reviewing the content.
