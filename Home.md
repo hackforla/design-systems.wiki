@@ -1,5 +1,16 @@
 # Welcome to the design-systems wiki!
 
+Getting Started
+Read the Project One Sheet
+Slack our PM Hana Stevenson asking if there is availability for your role on the project.
+Join the #Design Systems slack channel and introduce yourself
+Accept your Google Drive invite to access the shared folder and begin reviewing the content.
+Add yourself to the Team Roster. Then, Slack our PM with "Added to Roster".
+Enable Two Factor Authentication on your Github Account
+Review our Project Management Board to get familiar with current initiatives.
+Weekly team meetings will be Mondays 5PM - 6PM (times listed in PST).
+
+
 ## Developers' Guide:
 
 * [Contributing to the Design Systems Repository](Developer-Contributing-Guide)
