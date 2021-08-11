@@ -2,7 +2,7 @@
 
 #Getting Started
 * Read the Project One Sheet (WIP)
-* Slack our PM Hana Stevenson asking if there is availability for your role on the project.
+* Slack our PM [Hana Stevenson]() asking if there is availability for your role on the project.
 * Join the #Design Systems slack channel and introduce yourself
 * Accept your Google Drive invite to access the shared folder and begin reviewing the content.
 * Add yourself to the Team Roster. Then, Slack our PM with "Added to Roster".
