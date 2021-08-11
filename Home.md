@@ -1,6 +1,6 @@
 # Welcome to the design-systems wiki!
 
-#Getting Started
+# Getting Started
 * Read the Project One Sheet (WIP)
 * Slack our PM [Hana Stevenson]() asking if there is availability for your role on the project.
 * Join the [#Design Systems](https://hackforla.slack.com/archives/CH2U1CB9Q) slack channel and introduce yourself
