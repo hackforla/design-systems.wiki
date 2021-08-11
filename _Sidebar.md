@@ -27,7 +27,7 @@
 
 
 <details>
-<summary>UI Designers' Guide</summary>
+<summary> UX/UI Designers' Guide</summary>
 
 <br>
 
