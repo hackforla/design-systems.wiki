@@ -22,9 +22,9 @@
 
 ## UI Designers' Guide
 
-* Put your link here
+* [Contributing to the Design Systems Repository](UI-Designer-Contributing-Guide)
 
 
 ## UX Researchers' Guide
 
-* Put your link here
+* [Contributing to the Design Systems Repository](UX-Researcher-Contributing-Guide)
