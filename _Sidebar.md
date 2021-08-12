@@ -31,7 +31,7 @@
 
 <br>
 
-+ **Put your link here**
++ **[Contributing to the Design Systems Repository](UI-Designer-Contributing-Guide)**
 
 </details>
 
@@ -40,6 +40,6 @@
 
 <br>
 
-+ **Put your link here**
-
++ **[Contributing to the Design Systems Repository](UX-Researcher-Contributing-Guide)**
+ 
 </details>
