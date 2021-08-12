@@ -1,0 +1,173 @@
+<!-- README: Style Guide -->
+<!-- 
+This wiki is formatted into two main sections: the *metadata*, and the *content*. This README, and directly below, is the *metadata*. These are not seen by visitors, but is there to utilize Markdown's limited programatic abilities.
+
+Directly below the README are the Markdown reference-links, which are key, value pairs. The keys follow Python's convention for variable names. The first word of every key is always the linked website, followed by one or two words related to the link's content. Values are always links.
+
+If the links are ever dead, for any reason, please only replace it from the Markdown Reference-links below and not further into the document.
+
+The image links are not made into reference-links. Images might require resizing, so putting them in HTML <img> tags is more convenient for code maintenance purposes.
+
+After the metadata, is the *content* of the Wiki. The style of every section is as such:
+
+---
+
+<a name="Title">
+
+### Title
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. 
+
+[Return to top](#Top)
+
+---
+
+This pattern provides user-friendly navigation.
+
+Likewise, most images are placed in dropdown using this format:
+
+---
+
+<details>
+<summary>Title</summary>
+
+<br>
+
+> <img src="images/title-detail.png" width="" height="" />
+
+<br>
+
+</details>
+
+---
+
+This format prevents cluttering.
+
+On the topic of images, the images lives in the 'images' directory, which is housed inside the wiki's repository. On Github's interface, the 'images' directory is invisible. To make changes to the directory, the wiki's repository must first be cloned locally.
+
+When editing this wiki on the Github's interface, previews of the images are broken. This is normal, and is the result of using relative links as the source of the images. When not editing, the images should appear as normal.
+
+The names of the images follow the format 'title of section'-'detail1'-'detail2'.
+
+Also, images are marked using purple/orange rather than red because Github's green color scheme makes it hard for those with red-green blindness to discern the marks from Github's colors.
+
+Note: The styles outlined in this README are not set in stone. They are only there to assist people who read and/or edit this Wiki. Should any of the styles no longer serve this purpose, feel free to perform edits as needed and update this README.
+
+For more information on Markdown, visit: https://www.markdownguide.org/basic-syntax/ and https://guides.github.com/features/mastering-markdown/.
+-->
+
+<!-- Markdown Reference-links -->
+
+<!-- "Documentation Tool Findings" -->
+[Storybook]: https://storybook.js.org/
+[Styleguidist]: https://react-styleguidist.js.org/
+[Fractal]: https://fractal.build/
+[Pattern Lab]: https://patternlab.io/
+[Docusaurus]: https://docusaurus.io/
+[Cupper]: https://thepaciellogroup.github.io/cupper/
+[Bit]: https://bit.dev/
+[React DocGen]: https://github.com/reactjs/react-docgen
+
+<a name="Top"/>
+
+| Table of Contents | 
+| ------------- |
+| [Research Questions](#ResearchQuestions) |
+| [Documentation Tool Findings](#DocumentationToolFindings) |
+| [Conclusion](#Conclusion) |
+| [Next Steps](#NextSteps) |
+
+**Specific Documentation Tool Findings**
+| [Storybook](#Storybook) 
+| [Styleguidist](#Styleguidist) 
+| [Fractal](#Fractal) 
+| [Pattern Lab](#PatternLab) 
+| [Docusaurus](#Docusaurus) 
+| [Cupper](#Cupper) 
+| [Bit](#Bit) 
+| [React DocGen](#ReactDocGen) 
+
+
+
+
+---
+
+# Research, Findings & Conclusion:  Documentation Tools
+
+<a name="ResearchQuestions"/>
+
+## Research Questions to Answer as Devs figure out configuration & initial code:
+
+- How long did exploring take, from research to base template? 
+   * Log time
+- Is the tool’s documentation easy to understand? 
+   * Did you have to use other dev’s github repo to understand the docs
+- Figure out settings:
+   * What is the out of the box setting? 
+   * What addons are available?
+- What are the pros?
+   * What do you like about this tool?
+- What are the cons? 
+   * What are your struggles with this tool?
+
+[Return to top](#Top)
+
+<a name="DocumentationToolFindings"/>
+
+<a name="Storybook"/>
+
+### Storybook
+
+[Return to top](#Top)
+
+<a name="Styleguidist"/>
+
+### Styleguildist
+
+[Return to top](#Top)
+
+<a name="Fractal"/>
+
+### Fractal
+
+[Return to top](#Top)
+<a name="PatternLab"/>
+
+### Pattern Lab
+
+[Return to top](#Top)
+
+<a name="Docusaurus"/>
+
+### Docusaurus
+
+[Return to top](#Top)
+<a name="Cupper"/>
+
+### Cupper
+
+[Return to top](#Top)
+
+<a name="Bit"/>
+
+### Bit
+
+[Return to top](#Top)
+
+<a name="ReactDocGen"/>
+
+### React DocGen
+
+[Return to top](#Top)
+
+<a name="Conclusion"/>
+
+## Conclusion
+
+[Return to top](#Top)
+
+<a name="NextSteps"/>
+
+## Next Steps
+
+[Return to top](#Top)
