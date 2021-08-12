@@ -20,7 +20,8 @@
 
 + **[Contributing to the Design Systems Repository](Developer-Contributing-Guide)**
 + **[What are DEV Responsibilities](DEV-Responsibilities)**
-+ **[Stage 1 Research and Findings - Hack for LA React Project Components](https://github.com/hackforla/design-systems/wiki/Research-&-Finding:--Hack-for-LA-React-Project-Components)**
++ **[Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)**
++ **[Stage 2 Research, Findings & Conclusion: Documentation Tools](Documentation-Tools)**
 
 </details>
 
