@@ -16,6 +16,7 @@
 * [Contributing to the Design Systems Repository](Developer-Contributing-Guide)
 * [What are DEV Responsibilities](DEV-Responsibilities)
 * [Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)
+* [Stage 2 Research, Findings & Conclusion: Documentation Tools](Documentation-Tools)
 
 ## PMs' Guide:
 * [Contributing to the Design Systems Repository](Product-Manager-Contributing-Guide)
