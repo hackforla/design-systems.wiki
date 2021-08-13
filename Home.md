@@ -10,6 +10,8 @@
 * Review our Project Management Board to get familiar with current initiatives.
 * Weekly team meetings will be Mondays 6:30PM - 7:30PM PST via [Zoom](https://us02web.zoom.us/j/88447401964?pwd=cUkyNFNKVGZRckxzRkdrT1luVVJ3dz09)
 
+## PMs' Guide:
+* [Contributing to the Design Systems Repository](Product-Manager-Contributing-Guide)
 
 ## Developers' Guide:
 
@@ -17,9 +19,6 @@
 * [What are DEV Responsibilities](DEV-Responsibilities)
 * [Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)
 * [Stage 2 Research, Findings & Conclusion: Documentation Tools](Documentation-Tools)
-
-## PMs' Guide:
-* [Contributing to the Design Systems Repository](Product-Manager-Contributing-Guide)
 
 ## UI Designers' Guide
 
