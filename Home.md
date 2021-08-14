@@ -1,4 +1,5 @@
-# Welcome to the design-systems wiki!
+# Hello and welcome to the design-systems wiki!
+
 
 # Our Guiding Objectives
 * Ensure volunteers are achieving their goals
