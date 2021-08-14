@@ -3,7 +3,7 @@
 # Our Guiding Objectives
 * Ensure volunteers are achieving their goals
 * Deliver value to Hack for LA stakeholders/end users
-* Ensure the organization is running efficiently and effectively
+* Ensure the team is running efficiently and effectively
 * Create inclusive opportunities for professional development
 
 # Getting Started
