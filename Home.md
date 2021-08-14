@@ -16,8 +16,12 @@
 * Enable Two Factor Authentication on your Github Account
 * Review our Project Management Board to get familiar with current initiatives.
 
-#Team meetings
-* Weekly team meetings will be Mondays 6:30PM - 7:30PM PST via [Zoom](https://us02web.zoom.us/j/88447401964?pwd=cUkyNFNKVGZRckxzRkdrT1luVVJ3dz09)
+# Team meetings
+
+* The entire team has a weekly meeting on Monday's 6:30pm - 7:30pm PST via [Zoom](https://us02web.zoom.us/j/88447401964?pwd=cUkyNFNKVGZRckxzRkdrT1luVVJ3dz09)
+* The Research team within this project meet on Thursday's 11:00am - 11:44am PST via Zoom
+* The UX/UI team within this project meet on Wednesday's 7:30pm - 8:30pm PST via Zoom
+* The Developement team within this project do not have a fixed day of the week. Together team decided on a day.
 
 ## PMs' Guide:
 * [Contributing to the Design Systems Repository](Product-Manager-Contributing-Guide)
