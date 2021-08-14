@@ -1,5 +1,11 @@
 # Welcome to the design-systems wiki!
 
+# Our Guiding Objectives
+* Ensure volunteers are achieving their goals
+* Deliver value to Hack for LA stakeholders/end users
+* Ensure the organization is running efficiently and effectively
+* Create inclusive opportunities for professional development
+
 # Getting Started
 * Read the [Project One Sheet](https://docs.google.com/document/d/1DsKRts479ibNi2EIdOzGeWv9sEY_eMMmy6mw_x6fFqo/edit#)
 * Slack our PM [Hana Stevenson](https://hackforla.slack.com/archives/DJ32EQPSL) asking if there is availability for your role on the project.
