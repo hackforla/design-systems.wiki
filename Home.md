@@ -24,7 +24,7 @@
 * The Developement team within this project do not have a fixed day of the week. Together team decided on a day.
 
 ## PMs' Guide:
-* [Contributing to the Design Systems Repository](Product-Manager-Contributing-Guide)
+* Coming Soon.
 
 ## Developers' Guide:
 
