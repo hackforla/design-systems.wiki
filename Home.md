@@ -15,6 +15,8 @@
 * Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047). Then, Slack our PM with "Added to Roster".
 * Enable Two Factor Authentication on your Github Account
 * Review our Project Management Board to get familiar with current initiatives.
+
+#Team meetings
 * Weekly team meetings will be Mondays 6:30PM - 7:30PM PST via [Zoom](https://us02web.zoom.us/j/88447401964?pwd=cUkyNFNKVGZRckxzRkdrT1luVVJ3dz09)
 
 ## PMs' Guide:
