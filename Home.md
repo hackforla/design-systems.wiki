@@ -26,12 +26,3 @@
 * [What are DEV Responsibilities](DEV-Responsibilities)
 * [Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)
 * [Stage 2 Research, Findings & Conclusion: Documentation Tools](Documentation-Tools)
-
-## UI Designers' Guide
-
-* [Contributing to the Design Systems Repository](UI-Designer-Contributing-Guide)
-
-
-## UX Researchers' Guide
-
-* [Contributing to the Design Systems Repository](UX-Researcher-Contributing-Guide)
