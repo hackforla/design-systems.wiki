@@ -26,21 +26,3 @@
 </details>
 
 
-
-<details>
-<summary> UX/UI Designers' Guide</summary>
-
-<br>
-
-+ **[Contributing to the Design Systems Repository](UI-Designer-Contributing-Guide)**
-
-</details>
-
-<details>
-<summary>UX Researchers' Guide</summary>
-
-<br>
-
-+ **[Contributing to the Design Systems Repository](UX-Researcher-Contributing-Guide)**
- 
-</details>
