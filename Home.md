@@ -23,7 +23,10 @@
 * The UX/UI team within this project meet on Wednesday's 7:30pm - 8:30pm PST via Zoom
 * The Developement team within this project do not have a fixed day of the week. Together team decided on a day.
 
-## PMs' Guide:
+## Research
+* Coming Soon.
+
+## UX/UI
 * Coming Soon.
 
 ## Developers' Guide:
