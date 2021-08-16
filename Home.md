@@ -35,3 +35,8 @@
 * [What are DEV Responsibilities](DEV-Responsibilities)
 * [Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)
 * [Stage 2 Research, Findings & Conclusion: Documentation Tools](Documentation-Tools)
+
+## Design Systems Resources/Links
+* [List of Design System websites]
+* [List of Design Systems blog posts]
+* [List of Design System books]
