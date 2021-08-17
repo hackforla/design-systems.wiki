@@ -19,8 +19,8 @@
 # Team meetings
 
 * The entire team has a weekly meeting on Monday's 6:30pm - 7:30pm PST via [Zoom](https://us02web.zoom.us/j/88447401964?pwd=cUkyNFNKVGZRckxzRkdrT1luVVJ3dz09)
-* The Research team within this project meet on Thursday's 11:00am - 11:44am PST via Zoom
-* The UX/UI team within this project meet on Wednesday's 7:30pm - 8:30pm PST via Zoom
+* The Research team within this project meet on Thursday's 11:00am - 11:44am PST via [Zoom](https://ucdavis.zoom.us/j/9086200793)
+* The UX/UI team within this project meet on Wednesday's 7:30pm - 8:30pm PST via [Zoom](https://us02web.zoom.us/j/83882486384)
 * The Developement team within this project do not have a fixed day of the week. Together team decided on a day.
 
 ## Research
