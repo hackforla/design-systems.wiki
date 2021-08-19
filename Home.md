@@ -40,3 +40,5 @@
 * [List of Design System websites](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites)
 * [List of Design Systems blog posts]
 * [List of Design System books]
+
+##Leaving the project
