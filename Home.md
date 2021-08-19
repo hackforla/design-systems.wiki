@@ -41,4 +41,5 @@
 * [List of Design Systems blog posts]
 * [List of Design System books]
 
-##Leaving the project
+## Leaving the project
+• [Handing over process]()
