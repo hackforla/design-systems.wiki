@@ -6,11 +6,11 @@
 
 
 <details>
-<summary>PMs' Guide</summary>
+<summary>Researchers' Guides</summary>
 
 <br>
 
-+ **[Contributing to the Design Systems Repository](Product-Manager-Contributing-Guide)**
++ **[Awaiting page]()**
 
 </details>
 <details>
