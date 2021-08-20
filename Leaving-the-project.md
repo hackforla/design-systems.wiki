@@ -5,7 +5,7 @@ Whatever the reason is for you leaving - a new job (CONGRATULATIONS!!) or unable
 Before you head off to new ventures please can you take a look at the following:
 
 1. Please don't ghost us, let the PM know (they won't bite).
-2. List the Issues you are working on.
+2. Provide a list of the Issues you are working on to the PM.
 3. Do you have any Google documents that you created? If so - (PM ASK BONNIE HOW TO TRANSFER)
 4. Let the PM know how you would like tell the team (slack, weekly meeting...)
 5. Visit the [team roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047)and change your role to 'Inactive'
