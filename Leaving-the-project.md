@@ -1,1 +1,15 @@
 # We are sorry to see you go!
+ 
+Whatever the reason is for you leaving - a new job (CONGRATULATIONS!!) or unable to give more time, thank you for contributing to the project. 
+
+Before you head off to new ventures please can you take a look at the following:
+
+1. Please don't ghost us, let the PM know (they won't bite).
+2. List the Issues you are working on.
+3. Do you have any Google documents that you created? If so - (PM ASK BONNIE HOW TO TRANSFER)
+4. Let the PM know how you would like tell the team (slack, weekly meeting...)
+5. Visit the [team roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047)and change your role to 'Inactive'
+6. Add your Linkedin to the Design Systems channel so we can keep in touch.
+
+
+Good luck and all the best!!
