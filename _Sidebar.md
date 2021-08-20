@@ -34,4 +34,12 @@
 
 </details>
 
+## Leaving the project
+<details>
+<summary>Handing over documents</summary>
 
+<br>
+
++ **[Awaiting page]()**
+
+</details>
