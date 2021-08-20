@@ -42,4 +42,4 @@
 * [List of Design System books]
 
 ## Leaving the project
-• [Handing over process]()
+• [Handing over process](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)
