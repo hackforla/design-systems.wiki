@@ -24,7 +24,7 @@
 * The Developement team within this project do not have a fixed day of the week. Together team decided on a day.
 
 ## Research
-* Coming Soon.
+* [Contributing to the Research team]
 
 ## UX/UI
 * Coming Soon.
