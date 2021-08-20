@@ -34,6 +34,17 @@
 
 </details>
 
+## Resources/links
+
+<details>
+<summary>Handing over documents</summary>
+
+<br>
+
++ **[Awaiting page]()**
+
+</details>
+
 ## Leaving the project
 <details>
 <summary>Handing over documents</summary>
