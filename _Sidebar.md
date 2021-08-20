@@ -13,6 +13,15 @@
 + **[Awaiting page]()**
 
 </details>
+
+<details>
+<summary>UX/UI' Guides</summary>
+
+<br>
+
++ **[Awaiting page]()**
+
+</details>
 <details>
 <summary>Developers' Guides</summary>
 
