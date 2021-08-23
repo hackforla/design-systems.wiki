@@ -37,11 +37,11 @@
 ## Resources/links
 
 <details>
-<summary>[Websites/blogs](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites)</summary>
+<summary>Websites/blogs</summary>
 
 <br>
 
-+ **[Awaiting page]()**
++ **[Websites/blogs](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites))**
 
 </details>
 
