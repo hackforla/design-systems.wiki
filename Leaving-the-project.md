@@ -11,6 +11,7 @@ Before you head off to new ventures please can you take a look at the following:
 5. The team may need to fill your role, please suggest copy for the Open Role board.
 6. Visit the [team roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047) and change your role to 'Inactive'
 7. Add your Linkedin to the Design Systems channel so we can keep in touch.
+8. Don't forget to add what you accomplished to the [Wins page](https://www.hackforla.org/wins/) 
 
 
 Good luck and all the best!!
