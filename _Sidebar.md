@@ -37,7 +37,7 @@
 ## Resources/links
 
 <details>
-<summary>Handing over documents</summary>
+<summary>WIP</summary>
 
 <br>
 
