@@ -37,7 +37,7 @@
 ## Resources/links
 
 <details>
-<summary>WIP</summary>
+<summary>[Websites/blogs](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites)</summary>
 
 <br>
 
