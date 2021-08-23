@@ -41,7 +41,7 @@
 
 <br>
 
-+ **[Websites/blogs](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites))**
++ **[Websites/blogs](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites)**
 
 </details>
 
