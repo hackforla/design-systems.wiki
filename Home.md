@@ -36,6 +36,8 @@
 * [Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)
 * [Stage 2 Research, Findings & Conclusion: Documentation Tools](Documentation-Tools)
 
+## Design Systems Branding and Assets
+
 ## Design Systems Resources/Links
 * [List of Design System websites](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites)
 * [List of Design Systems blog posts]
