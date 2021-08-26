@@ -23,10 +23,10 @@
 * The UX/UI team within this project meet on Wednesday's 7:30pm - 8:30pm PST via [Zoom](https://us02web.zoom.us/j/83882486384)
 * The Development team within this project do not have a fixed day of the week. Together team decided on a day.
 
-## Research
-* [Stage 1 Research plan, processes and methodology]()
+## Research Guide
+* Coming Soon.
 
-## UX/UI
+## UX/UI Guide
 * Coming Soon.
 
 ## Developers' Guide:
