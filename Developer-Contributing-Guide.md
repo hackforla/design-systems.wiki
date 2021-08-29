@@ -137,6 +137,8 @@ cd design-system/client
 npm install
 ```
 
+Developers develop with `dev branch` from design-system repo.
+
 ##### Documentation Tool Environment - Currently doing User Research, COMING SOON!
 
 
