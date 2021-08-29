@@ -128,7 +128,16 @@ git remote add upstream https://github.com/hackforla/design-systems.git
 ```
 #### Step 4: Setting up Developer Environment
 
-##### TODO!!!
+##### Client Environment
+
+**change your current directory to client to install all the dependencies
+
+```bash
+cd design-system/client
+npm install
+```
+
+##### Documentation Tool Environment - Currently doing User Research, COMING SOON!
 
 
 You should be ready to work on issue from this point onward. If more assistance needed, feel free to reach out to team lead or fellow engineers.
