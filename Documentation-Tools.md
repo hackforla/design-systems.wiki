@@ -101,10 +101,10 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 - How long did exploring take, from research to base template? 
    * Log time
 - Is the tool’s documentation easy to understand? 
-   * Did you have to use other dev’s github repo to understand the docs
+   * Did you have to use other dev’s GitHub repo to understand the docs
 - Figure out settings:
    * What is the out of the box setting? 
-   * What addons are available?
+   * What add-ons are available?
 - What are the pros?
    * What do you like about this tool?
 - What are the cons? 
@@ -127,10 +127,29 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 [Return to top](#Top)
 
 <a name="Fractal"/>
-
 ### Fractal
 
+<details>
+<summary>Fractal User Interface Sample</summary>
+<img width="1473" alt="Screen Shot 2021-08-05 at 7 51 07 PM" src="https://user-images.githubusercontent.com/25972384/130392623-bc60938a-b97e-4d0e-8a94-5201094d589e.png">
+</details>
+
+#### How long did exploring take, from research to base template? 
+- 5-10 mins
+#### Is the tool’s documentation easy to understand? 
+- Yes
+#### Did you have to use other dev’s GitHub repo to understand the docs?
+- No
+#### What is the out of the box setting? 
+- The basic folder structure and config was created by their cli tool.
+#### What are the pros? What do you like about this tool?
+- Easy to setup.
+#### What are the cons?
+- Not necessarily a con, but it uses a template engine. It comes with handlebars out of the box but they have [adapters](https://fractal.build/guide/customisation/template-engines.html#available-adapters) for other template engines. 
+
+
 [Return to top](#Top)
+
 <a name="PatternLab"/>
 
 ### Pattern Lab
@@ -140,11 +159,41 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 <a name="Docusaurus"/>
 
 ### Docusaurus
+#### How long did exploring take, from research to base template?
+- 25 minutes
+
+#### Is the tool’s documentation easy to understand?
+- Yes, very easy to understand and easy to get started with. Docs are very clear and there are example GitHub repos of bigger projects that use Docusaurus. Using example GitHub repos are not needed to get started. I'd say it would be if you needed to do more advanced styling.
+
+#### Figure out settings:
+- Out of the box we use normal react, markdown, and theming(light and dark theme). There are additional plugins that we can use, but I haven't checked those out yet.
+
+#### What are the pros?
+- React Developers can easily get on board and use this tool. In terms of writing content for docs, anyone can come in and write using markdown as well.
+
+#### What are the cons?
+- I haven't encountered anything troubling yet. All my findings have been positive thus far. I can update if I do find something.
 
 [Return to top](#Top)
+
 <a name="Cupper"/>
 
 ### Cupper
+#### How long did exploring take, from research to base template? 
+- 5-10mins
+#### Is the tool’s documentation easy to understand? 
+- Yes
+#### Did you have to use other dev’s GitHub repo to understand the docs
+- No
+#### What is the out of the box setting? 
+- It created a copy of it's own [documentation page](https://thepaciellogroup.github.io/cupper/patterns/installation/)
+#### What are the pros? What do you like about this tool?
+- Available offline as a progressive web app
+- Output is a responsive, screen reader and keyboard accessible static site
+- Automated Github Pages deployment
+- Includes a single-page printable version suitable for PDF conversion
+#### What are the cons?
+- Not necessarily a con but it uses a template engine([hugo](https://gohugo.io/))
 
 [Return to top](#Top)
 
