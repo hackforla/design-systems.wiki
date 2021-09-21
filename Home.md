@@ -27,7 +27,7 @@
 * Coming Soon.
 
 ## UX/UI Guide
-* Coming Soon.https://github.com/hackforla/design-systems/wiki/Design-Lead-Responsibilities
+* [Design Lead Responsibilities](https://github.com/hackforla/design-systems/wiki/Design-Lead-Responsibilities)
 
 ## Developers' Guide:
 
