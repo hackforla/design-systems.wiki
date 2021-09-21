@@ -137,7 +137,9 @@ cd design-system/client
 npm install
 ```
 
-Developers develop with `dev branch` from design-system repo.
+Developers developed in-house Button component with `dev branch` from design-system repo.
+
+We encourage new developers to fork our repo to contribute.
 
 ##### Documentation Tool Environment - Currently doing User Research, COMING SOON!
 
