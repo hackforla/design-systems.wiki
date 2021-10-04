@@ -37,6 +37,7 @@
 * [Stage 2 Research, Findings & Conclusion: Documentation Tools](Documentation-Tools)
 
 ## Design Systems Branding and Assets
+* Logo font credit: [Sax Mono](https://www.fontsquirrel.com/fonts/saxMono)
 
 ## Design Systems Resources/Links
 * [List of Design System websites](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites)
@@ -44,4 +45,4 @@
 * [List of Design System books]
 
 ## Leaving the project
-• [Handing over process](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)
+* [Handing over process](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)
