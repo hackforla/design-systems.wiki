@@ -28,6 +28,7 @@
 
 ## UX/UI Guide
 * [Design Lead Responsibilities](https://github.com/hackforla/design-systems/wiki/Design-Lead-Responsibilities)
+* [Design System Figma File](https://www.figma.com/file/ly2kOpJc98oPbSIc181F2l/HfLA-Design-Systems-Team?node-id=0%3A1)
 
 ## Developers' Guide:
 
