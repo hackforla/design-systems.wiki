@@ -118,6 +118,34 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 
 ### Storybook
 
+ How long did exploring take, from research to base template?
+* 40+ min
+
+ Is the tool’s documentation easy to understand?
+* Storybook's documentation and GitHub ReadMe are easy to understand
+* cli command to setup storybook `npx sb init`
+* current setup guide [storybook readme](https://github.com/storybookjs/storybook/blob/master/app/react/README.md)
+
+ Figure out settings:
+* The box setting is a boilerplate with button, header, introduction stories and page
+* [Addons](https://storybook.js.org/docs/react/addons/introduction) are available
+
+ What are the pros?
+* Easy to set up
+* Lots of features
+* Good documentation
+* Clean interface
+* Lots of resources because people use this documentation tool 
+
+ What are the cons?
+ * There are lots of resources, accidentally created a deprecated version of storybook.
+
+
+<details>
+<summary>Click to View Screen Captures of Storybook</summary>
+<img src="https://im4.ezgif.com/tmp/ezgif-4-b133cf58ebeb.gif">
+</details>
+
 [Return to top](#Top)
 
 <a name="Styleguidist"/>
