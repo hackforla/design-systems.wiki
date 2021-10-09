@@ -296,6 +296,12 @@ What are the cons?
 
 ### React DocGen
 
+ How long did exploring take, from research to base template?
+ * 10 min
+ 
+ Styleguidist uses react-docgen to parse source files (not transpiled). react-docgen finds exported React components and generates documentation based on PropTypes or Flow annotations.
+
+
 [Return to top](#Top)
 
 <a name="Conclusion"/>
