@@ -290,6 +290,34 @@ What are the cons?
 
 ### Bit
 
+<details>
+<summary>Click to View Screen Captures of Bit</summary>
+<img src="https://user-images.githubusercontent.com/68657634/136646136-3c364082-26f0-464f-b0f4-7a497b2eb116.gif">
+</details>
+
+ How long did exploring take, from research to base template?
+ * 1 hour
+
+ Is the tool’s documentation easy to understand?
+
+ * Relatively easy. This documentation tool has its own ecosystem.
+ 
+Figure out settings:
+* Bit has base template settings.
+* Bit has UML dependencies visualization.
+ 
+What are the pros?
+
+* It accommodates React, TypeScript and other npm packages.
+* Base templates are thorough and organized.
+* Creating components using Bit cli.
+* Variety of components other people built to incorporate in project.
+ 
+What are the cons?
+
+* Learn the Bit ecosystem.
+
+
 [Return to top](#Top)
 
 <a name="ReactDocGen"/>
