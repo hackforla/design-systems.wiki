@@ -143,8 +143,9 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 
 <details>
 <summary>Click to View Screen Captures of Storybook</summary>
-<img src="https://im4.ezgif.com/tmp/ezgif-4-b133cf58ebeb.gif">
+<img src="https://user-images.githubusercontent.com/68657634/136643123-42759c30-de9c-4c0f-99a7-8cccc128fb51.gif">
 </details>
+
 
 [Return to top](#Top)
 
@@ -158,7 +159,7 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 ### Fractal
 
 <details>
-<summary>Fractal User Interface Sample</summary>
+<summary>Click to View Fractal User Interface Sample</summary>
 <img width="1473" alt="Screen Shot 2021-08-05 at 7 51 07 PM" src="https://user-images.githubusercontent.com/25972384/130392623-bc60938a-b97e-4d0e-8a94-5201094d589e.png">
 </details>
 
