@@ -182,6 +182,32 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 
 ### Pattern Lab
 
+ How long did exploring take, from research to base template?
+
+ * 5-10 minute to set up the base template. However need extra time to learn Handlebars or Twig
+
+ Is the tool’s documentation easy to understand?
+ * Documentation is easy to understand and easy to follow.
+
+ Figure out settings:
+
+ * Full pattern template is available out of the box.
+ * There are customizable templates.
+
+ What addons are available?
+* No addons are needed.
+
+ What are the pros?
+* Documentation is clean and well written.
+
+ What are the cons?
+* Need time to learn templating language to use this tool.
+<details>
+<summary>Click to View Screen Captures of Pattern Lab</summary>
+<img src="https://user-images.githubusercontent.com/68657634/136642998-4713d519-4010-4793-9bd3-b647693058f2.gif">
+</details>
+
+
 [Return to top](#Top)
 
 <a name="Docusaurus"/>
