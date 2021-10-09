@@ -118,6 +118,11 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 
 ### Storybook
 
+<details>
+<summary>Click to View Screen Captures of Storybook</summary>
+<img src="https://user-images.githubusercontent.com/68657634/136643123-42759c30-de9c-4c0f-99a7-8cccc128fb51.gif">
+</details>
+
  How long did exploring take, from research to base template?
 * 40+ min
 
@@ -141,21 +146,49 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
  * There are lots of resources, accidentally created a deprecated version of storybook.
 
 
-<details>
-<summary>Click to View Screen Captures of Storybook</summary>
-<img src="https://user-images.githubusercontent.com/68657634/136643123-42759c30-de9c-4c0f-99a7-8cccc128fb51.gif">
-</details>
-
-
 [Return to top](#Top)
 
 <a name="Styleguidist"/>
 
 ### Styleguildist
 
+<details>
+<summary>Click to View Screen Captures of Styleguidist</summary>
+<img src="https://user-images.githubusercontent.com/68657634/136644168-f453cf80-4209-4438-9160-aa78ac5990ec.gif">
+</details>
+
+ How long did exploring take, from research to base template?
+ 
+* 30 min.
+
+ Is the tool’s documentation easy to understand?
+
+* Relatively easy. All the steps are available to create this documentation tool for the existing components.
+
+ Figure out settings:
+
+* Out of the box setting points directly to components.
+
+What addons are available?
+
+* No addon available.
+
+ What are the pros?
+ 
+* Works with React out of the box.
+* Styleguidist automatically find the component file.
+* Easy to document components, putting components directly into md files. 
+* Work with PropTypes and TypeScript.
+* Minimalistic design.
+
+What are the cons?
+ 
+* Not interactive.
+
 [Return to top](#Top)
 
 <a name="Fractal"/>
+
 ### Fractal
 
 <details>
@@ -183,6 +216,11 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 
 ### Pattern Lab
 
+<details>
+<summary>Click to View Screen Captures of Pattern Lab</summary>
+<img src="https://user-images.githubusercontent.com/68657634/136642998-4713d519-4010-4793-9bd3-b647693058f2.gif">
+</details>
+
  How long did exploring take, from research to base template?
 
  * 5-10 minute to set up the base template. However need extra time to learn Handlebars or Twig
@@ -203,10 +241,6 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 
  What are the cons?
 * Need time to learn templating language to use this tool.
-<details>
-<summary>Click to View Screen Captures of Pattern Lab</summary>
-<img src="https://user-images.githubusercontent.com/68657634/136642998-4713d519-4010-4793-9bd3-b647693058f2.gif">
-</details>
 
 
 [Return to top](#Top)
