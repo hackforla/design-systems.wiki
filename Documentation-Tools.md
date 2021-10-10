@@ -124,23 +124,22 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 </details>
 
  How long did exploring take, from research to base template?
-* 40+ min
+* 40+ min.
 
  Is the tool’s documentation easy to understand?
-* Storybook's documentation and GitHub ReadMe are easy to understand
-* cli command to setup storybook `npx sb init`
-* current setup guide [storybook readme](https://github.com/storybookjs/storybook/blob/master/app/react/README.md)
+* Storybook's documentation and GitHub ReadMe are easy to understand.
+* Storybook setup guide: [Storybook readme](https://github.com/storybookjs/storybook/blob/master/app/react/README.md).
 
  Figure out settings:
-* The box setting is a boilerplate with button, header, introduction stories and page
-* [Addons](https://storybook.js.org/docs/react/addons/introduction) are available
+* The out of the box setting is a boilerplate with button, header, introduction stories and page.
+* [Addons](https://storybook.js.org/docs/react/addons/introduction) are available.
 
  What are the pros?
-* Easy to set up
-* Lots of features
-* Good documentation
-* Clean interface
-* Lots of resources because people use this documentation tool 
+* Easy to set up.
+* Lots of features.
+* Good documentation.
+* Clean interface.
+* Lots of resources because people use this documentation tool. 
 
  What are the cons?
  * There are lots of resources, accidentally created a deprecated version of storybook.
@@ -157,32 +156,26 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 <img src="https://user-images.githubusercontent.com/68657634/136644168-f453cf80-4209-4438-9160-aa78ac5990ec.gif">
 </details>
 
- How long did exploring take, from research to base template?
- 
+#### How long did exploring take, from research to base template? 
 * 30 min.
 
- Is the tool’s documentation easy to understand?
-
+#### Is the tool’s documentation easy to understand?
 * Relatively easy. All the steps are available to create this documentation tool for the existing components.
 
- Figure out settings:
-
+#### Figure out settings:
 * Out of the box setting points directly to components.
 
-What addons are available?
-
+#### What addons are available?
 * No addon available.
 
- What are the pros?
- 
+#### What are the pros?
 * Works with React out of the box.
 * Styleguidist automatically find the component file.
 * Easy to document components, putting components directly into md files. 
 * Work with PropTypes and TypeScript.
 * Minimalistic design.
 
-What are the cons?
- 
+#### What are the cons?
 * Not interactive.
 
 [Return to top](#Top)
@@ -197,17 +190,22 @@ What are the cons?
 </details>
 
 #### How long did exploring take, from research to base template? 
-- 5-10 mins
+* 5-10 mins to set up the base template. However need extra time to learn Handlebars.
+
 #### Is the tool’s documentation easy to understand? 
-- Yes
+* Yes.
+
 #### Did you have to use other dev’s GitHub repo to understand the docs?
-- No
+* No.
+
 #### What is the out of the box setting? 
-- The basic folder structure and config was created by their cli tool.
+* The basic folder structure and config was created by their cli tool.
+
 #### What are the pros? What do you like about this tool?
-- Easy to setup.
+* Easy to setup.
+
 #### What are the cons?
-- Not necessarily a con, but it uses a template engine. It comes with handlebars out of the box but they have [adapters](https://fractal.build/guide/customisation/template-engines.html#available-adapters) for other template engines. 
+* Not necessarily a con, but it uses a template engine. It comes with handlebars out of the box but they have [adapters](https://fractal.build/guide/customisation/template-engines.html#available-adapters) for other template engines. 
 
 
 [Return to top](#Top)
@@ -221,25 +219,23 @@ What are the cons?
 <img src="https://user-images.githubusercontent.com/68657634/136642998-4713d519-4010-4793-9bd3-b647693058f2.gif">
 </details>
 
- How long did exploring take, from research to base template?
+#### How long did exploring take, from research to base template?
+ * 5-10 minute to set up the base template. However need extra time to learn Handlebars or Twig.
 
- * 5-10 minute to set up the base template. However need extra time to learn Handlebars or Twig
-
- Is the tool’s documentation easy to understand?
+#### Is the tool’s documentation easy to understand?
  * Documentation is easy to understand and easy to follow.
 
- Figure out settings:
-
+#### Figure out settings:
  * Full pattern template is available out of the box.
  * There are customizable templates.
 
- What addons are available?
-* No addons are needed.
+#### What addons are available?
+* No addons is needed.
 
- What are the pros?
+#### What are the pros?
 * Documentation is clean and well written.
 
- What are the cons?
+#### What are the cons?
 * Need time to learn templating language to use this tool.
 
 
@@ -248,20 +244,26 @@ What are the cons?
 <a name="Docusaurus"/>
 
 ### Docusaurus
+
+<details>
+<summary>Click to View Screen Captures of Docusaurus</summary>
+<img src="https://user-images.githubusercontent.com/68657634/136681436-83f1b5e6-bb87-49e4-bbe8-96e7dbc6c94f.gif">
+</details>
+
 #### How long did exploring take, from research to base template?
-- 25 minutes
+* 40+ minutes.
 
 #### Is the tool’s documentation easy to understand?
-- Yes, very easy to understand and easy to get started with. Docs are very clear and there are example GitHub repos of bigger projects that use Docusaurus. Using example GitHub repos are not needed to get started. I'd say it would be if you needed to do more advanced styling.
+* Yes, very easy to understand and easy to get started with. Docs are very clear and there are example GitHub repos of bigger projects that use Docusaurus. Using example GitHub repos are not needed to get started. I'd say it would be if you needed to do more advanced styling.
 
 #### Figure out settings:
-- Out of the box we use normal react, markdown, and theming(light and dark theme). There are additional plugins that we can use, but I haven't checked those out yet.
+* Out of the box we use normal react, markdown, and theming(light and dark theme). There are additional plugins that we can use, but I haven't checked those out yet.
 
 #### What are the pros?
-- React Developers can easily get on board and use this tool. In terms of writing content for docs, anyone can come in and write using markdown as well.
+* React Developers can easily get on board and use this tool. In terms of writing content for docs, anyone can come in and write using markdown as well.
 
 #### What are the cons?
-- I haven't encountered anything troubling yet. All my findings have been positive thus far. I can update if I do find something.
+* I haven't encountered anything troubling yet. All my findings have been positive thus far. I can update if I do find something.
 
 [Return to top](#Top)
 
@@ -269,20 +271,25 @@ What are the cons?
 
 ### Cupper
 #### How long did exploring take, from research to base template? 
-- 5-10mins
+* 5-10mins to set up the base template. However need extra time to learn Hugo.io.
+
 #### Is the tool’s documentation easy to understand? 
-- Yes
-#### Did you have to use other dev’s GitHub repo to understand the docs
-- No
+* Yes.
+
+#### Did you have to use other dev’s GitHub repo to understand the docs?
+* No.
+
 #### What is the out of the box setting? 
-- It created a copy of it's own [documentation page](https://thepaciellogroup.github.io/cupper/patterns/installation/)
+* It created a copy of it's own [documentation page](https://thepaciellogroup.github.io/cupper/patterns/installation/).
+
 #### What are the pros? What do you like about this tool?
-- Available offline as a progressive web app
-- Output is a responsive, screen reader and keyboard accessible static site
-- Automated Github Pages deployment
-- Includes a single-page printable version suitable for PDF conversion
+* Available offline as a progressive web app.
+* Output is a responsive, screen reader and keyboard accessible static site.
+* Automated Github Pages deployment.
+* Includes a single-page printable version suitable for PDF conversion.
+
 #### What are the cons?
-- Not necessarily a con but it uses a template engine([hugo](https://gohugo.io/))
+* Not necessarily a con but it uses a template engine([hugo](https://gohugo.io/)).
 
 [Return to top](#Top)
 
@@ -295,26 +302,24 @@ What are the cons?
 <img src="https://user-images.githubusercontent.com/68657634/136646136-3c364082-26f0-464f-b0f4-7a497b2eb116.gif">
 </details>
 
- How long did exploring take, from research to base template?
- * 1 hour
+#### How long did exploring take, from research to base template?
+ * 1 hour.
 
- Is the tool’s documentation easy to understand?
-
+#### Is the tool’s documentation easy to understand?
  * Relatively easy. This documentation tool has its own ecosystem.
  
-Figure out settings:
+#### Figure out settings:
 * Bit has base template settings.
 * Bit has UML dependencies visualization.
  
-What are the pros?
+#### What are the pros?
 
 * It accommodates React, TypeScript and other npm packages.
 * Base templates are thorough and organized.
 * Creating components using Bit cli.
 * Variety of components other people built to incorporate in project.
  
-What are the cons?
-
+#### What are the cons?
 * Learn the Bit ecosystem.
 
 
@@ -324,10 +329,11 @@ What are the cons?
 
 ### React DocGen
 
- How long did exploring take, from research to base template?
+#### How long did exploring take, from research to base template?
  * 10 min
  
- Styleguidist uses react-docgen to parse source files (not transpiled). react-docgen finds exported React components and generates documentation based on PropTypes or Flow annotations.
+#### Styleguidist uses react-docgen to parse source files (not transpiled). 
+#### react-docgen finds exported React components and generates documentation based on PropTypes or Flow annotations.
 
 
 [Return to top](#Top)
@@ -336,10 +342,28 @@ What are the cons?
 
 ## Conclusion
 
+The documentation tools we researched use different methods to render the documentation:
+* Fractal, Pattern Lab, Cupper use templating engine.
+* Storybook, Styleguidist, Docusaurus and Cupper use md and/or mdx.
+* Storybook and Styleguidist both support TypeScript and PropType.
+* Bit have own ecosystem and use their cli.
+
+All of the documentation tool have out of the box demo setting which provides the project base templates.
+
+All documentation are straightforward and easy to understand.
+
+All documentation tools are good for documenting source code and visual representation of the components.
+
+Styleguidist is the fastest to setup and integrate with the existing project.
+
+Depending on the project's need, they may choose any of the documentation tools.
+
 [Return to top](#Top)
 
 <a name="NextSteps"/>
 
 ## Next Steps
+
+Dev team is done with all research. User research findings and conclusion determine whether dev team is necessary for design systems project.
 
 [Return to top](#Top)
