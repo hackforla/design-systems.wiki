@@ -24,7 +24,7 @@
 * The Development team within this project do not have a fixed day of the week. Together team decided on a day.
 
 ## Research Guide
-* Coming Soon.
+* [Research Objectives, Research Methodology, Research Plan (User Needs Milestones)](https://github.com/hackforla/design-systems/wiki/Stage-1-Research-plan,-processes-and-methodology)
 
 ## UX/UI Guide
 * [Design Lead Responsibilities](https://github.com/hackforla/design-systems/wiki/Design-Lead-Responsibilities)
