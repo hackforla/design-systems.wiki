@@ -51,6 +51,6 @@
 
 <br>
 
-+ **[Awaiting page](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)**
++ **[Leaving the project](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)**
 
 </details>
