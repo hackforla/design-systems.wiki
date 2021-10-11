@@ -1,3 +1,4 @@
+
 # Research Objectives:
 
 * Here are few questions that we aim to answer:
@@ -20,3 +21,5 @@ Based on the research, we will create personas related to the roles of PM, Desig
 User Stories are tasks that a user wants to complete from their perspective. User stories are expected to create conversation about users among the team while focusing on the bigger picture.
 * **User Journey Maps:**
 User Journey Maps will be for people joining a project, people who have been on the project, and people leaving the project.
+
+### Complete research Roadmap can be accessed [Here](https://github.com/hackforla/design-systems/issues/74)
