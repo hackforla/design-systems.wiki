@@ -40,7 +40,7 @@
 <summary>Websites/blogs</summary>
 
 <br>
-+ **[A list of Design Systems](https://github.com/hackforla/design-systems/wiki/A-list-of-Design-Systems)
+* [A list of Design Systems](https://github.com/hackforla/design-systems/wiki/A-list-of-Design-Systems)
 
 
 </details>
