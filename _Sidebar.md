@@ -36,7 +36,8 @@
 
 ## Resources/links
 <details>
-<summary>Websites/blogs</summary>
+<summary>Talks, Articles, Books, Design Systems links </summary>
++ **[Talks, articles, Books](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites)
 
 <br>
 
