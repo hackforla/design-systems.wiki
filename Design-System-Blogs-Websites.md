@@ -3,6 +3,17 @@
 Jennie Yip at Figma Schema Design System conference - [Reimagining Atlassian Design System](https://www.youtube.com/watch?v=_pfyLVXTVSQ)
 <br> Discussions from the team on her talk can be found [here](https://github.com/hackforla/design-systems/discussions/170)
 
+# Books
+
+Design Systems by Alla Kholmatova
+* [There is a kindle option to buy. ](https://www.amazon.com/Design-Systems-Smashing-eBooks-Kholmatova-ebook/dp/B076H49W1G)
+* [Hard cover book ](https://www.amazon.com/Design-Systems-practical-creating-languages/dp/3945749581)
+* There is also an online version from [Smashing Magazine.](https://www.smashingmagazine.com/provide/eBooks/design-systems.pdf) 
+
+# Articles
+
+A medium article listing [Design System Content](https://medium.com/ramblings-of-a-designer/design-system-resources-and-links-6c7ff9c984d0) 
+
 # List of Design System Websites
 
 A frequently updated collection of Design System examples, articles, tools and talks.
@@ -16,12 +27,3 @@ A Figma publication for design systems creators, designers, developers, and mana
 Design Systems Checklist.
 
 * https://www.designsystemchecklist.com/
-
-
-# Books
-
-Design Systems by Alla Kholmatova
-* [There is a kindle option to buy. ](https://www.amazon.com/Design-Systems-Smashing-eBooks-Kholmatova-ebook/dp/B076H49W1G)
-* [Hard cover book ](https://www.amazon.com/Design-Systems-practical-creating-languages/dp/3945749581)
-* There is also an online version from [Smashing Magazine.](https://www.smashingmagazine.com/provide/eBooks/design-systems.pdf) 
-
