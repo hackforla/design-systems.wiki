@@ -24,13 +24,13 @@
 * The Development team within this project do not have a fixed day of the week. Together team decided on a day.
 
 ## Research Guide
-* Research Objectives
-* Research Methodology
+* [Research Objectives](https://github.com/hackforla/design-systems/wiki/Research-Objectives)
+* [Research Methodology](https://github.com/hackforla/design-systems/wiki/Research-Methodology)
 * Research Plan (User Needs Milestones
-* Links to Figma
-* The process for recruiting
-* The process for interviewing
-* The process for recording and synthesising insights
+* [Link to Figma](https://www.figma.com/file/DWs6sVSCJvH1y6J5FvapfO/UXR?node-id=0%3A1)
+* [The process of recruiting ](https://docs.google.com/document/d/1wjpJCL7FsG2ly-u0eusIt3OR1b-tsc2zPZqSHFgZOFk/edit)
+* [Interview guide](https://github.com/hackforla/design-systems/wiki/Interview-Guide)
+* Analyzing data/ insights
 
 
 ## UX/UI Guide
