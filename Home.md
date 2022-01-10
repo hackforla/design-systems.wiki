@@ -14,7 +14,7 @@
 * Accept your [Google Drive](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp?usp=sharing) invite to access the shared folder and begin reviewing the content.
 * Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047). Then, Slack our PM with "Added to Roster".
 * Enable Two Factor Authentication on your Github Account
-* Review our Project Management Board to get familiar with current initiatives.
+
 
 # Team meetings
 
