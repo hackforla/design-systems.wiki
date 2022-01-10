@@ -29,7 +29,7 @@ Research plan will be edited based on the progression of the project.
 * [Research Objectives](https://github.com/hackforla/design-systems/wiki/Research-Objectives)
 * [Research Methodology](https://github.com/hackforla/design-systems/wiki/Research-Methodology)
 * [Research Plan](https://docs.google.com/document/d/1peRWmKWLpYEjqtlszfqmSSpsPm95qagnsFCJdiyereo/edit#)
-* [Link to Figma](https://www.figma.com/file/DWs6sVSCJvH1y6J5FvapfO/UXR?node-id=0%3A1)
+* [Link to Figma](https://www.figma.com/file/DWs6sVSCJvH1y6J5FvapfO/UXR?node-id=0%3A1) https://github.com/hackforla/design-systems/wiki/Discovery-Phase-Research-Tools
 * [The process of recruiting ](https://docs.google.com/document/d/1wjpJCL7FsG2ly-u0eusIt3OR1b-tsc2zPZqSHFgZOFk/edit)
 * [Interview guide](https://github.com/hackforla/design-systems/wiki/Interview-Guide)
 * Analyzing data/ insights
