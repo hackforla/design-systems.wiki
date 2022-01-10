@@ -23,6 +23,8 @@
 * The UX/UI team within this project meet on Tuesday's at 6:00pm - 7:00pm PST via [Zoom](https://stanford.zoom.us/j/92192757260?pwd=K1FwRkw4L1hQaGk4QXpSczZiR0RIUT09)
 * The Development team within this project do not have a fixed day of the week. Together team decided on a day.
 
+# Onboarding
+
 ## Research Guide
 Research plan will be edited based on the progression of the project.
 
