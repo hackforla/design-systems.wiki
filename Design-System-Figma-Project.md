@@ -1,0 +1,4 @@
+The Design Systems team have a [Figma project](https://www.figma.com/files/project/39879901/Team-project?fuid=865434236598798678). Both the PM and the UX/UI Lead have the responsibility of managing this Figma Project. There are  two main files the UX/UI will work on:
+* Design Systems Team Figma - this is the figma file that this team solely use.
+* Design Systems Template for HfLA - this is the figma file where we place final designs/templates for other HfLA projects to use. **This should only be for final designs not exploration.
+* There are a number of 'Unused FigJam' files as Figma is allowing Unlimited files during Beta.
