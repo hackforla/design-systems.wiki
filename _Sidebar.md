@@ -26,6 +26,10 @@
 <br>
 
 + **[Design Lead Responsibilities](https://github.com/hackforla/design-systems/wiki/Design-Lead-Responsibilities)**
++ **[Design Team Figma Project](https://github.com/hackforla/design-systems/wiki/Design-System-Figma-Project)**
+
+
+
 
 </details>
 <details>
