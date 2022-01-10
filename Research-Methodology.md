@@ -1,7 +1,7 @@
 # What will be covered in this section:
 
 * The specific methodology that will be used and why it was chosen.
-* How do we imagine we can achieve the objectives? 
+* Our approach to understand and achieve the objectives
 * Who needs to be involved?
 * What are the logistics to consider?
 
