@@ -37,7 +37,7 @@ Research plan will be edited based on the progression of the project.
 
 ## UX/UI Guide
 * [Design Lead Responsibilities](https://github.com/hackforla/design-systems/wiki/Design-Lead-Responsibilities)
-* [Design System Figma File](https://www.figma.com/file/UvUJ0zT2EEIOoDQVdn6ApN/Design-Systems-Team-Figma)
+* [Design System Figma File](https://github.com/hackforla/design-systems/wiki/Design-System-Figma-Project)
 * [Design System Guide Google Doc](https://docs.google.com/document/d/14BZYFEa5s5FESeASNorEDLH6zEW0LTYcpD1NVyE66iM/edit#heading=h.hatmo7on93ey)
 
 ## Developers' Guide:
