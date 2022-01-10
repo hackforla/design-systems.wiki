@@ -18,11 +18,6 @@
 + **[How we interview and collect insights](https://github.com/hackforla/design-systems/wiki/Interview-Guide)**
 
 
-
-
-
-
-
 </details>
 
 <details>
@@ -30,7 +25,7 @@
 
 <br>
 
-+ **[Design Lead Responsibilities]()**
++ **[Design Lead Responsibilities](https://github.com/hackforla/design-systems/wiki/Design-Lead-Responsibilities)**
 
 </details>
 <details>
