@@ -10,7 +10,7 @@
 
 <br>
 
-+ **[Stage 1 Research plan, processes and methodology](https://github.com/hackforla/design-systems/wiki/Stage-1-Research-plan,-processes-and-methodology)**
++ **[Stage 1 Research plan, processes and methodology](https://github.com/hackforla/design-systems/wiki/Research-Methodology)**
 
 </details>
 
