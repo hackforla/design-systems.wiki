@@ -10,7 +10,9 @@
 
 <br>
 
-+ **[Stage 1 Research plan, processes and methodology](https://github.com/hackforla/design-systems/wiki/Research-Methodology)**
++ **[Discovery Phase Research plan, processes and methodology](https://github.com/hackforla/design-systems/wiki/Research-Methodology)**
++ **[Discovery Phase Research Objectives](https://github.com/hackforla/design-systems/wiki/Research-Objectives)**
+
 
 </details>
 
