@@ -23,7 +23,7 @@ They are the general user groups that we have identified that will be the primar
 Later we further broke down the profile of [user targets](https://docs.google.com/document/d/1H8N2dGV4LXjO--l3PPcsg3-BJR_MfGcqw331NJo7XaU/edit). Based on the secondary research that we conducted, It’s best to interview 5 people from each category. This will make it possible to make a data driven decision to move forward. Depending on the results of the screener and in case we can’t find enough participants, we like to interview at least 3 people from each category.
 
 ## Method 3: Personas
-Based on the research, we will create personas related to the roles of PM, Designer, and Developer and possibly break it down further if necessary. Personas are mostly used to turn user’s data into user interfaces.
+Based on the research, we will create personas related to the roles of PM, Designer, and Developer and possibly break it down further if necessary. Creating personas will help you to understand your users’ needs, experiences, behaviours and goals. Further reading [here.](https://www.interaction-design.org/literature/article/personas-why-and-how-you-should-use-them)
 
 ## Method 4: User Stories list
 User Stories are tasks that a user wants to complete from their perspective. Typically they are written as, “As a [persona], I [want to], [so that].” User stories are expected to create conversation about users among the team while focusing on the bigger picture.
