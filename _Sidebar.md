@@ -9,6 +9,7 @@
 <summary>Researchers' Guides</summary>
 
 <br>
+
 + **[Discovery Phase Research Objectives](https://github.com/hackforla/design-systems/wiki/Research-Objectives)**
 + **[Discovery Phase Research methodology](https://github.com/hackforla/design-systems/wiki/Research-Methodology)**
 
