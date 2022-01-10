@@ -1,5 +1,6 @@
 [Home](Home)
 
+Here is a helpful menu for you to easily navigate between content.
 **Click the arrow below each category to view links** (or view original alphabetical list by clicking "Pages" above) :
 
 ## Onboarding
