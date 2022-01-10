@@ -2,7 +2,7 @@
 
 * The specific methodology that will be used and why it was chosen.
 * Our approach to understand and achieve the objectives
-* Who needs to be involved?
+* Team members that need to be involved
 * What are the logistics to consider?
 
 ## Method 1 - Screener Survey
