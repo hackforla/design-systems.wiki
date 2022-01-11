@@ -7,7 +7,7 @@
 * Ensure the team is running efficiently and effectively
 * Create inclusive opportunities for professional development
 
-# Onboarding
+## Onboarding
 
 ## Research Guide
 Research plan will be edited based on the progression of the project.
