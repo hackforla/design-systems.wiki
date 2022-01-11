@@ -73,7 +73,7 @@ Here is a helpful menu for you to easily navigate between content.
 
 <br>
 
-+ **[Resources]()**
++ **[Resources](https://github.com/hackforla/design-systems/wiki/Project-Resources)**
 
 </details>
 
