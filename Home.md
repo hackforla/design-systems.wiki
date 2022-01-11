@@ -9,17 +9,8 @@
 
 ## Onboarding
 
-## Research Guide
-Research plan will be edited based on the progression of the project.
 
-* [Research Objectives](https://github.com/hackforla/design-systems/wiki/Research-Objectives)
-* [Research Methodology](https://github.com/hackforla/design-systems/wiki/Research-Methodology)
-* [Research Plan](https://docs.google.com/document/d/1peRWmKWLpYEjqtlszfqmSSpsPm95qagnsFCJdiyereo/edit#)
-* [Our research tools](https://github.com/hackforla/design-systems/wiki/Discovery-Phase-Research-Tools)
-* [Our process of recruiting ](https://github.com/hackforla/design-systems/wiki/Research-How-to-recruit)
-* [Interview guide](https://github.com/hackforla/design-systems/wiki/Interview-Guide)
-* Analyzing data/ insights
-
+## Role Based work
 
 ## UX/UI Guide
 * [Design Lead Responsibilities](https://github.com/hackforla/design-systems/wiki/Design-Lead-Responsibilities)
