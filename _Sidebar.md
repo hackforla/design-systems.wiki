@@ -59,7 +59,7 @@ Here is a helpful menu for you to easily navigate between content.
 
 </details>
 
-## Resources/links
+## Tools & Resources
 <details>
 <summary>Talks, Articles, Books, Design Systems links </summary>
 
