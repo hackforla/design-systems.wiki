@@ -17,7 +17,7 @@
 
 * [Research](https://github.com/hackforla/design-systems/wiki/Research-Role-Overview)
 * [UX/UI](https://github.com/hackforla/design-systems/wiki/UX-UI-Role-Overview)
-* Development
+* [Development](https://github.com/hackforla/design-systems/wiki/Developer-Role-Overview)
 * Product Manager
 
 ## Quick links
