@@ -12,6 +12,11 @@
 
 ## Role Based work
 
+* [Research](https://github.com/hackforla/design-systems/wiki/Research-Role-Overview)
+* UX/UI 
+* Development
+* Product Manager
+
 ## Quick links
 * [Design System Guide Google Doc](https://docs.google.com/document/d/14BZYFEa5s5FESeASNorEDLH6zEW0LTYcpD1NVyE66iM/edit#heading=h.hatmo7on93ey)
 
