@@ -61,12 +61,21 @@ Here is a helpful menu for you to easily navigate between content.
 
 ## Tools & Resources
 <details>
-<summary> Tools and Resources </summary>
+<summary> Project Tools and Resources </summary>
 
 <br>
 
 + **[Resources](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites)**
 + **[Design Systems Talks, Articles, Books](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites)**
++ **[A list of Design Systems](https://github.com/hackforla/design-systems/wiki/A-list-of-Design-Systems)**
+
+</details>
+
+<details>
+<summary> Design Systems Resources </summary>
+
+<br>
+
 + **[A list of Design Systems](https://github.com/hackforla/design-systems/wiki/A-list-of-Design-Systems)**
 
 </details>
