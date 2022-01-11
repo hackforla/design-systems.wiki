@@ -26,10 +26,9 @@ Research plan will be edited based on the progression of the project.
 
 
 ## Quick links
+* [Design System Guide Google Doc](https://docs.google.com/document/d/14BZYFEa5s5FESeASNorEDLH6zEW0LTYcpD1NVyE66iM/edit#heading=h.hatmo7on93ey)
+
 
 ## Key Resources
 * [Design System Figma Project](https://www.figma.com/files/project/39879901/Team-project?fuid=865434236598798678)
 * [Design System Google Drive]()
-* [Design System Guide Google Doc](https://docs.google.com/document/d/14BZYFEa5s5FESeASNorEDLH6zEW0LTYcpD1NVyE66iM/edit#heading=h.hatmo7on93ey)
-* [Branding and Assets folder](https://drive.google.com/drive/folders/1Fbqa5nAgt1KoOsIAYgfQXwGBRPCTnjOd?usp=sharing)
-* Logo font credit: [Sax Mono](https://www.fontsquirrel.com/fonts/saxMono)
