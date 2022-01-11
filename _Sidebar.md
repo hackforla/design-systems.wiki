@@ -76,7 +76,11 @@ Here is a helpful menu for you to easily navigate between content.
 <summary>Product Manager's Guides</summary>
 
 <br>
+
++ **[Product Manager Role Overview](https://github.com/hackforla/design-systems/wiki/Product-Manager-Role-Overview)**
 + **[Product Manager's Responsibilities](DEV-Responsibilities)**
+
+
 
 </details>
 
