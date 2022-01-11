@@ -22,7 +22,7 @@
 
 ## Quick links
 
-* [Research Plan ]https://github.com/hackforla/design-systems/wiki/Research-Plan)
+* [Research Plan](https://github.com/hackforla/design-systems/wiki/Research-Plan)
 * [Design System Guide Google Doc](https://docs.google.com/document/d/14BZYFEa5s5FESeASNorEDLH6zEW0LTYcpD1NVyE66iM/edit#heading=h.hatmo7on93ey)
 
 
