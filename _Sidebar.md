@@ -26,7 +26,7 @@ Here is a helpful menu for you to easily navigate between content.
 
 <br>
 
-+ **[Discovery Phase Research Objectives](https://github.com/hackforla/design-systems/wiki/Research-Objectives)**
++ **[Discovery Phase Research Objectives](https://github.com/hackforla/design-systems/wiki/Discovery-Stage-Research-Objectives)**
 + **[Discovery Phase Research methodology](https://github.com/hackforla/design-systems/wiki/Research-Methodology)**
 + **[Discovery Phase Research plan](https://github.com/hackforla/design-systems/wiki/Research-Plan)**
 + **[Discovery Phase Research tools](https://github.com/hackforla/design-systems/wiki/Discovery-Phase-Research-Tools)**
