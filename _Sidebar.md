@@ -16,6 +16,7 @@ Here is a helpful menu for you to easily navigate between content.
 + **[Getting Started](https://github.com/hackforla/design-systems/wiki/Getting-Started)**
 + **[Meet the team]()**
 + **[Your first ticket]()**
++ **[Project Terminology]()**
 
 </details>
 
