@@ -7,7 +7,7 @@
 * Ensure the team is running efficiently and effectively
 * Create inclusive opportunities for professional development
 
-## Onboarding
+## New here? Start Onboarding:
 * Getting Started
 * Meet the team
 * Your first ticket
