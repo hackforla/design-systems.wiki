@@ -7,9 +7,17 @@ Here is a helpful menu for you to easily navigate between content.
 ## Project Overview
 
 ## Onboarding
+<details>
+<summary>Onboarding</summary>
+
+<br>
+
+
 + **[Getting Started]()**
 + **[Meet the team]()**
 + **[Your first ticket]()**
+
+</details>
 
 ## Team Guides
 <details>
