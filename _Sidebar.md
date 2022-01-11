@@ -25,7 +25,7 @@ Here is a helpful menu for you to easily navigate between content.
 <summary>Researchers' Guides</summary>
 
 <br>
-
++ **[Research Role Overview]()**
 + **[Discovery Phase Research Objectives](https://github.com/hackforla/design-systems/wiki/Discovery-Stage-Research-Objectives)**
 + **[Discovery Phase Research methodology](https://github.com/hackforla/design-systems/wiki/Discovery-Stage-Research-Methodology)**
 + **[Discovery Phase Research plan](https://github.com/hackforla/design-systems/wiki/Research-Plan)**
@@ -41,6 +41,7 @@ Here is a helpful menu for you to easily navigate between content.
 
 <br>
 
++ **[UX/UI Role Overview]()**
 + **[Design Lead Responsibilities](https://github.com/hackforla/design-systems/wiki/Design-Lead-Responsibilities)**
 + **[Design Team Figma Project](https://github.com/hackforla/design-systems/wiki/Design-System-Figma-Project)**
 
@@ -53,6 +54,7 @@ Here is a helpful menu for you to easily navigate between content.
 
 <br>
 
++ **[Developer Role Overview]()**
 + **[Contributing to the Design Systems Repository](Developer-Contributing-Guide)**
 + **[What are DEV Responsibilities](DEV-Responsibilities)**
 + **[Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)**
