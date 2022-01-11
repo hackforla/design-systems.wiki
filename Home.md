@@ -23,18 +23,12 @@ Research plan will be edited based on the progression of the project.
 
 ## UX/UI Guide
 * [Design Lead Responsibilities](https://github.com/hackforla/design-systems/wiki/Design-Lead-Responsibilities)
-* [Design System Figma File](https://github.com/hackforla/design-systems/wiki/Design-System-Figma-Project)
-* [Design System Guide Google Doc](https://docs.google.com/document/d/14BZYFEa5s5FESeASNorEDLH6zEW0LTYcpD1NVyE66iM/edit#heading=h.hatmo7on93ey)
 
-## Developers' Guide:
-
-* [Contributing to the Design Systems Repository](Developer-Contributing-Guide)
-* [What are DEV Responsibilities](DEV-Responsibilities)
-* [Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)
-* [Stage 2 Research, Findings & Conclusion: Documentation Tools](Documentation-Tools)
 
 ## Quick links
 
 ## Key Resources
+* [Design System Figma File](https://github.com/hackforla/design-systems/wiki/Design-System-Figma-Project)
+* [Design System Guide Google Doc](https://docs.google.com/document/d/14BZYFEa5s5FESeASNorEDLH6zEW0LTYcpD1NVyE66iM/edit#heading=h.hatmo7on93ey)
 * [Branding and Assets folder](https://drive.google.com/drive/folders/1Fbqa5nAgt1KoOsIAYgfQXwGBRPCTnjOd?usp=sharing)
 * Logo font credit: [Sax Mono](https://www.fontsquirrel.com/fonts/saxMono)
