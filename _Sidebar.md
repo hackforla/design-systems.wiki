@@ -64,7 +64,7 @@ Here is a helpful menu for you to easily navigate between content.
 
 <br>
 
-+ **[Developer Role Overview]()**
++ **[Developer Role Overview](https://github.com/hackforla/design-systems/wiki/Developer-Role-Overview)**
 + **[Contributing to the Design Systems Repository](Developer-Contributing-Guide)**
 + **[What are DEV Responsibilities](DEV-Responsibilities)**
 + **[Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)**
