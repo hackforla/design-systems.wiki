@@ -30,7 +30,7 @@ Here is a helpful menu for you to easily navigate between content.
 + **[Discovery Phase Research methodology](https://github.com/hackforla/design-systems/wiki/Discovery-Stage-Research-Methodology)**
 + **[Discovery Phase Research plan](https://github.com/hackforla/design-systems/wiki/Research-Plan)**
 + **[Discovery Phase Research tools](https://github.com/hackforla/design-systems/wiki/Discovery-Phase-Research-Tools)**
-+ **[How we recruit](https://github.com/hackforla/design-systems/wiki/Research-How-to-recruit)**
++ **[How we recruit](https://github.com/hackforla/design-systems/wiki/How-to-we-recruit)**
 + **[How we interview and collect insights](https://github.com/hackforla/design-systems/wiki/Interview-Guide)**
 
 
