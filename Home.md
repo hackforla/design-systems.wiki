@@ -8,7 +8,10 @@
 * Create inclusive opportunities for professional development
 
 ## Onboarding
-
+* Getting Started
+* Meet the team
+* Your first ticket
+* Project Terminology
 
 ## Role Based work
 
