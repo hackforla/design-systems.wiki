@@ -8,17 +8,17 @@
 * Create inclusive opportunities for professional development
 
 ## New here? Start Onboarding:
-* Getting Started
-* Meet the team
-* Your first ticket
-* Project Terminology
+* [Getting Started]
+* [Meet the team]
+* [Your first ticket]
+* [Project Terminology]
 
 ## Role Based work
 
 * [Research](https://github.com/hackforla/design-systems/wiki/Research-Role-Overview)
 * [UX/UI](https://github.com/hackforla/design-systems/wiki/UX-UI-Role-Overview)
 * [Development](https://github.com/hackforla/design-systems/wiki/Developer-Role-Overview)
-* Product Manager
+* [Product Manager](https://github.com/hackforla/design-systems/wiki/Product-Manager-Role-Overview)
 
 ## Quick links
 
