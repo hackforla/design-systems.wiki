@@ -27,3 +27,9 @@ A Figma publication for design systems creators, designers, developers, and mana
 Design Systems Checklist.
 
 * https://www.designsystemchecklist.com/
+
+
+| Name.         | Role          |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
