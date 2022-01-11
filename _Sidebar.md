@@ -19,7 +19,7 @@ Here is a helpful menu for you to easily navigate between content.
 
 </details>
 
-## Team Guides
+## Role Specific Guides
 <details>
 <summary>Researchers' Guides</summary>
 
