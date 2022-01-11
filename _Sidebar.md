@@ -59,6 +59,14 @@ Here is a helpful menu for you to easily navigate between content.
 
 </details>
 
+<details>
+<summary>Product Manager's Guides</summary>
+
+<br>
++ **[Product Manager's Responsibilities](DEV-Responsibilities)**
+
+</details>
+
 ## Tools & Resources
 <details>
 <summary> Project Tools and Resources </summary>
