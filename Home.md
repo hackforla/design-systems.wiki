@@ -48,10 +48,6 @@ Research plan will be edited based on the progression of the project.
 * [Branding and Assets folder](https://drive.google.com/drive/folders/1Fbqa5nAgt1KoOsIAYgfQXwGBRPCTnjOd?usp=sharing)
 * Logo font credit: [Sax Mono](https://www.fontsquirrel.com/fonts/saxMono)
 
-## Design Systems Resources/Links
-* [A list of design system websites](https://github.com/hackforla/design-systems/wiki/A-list-of-Design-Systems)
-* [List of Design System resources](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites)
+## Quick links
 
-
-## Leaving the project
-* [Handing over process](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)
+## Key Resources
