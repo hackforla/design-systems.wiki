@@ -25,7 +25,7 @@ Here is a helpful menu for you to easily navigate between content.
 + **[Getting Started](https://github.com/hackforla/design-systems/wiki/Getting-Started)**
 + **[Meet the team](https://github.com/hackforla/design-systems/wiki/Meet-the-team)**
 + **[Your first ticket](https://github.com/hackforla/design-systems/wiki/Your-first-Issue-(ticket))**
-+ **[Project Terminology]()**
++ **[Project Terminology](https://github.com/hackforla/design-systems/wiki/Project-terminology)**
 
 </details>
 
