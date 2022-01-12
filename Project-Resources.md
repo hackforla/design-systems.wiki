@@ -1,8 +1,18 @@
 ## Orientation
 
-[Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047)
-[Project Terminology](https://github.com/hackforla/design-systems/wiki/Project-terminology)
+* [Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047)
+* [Project Terminology](https://github.com/hackforla/design-systems/wiki/Project-terminology)
+* [Google Drive](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp)
 
+## Research
+
+## Product Manager
+
+[An old Kan Ban set up presentation](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5fb2eb59b0_0_62)
+
+## UX/UI Designer
+
+* [Design System Guide Google Doc](https://docs.google.com/document/d/14BZYFEa5s5FESeASNorEDLH6zEW0LTYcpD1NVyE66iM/edit#heading=h.hatmo7on93ey)
 
 
 ## Design Systems Branding and Assets
@@ -11,6 +21,6 @@
 
 
 
-* [Design System Figma File](https://github.com/hackforla/design-systems/wiki/Design-System-Figma-Project)
-* [Design System Guide Google Doc](https://docs.google.com/document/d/14BZYFEa5s5FESeASNorEDLH6zEW0LTYcpD1NVyE66iM/edit#heading=h.hatmo7on93ey)
+* [Design System Figma File](https://www.figma.com/files/project/39879901/Team-project?fuid=865434236598798678)
+
 
