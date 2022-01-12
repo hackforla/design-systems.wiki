@@ -16,12 +16,15 @@ Ok great, what do you get from joining? It's simple, for whatever reason you are
 
 
 ## Getting Started
-* Read the [Project One Sheet](https://docs.google.com/document/d/1DsKRts479ibNi2EIdOzGeWv9sEY_eMMmy6mw_x6fFqo/edit#)
-* Slack our PM [Hana Stevenson](https://hackforla.slack.com/archives/DJ32EQPSL) asking if there is available volunteer opportunities.
-* Join the [#Design Systems](https://hackforla.slack.com/archives/CH2U1CB9Q) slack channel and introduce yourself
-* Accept your [Google Drive](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp?usp=sharing) invite to access the shared folder and begin reviewing the content.
-* Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047). Then, Slack our PM with "Added to Roster".
-* Enable Two Factor Authentication on your Github Account
+1. If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), please do so.
+1. Make sure you can make the appropriate meeting times.
+1. Read the [Project One Sheet](https://docs.google.com/document/d/1DsKRts479ibNi2EIdOzGeWv9sEY_eMMmy6mw_x6fFqo/edit#) to get an understanding of the project to decide if this project is right for you.
+1. Slack our PM [Hana Stevenson](https://hackforla.slack.com/archives/DJ32EQPSL) asking if there are available volunteer opportunities and send your Linkedin or portfolio link (if you have one, don't worry if you don't). Once the PM has accepted you onto the project move to the next step below.
+1. Join the [#Design Systems](https://hackforla.slack.com/archives/CH2U1CB9Q) slack channel and introduce yourself.
+1. Accept your [Google Drive](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp?usp=sharing) invite to access the shared folder and admin drive (only if required for your role).
+1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047). Then, Slack our PM with "Added to Roster",to ensure you get added to our Github (if you don't have a Github account, now's the time). Make sure you enable Two Factor Authentication on your Github Account.
+1. Review [How Hack for LA](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit) uses Kanban.
+1. If you have any problems, slack the PM with comments to improve onboarding experiences.
 
 
 
