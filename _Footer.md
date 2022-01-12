@@ -1,1 +1,1 @@
-Testing to see what this footer looks like
+The Wiki is a working document and we would love to improve it. Please compile any questions and suggestions you may have and submit it to the  PM.
