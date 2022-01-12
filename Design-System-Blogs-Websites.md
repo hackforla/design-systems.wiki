@@ -29,10 +29,6 @@ Design Systems Checklist.
 * https://www.designsystemchecklist.com/
 
 
-| Name.         | Role          |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 
 
