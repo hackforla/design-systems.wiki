@@ -99,7 +99,7 @@ Here is a helpful menu for you to easily navigate between content.
 <br>
 
 + **[Design Systems Talks, Articles, Books](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites)**
-+ **[A list of External Design Systems](https://github.com/hackforla/design-systems/wiki/A-list-of-Design-Systems)**
++ **[A list of External Design Systems](https://github.com/hackforla/design-systems/wiki/A-list-of-External-Design-Systems)**
 
 </details>
 
