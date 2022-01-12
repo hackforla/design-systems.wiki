@@ -29,3 +29,7 @@
 ## Key Resources
 * [Design System Figma Project](https://www.figma.com/files/project/39879901/Team-project?fuid=865434236598798678)
 * [Design System Google Drive]()
+
+
+
+_This page should only be edited by the PM, the Leads and Bonnie._
