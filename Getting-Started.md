@@ -1,3 +1,7 @@
+Introduction
+Welcome to the Design Systems team! This guide will help get you up to speed on what you need to know to get started as a project team member.
+
+
 # Getting Started
 * Read the [Project One Sheet](https://docs.google.com/document/d/1DsKRts479ibNi2EIdOzGeWv9sEY_eMMmy6mw_x6fFqo/edit#)
 * Slack our PM [Hana Stevenson](https://hackforla.slack.com/archives/DJ32EQPSL) asking if there is available volunteer opportunities.
