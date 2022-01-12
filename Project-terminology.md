@@ -1,8 +1,5 @@
-Add content
 
-
-
-## The below terms describe parts of the software development lifecycle for HFLA Website 2.0.
+## The below terms describe parts of the software development lifecycle for the Design System Project.
 
 _**feature**_
 
@@ -141,7 +138,7 @@ _**velocity**_
 The average amount of work a scrum team completes during a sprint. This can be measured in either "story points" or number of issues. [2]
 
 ### References
-Altexsoft blog. https://www.altexsoft.com/blog/. Retrieved 1 December 2019.
-Atlassian Agile Coach. https://www.atlassian.com/agile. Retrieved 1 December 2019.
-Scrum (software development). Wikipedia. https://en.wikipedia.org/wiki/Scrum_(software_development). Retrieved 1 December 2019.
-User-centered design (UCD) or user-driven development (UDD). Wikipedia. https://en.wikipedia.org/wiki/User-centered_design. Retrieved 23 March 2020.
+1. Altexsoft blog. https://www.altexsoft.com/blog/. Retrieved 1 December 2019.
+1. Atlassian Agile Coach. https://www.atlassian.com/agile. Retrieved 1 December 2019.
+1. Scrum (software development). Wikipedia. https://en.wikipedia.org/wiki/Scrum_(software_development). Retrieved 1 December 2019.
+1. User-centered design (UCD) or user-driven development (UDD). Wikipedia. https://en.wikipedia.org/wiki/User-centered_design. Retrieved 23 March 2020.
