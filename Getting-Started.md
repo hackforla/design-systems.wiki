@@ -12,7 +12,7 @@ Whilst we are a volunteer organization we do have some expectations:
 * Comply with the Hack for LA [code of conduct](https://github.com/hackforla/codeofconduct)
 * If you are coming to our meetings to figure out if you want to be on our team, please let the PM know you are observing.
 
-Ok great, this sounds pretty straight forward, now what do you get from joining? It's simple, for whatever reason you are joining, the more you put in the more you get out. This team has seen many success stories from the time and effort dedicated to this project. Read a couple of our [success stories.](https://github.com/hackforla/design-systems/wiki/Success-Stories)
+Ok great, this sounds pretty straight forward, now what do you get from joining? It's simple, for whatever reason you are joining, the more you put in the more you get out. This team has seen many success stories from the time and effort dedicated to this project. Read a couple of our [success stories.](https://github.com/hackforla/design-systems/wiki/Success-Stories) 
 
 ## Team meetings
 Please make sure you are able to join the entire team meeting as well as your role based team meeting. We understand you have an outside life and on the odd occasion you might not be able to make it, but it is expected that you attend the meetings.
