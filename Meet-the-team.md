@@ -1,3 +1,9 @@
+The team is divided into three disciplines:
+
+1. Research (UXR)
+1. UX/UI Design (UXD)
+1. Development
+
 
 ## # Current Team
 | Name          | Role          | 
