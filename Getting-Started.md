@@ -1,6 +1,19 @@
 Introduction
 Welcome to the Design Systems team! This guide will help get you up to speed on what you need to know to get started as a project team member.
 
+Whilst we are a volunteer organisation we do have some expectations:  
+
+* Abide by our Norms
+* Contribute the number of hours agreed to (see Hack for LA onboarding slides)
+* Attend the weekly meetings for this team (different roles have different meetings. See our meeting times for details)
+* Work on the issue assigned to you
+* Update the issue with your progress
+* Comply with the Hack for LA code of conduct
+* Join only one project team at Hack for LA
+* If you are coming to our meetings to figure out if you want to be on our team, please let us know you are observing
+
+Ok great, what do you get from joining? It's simple, for whatever reason you are joining, the more you put in the more you get out. This team have seen many success stories from the time and effort dedicated to this project. Read a couple of our success stories.
+
 Welcome, expectations, success stories, team meeting times, get started.
 ## Getting Started
 * Read the [Project One Sheet](https://docs.google.com/document/d/1DsKRts479ibNi2EIdOzGeWv9sEY_eMMmy6mw_x6fFqo/edit#)
