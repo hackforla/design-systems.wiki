@@ -11,7 +11,7 @@ Here is a helpful menu for you to easily navigate between content.
 <br>
 
 
-+ **[Introduction and history]()**
++ **[Introduction and history](https://github.com/hackforla/design-systems/wiki/Introduction-and-History)**
 
 </details>
 
