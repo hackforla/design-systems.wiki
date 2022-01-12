@@ -36,4 +36,4 @@ To view the members of the team visit [Meet the Team](https://github.com/hackfor
 1. If you have any problems, slack the PM with comments to improve onboarding experiences.
 
 
-Well you have made it this far, wasn't too painful was it? Time now to [your first ticket!](https://github.com/hackforla/design-systems/wiki/Your-first-Issue-(ticket))
+Well you have made it this far, wasn't too painful was it? Time now to [your first tickets!](https://github.com/hackforla/design-systems/wiki/Your-first-Issues-(ticket))
