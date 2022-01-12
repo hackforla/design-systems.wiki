@@ -1,5 +1,5 @@
 
-# Current Team
+## # Current Team
 | Name          | Role          | 
 | ------------- | ------------- |  
 | Hana Stevenson  | PM  | 
@@ -13,7 +13,7 @@
 
 For contact details of each member and the Alumni please visit the [Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047) in the Google drive. 
 
-# Latest Alumni
+## # Latest Alumni
 
 | Name          | Role          | 
 | ------------- | ------------- |  
