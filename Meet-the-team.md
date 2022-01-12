@@ -8,8 +8,16 @@
 | Jeanette Renema  | Researcher  
 | Anthony Navarro-Liu  | Researcher  
 | Ryan Curtis  | UX/UI Lead   
-| Anh Hoang  | Designer | 
 |Bernard Adesina  | Designer  | 
 
 
-For contact details of each member and the Design Systems Alumni please visit the [Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047) in the Google drive. 
+For contact details of each member and the Alumni please visit the [Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047) in the Google drive. 
+
+# Latest Alumni
+
+| Name          | Role          | 
+| ------------- | ------------- |  
+| Anh Hoang  | Designer | 
+| Danielle Nedivi  | UX/UI Lead  | 
+| Qiqi Zheng  | Dev Lead  | 
+  
