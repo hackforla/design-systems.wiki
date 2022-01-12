@@ -3,7 +3,13 @@ No matter what your role is you will need to explore the world of design systems
 
 There are a number of tickets you can pick up
 
-## Read
+***
+
+## Note for PM.
+
+New joiners may accidentally delete or override the original tickets, below is a copy of the content for the tickets.
+
+### Read
 
 Design Systems by Alla Kholmatova is one of the key books people refer to when discussing design systems.
 
@@ -18,14 +24,12 @@ Design Systems by Alla Kholmatova is one of the key books people refer to when d
 * There is also an online version from [Smashing Magazine.](https://www.smashingmagazine.com/provide/eBooks/design-systems.pdf) 
 
 
-
-
-## Video
+### Video
 
 If you were to Google Design Systems, there are many videos out there, feel free to educate yourself. Last year Figma ran a Design Systems conference. One video that stood out was Reimagining Atlassian Design System- Jennie Yip
 
 **Action Items**
 
 *  Watch [Reimagining Atlassian Design System- Jennie Yip](https://www.youtube.com/watch?v=_pfyLVXTVSQ)
-*  Add your comments and key learnings to[Discussion thread] (https://github.com/hackforla/design-systems/discussions/170)
+*  Add your comments and key learnings to [Discussion thread](https://github.com/hackforla/design-systems/discussions/170)
 
