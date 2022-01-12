@@ -21,9 +21,9 @@ For contact details of each member and the Alumni please visit the [Roster](http
 
 ##  Latest Alumni
 
-| Name          | Role          | 
-| ------------- | ------------- |  
-| Anh Hoang  | Designer | 
-| Danielle Nedivi  | UX/UI Lead  | 
-| Qiqi Zheng  | Dev Lead  | 
+| Name          | Role          | Linkedin    |
+| ------------- | ------------- |  ------------- |
+| Anh Hoang  | Designer | [View Profile](https://www.linkedin.com/in/anhhoang-design/)
+| Danielle Nedivi  | UX/UI Lead  | [View Profile](https://www.linkedin.com/in/daniellenedivi/)
+| Qiqi Zheng  | Dev Lead  | [View Profile](https://www.linkedin.com/in/daniellenedivi/)
   
