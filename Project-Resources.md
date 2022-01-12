@@ -6,6 +6,8 @@
 * [Design System Figma Project](https://www.figma.com/files/project/39879901/Team-project?fuid=865434236598798678)
 
 ## Research
+* [Research Discovery Stage FigJam File](https://www.figma.com/file/DWs6sVSCJvH1y6J5FvapfO/Research-Discovery-Phase-FigJam)
+
 
 ## Product Manager
 
@@ -14,8 +16,8 @@
 ## UX/UI Designer
 
 * [Design System Guide Google Doc](https://docs.google.com/document/d/14BZYFEa5s5FESeASNorEDLH6zEW0LTYcpD1NVyE66iM/edit#heading=h.hatmo7on93ey)
-* [Design System Working Figma File](https://www.figma.com/file/UvUJ0zT2EEIOoDQVdn6ApN/Design-Systems-Team-Figma)
-* [Design System Working FigJam File](https://www.figma.com/file/mmvbxZ6lctjQneEeqTjC8O/UX-UI-Discovery-FigJam)
+* [UX/UI System Working Figma File](https://www.figma.com/file/UvUJ0zT2EEIOoDQVdn6ApN/Design-Systems-Team-Figma)
+* [UX/UI Exploratory FigJam File](https://www.figma.com/file/mmvbxZ6lctjQneEeqTjC8O/UX-UI-Discovery-FigJam)
 
 
 ## Design Systems Branding and Assets
