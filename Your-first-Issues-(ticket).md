@@ -9,7 +9,7 @@ For this project you will need to:
 * Complete a Role area ticket to understand the history, the current status and the future plans.
 * Understand what a design system is and their purpose.
 
-No matter what your role is you will need to explore the world of design systems and understand what they are. This first ticket is broken down into multiple tickets for you to take at your own speed. View the first tickets here. 
+No matter what your role is you will need to explore the world of design systems and understand what they are. This first ticket is broken down into multiple tickets for you to take at your own speed. [View the first tickets here](https://github.com/hackforla/design-systems/wiki/Your-First-Issue---Understanding-Design-Systems)
 
 The second tickets are based on your role. So who are you? Click the link that applies to you to find a sequence of immediate action steps:
 
