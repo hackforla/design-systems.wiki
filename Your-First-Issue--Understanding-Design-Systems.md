@@ -9,15 +9,21 @@ There are a number of Issues you can pick up
 
 New joiners may accidentally delete or override the original tickets, below is a copy of the content for the Issues.
 
-### Read
+## My first Issue - Design System Reading
 
-Design Systems by Alla Kholmatova is one of the key books people refer to when discussing design systems.
+Welcome to one of your first Issues. From reading the [Onboarding section](https://github.com/hackforla/design-systems/wiki#new-here-start-onboarding) in the Wiki you should know that the purpose of these first Issues is for you to understand what a design system is and their purpose. No matter what your role is you will need to explore the world of design systems and understand what they are.
+
+This Issue is the template. Do not use this Issue as your own. Copy this Issue. 
+If you do not know how ask the PM or a Lead. If by chance you move this ticket or something happens, don't worry just let the PM or Lead know.
+
+'Design Systems' by Alla Kholmatova is one of the key books people refer to when discussing design systems.
 
 **Action Items**
 * Read chapter 1 and add your comments and key learnings to [Discussion thread](https://github.com/hackforla/design-systems/discussions/198)
-* Download and read Invision [Design Systems Handbook](https://www.designbetter.co/design-systems-handbook)
+
 
 Optional but useful:
+* Download and read Invision [Design Systems Handbook](https://www.designbetter.co/design-systems-handbook)
 * Defining [Design Systems](https://medium.com/eightshapes-llc/defining-design-systems-6dd4b03e0ff6) - 7 minute read
 * Read or listen to this 15 minute podcast [Design Systems](https://podcast.clearleft.com/season01/episode01/)
 * Read [Picking Parts, Products & People](https://medium.com/eightshapes-llc/picking-parts-products-people-a06721e81742) A 6 minute read.
