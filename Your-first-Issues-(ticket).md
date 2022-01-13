@@ -11,6 +11,11 @@ For this project you will need to:
 
 No matter what your role is you will need to explore the world of design systems and understand what they are. This first Issue is broken down into multiple Issues for you to take at your own speed. [View the first Issues here](https://github.com/hackforla/design-systems/wiki/Your-First-Issue--Understanding-Design-Systems)
 
+Here are your two first Issues:
+
+* [My first Issue - Design System Reading](https://github.com/hackforla/design-systems/projects/1#card-74701745)
+* [My first Issue - Design System Video](https://github.com/hackforla/design-systems/projects/1#card-75997306)
+
 The second Issues are based on your role. So who are you? Click the link that applies to you to find a sequence of immediate action steps:
 
 * Research
