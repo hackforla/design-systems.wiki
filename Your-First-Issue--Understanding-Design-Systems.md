@@ -1,13 +1,13 @@
-The purpose of these first tickets is for you to understand what a design system is and their purpose.
-No matter what your role is you will need to explore the world of design systems and understand what they are. This first ticket is broken down into multiple tickets for you to take at your own speed. 
+The purpose of these first Issues is for you to understand what a design system is and their purpose.
+No matter what your role is you will need to explore the world of design systems and understand what they are. This first Issue is broken down into multiple Issues for you to take at your own speed. 
 
-There are a number of tickets you can pick up
+There are a number of Issues you can pick up
 
 ***
 
 ## Note for PM.
 
-New joiners may accidentally delete or override the original tickets, below is a copy of the content for the tickets.
+New joiners may accidentally delete or override the original tickets, below is a copy of the content for the Issues.
 
 ### Read
 
