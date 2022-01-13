@@ -1,14 +1,4 @@
-The purpose of these first Issues is for you to understand what a design system is and their purpose.
-No matter what your role is you will need to explore the world of design systems and understand what they are. This first Issue is broken down into multiple Issues for you to take at your own speed. 
-
-Here are your two first Issues:
-
-* [My first Issue - Design System Reading](https://github.com/hackforla/design-systems/projects/1#card-74701745)
-* [My first Issue - Design System Video](https://github.com/hackforla/design-systems/projects/1#card-75997306)
-
-***
-
-## Note for PM.
+## Note for PM or Lead.
 
 New joiners may accidentally delete or override the original tickets, below is a copy of the content for the Issues.
 
