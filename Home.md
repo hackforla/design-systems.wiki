@@ -10,7 +10,7 @@
 ## New here? Start Onboarding:
 * [Getting Started](https://github.com/hackforla/design-systems/wiki/Getting-Started)
 * [Meet the team](https://github.com/hackforla/design-systems/wiki/Meet-the-team)
-* [Your first ticket](https://github.com/hackforla/design-systems/wiki/Your-first-Issue-(ticket))
+* [Your first tickets](https://github.com/hackforla/design-systems/wiki/Your-first-Issues-(ticket))
 * [Project Terminology](https://github.com/hackforla/design-systems/wiki/Project-terminology)
 
 ## Role Based work
