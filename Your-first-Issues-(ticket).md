@@ -10,7 +10,7 @@ For this project you will need to:
 * Understand what a design system is and their purpose.
 
 No matter what your role is you will need to explore the world of design systems and understand what they are. This first Issue is broken down into multiple Issues for you to take at your own speed. This first Issue is broken down into multiple Issues for you to take at your own speed. These Issues are the template. Do not use this Issue as your own. Copy this Issue.
-If you do not know how ask the PM or a Lead. If by chance you move this ticket or something happens, don't worry just let the PM or Lead know.
+If you do not know how, ask the PM or a Lead. If by chance you move this ticket or something happens, don't worry just let the PM or Lead know.
 
 Here are your two first Issues:
 
