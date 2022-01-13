@@ -36,8 +36,7 @@ Here is a helpful menu for you to easily navigate between content.
 <br>
 
 + **[Research Role Overview](https://github.com/hackforla/design-systems/wiki/Research-Role-Overview)**
-+ **[Discovery Phase Research Objectives](https://github.com/hackforla/design-systems/wiki/Discovery-Stage-Research-Objectives)**
-+ **[Discovery Phase Research methodology](https://github.com/hackforla/design-systems/wiki/Discovery-Stage-Research-Methodology)**
++ **[Research Discovery Phase](https://github.com/hackforla/design-systems/wiki/Research-Discovery-phase)**
 + **[Discovery Phase Research plan](https://github.com/hackforla/design-systems/wiki/Research-Plan)**
 + **[Discovery Phase Research tools](https://github.com/hackforla/design-systems/wiki/Discovery-Phase-Research-Tools)**
 + **[How we recruit](https://github.com/hackforla/design-systems/wiki/How-to-we-recruit)**
