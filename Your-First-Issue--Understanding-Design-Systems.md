@@ -16,6 +16,8 @@ Design Systems by Alla Kholmatova is one of the key books people refer to when d
 **Action Items**
 * Read chapter 1 and add your comments and key learnings to [Discussion thread](https://github.com/hackforla/design-systems/discussions/198)
 * Download and read Invision [Design Systems Handbook](https://www.designbetter.co/design-systems-handbook)
+
+Optional but useful:
 * Defining [Design Systems](https://medium.com/eightshapes-llc/defining-design-systems-6dd4b03e0ff6) - 7 minute read
 * Read or listen to this 15 minute podcast [Design Systems](https://podcast.clearleft.com/season01/episode01/)
 * Read [Picking Parts, Products & People](https://medium.com/eightshapes-llc/picking-parts-products-people-a06721e81742) A 6 minute read.
@@ -27,6 +29,8 @@ Design Systems by Alla Kholmatova
 * [Hard cover book ](https://www.amazon.com/Design-Systems-practical-creating-languages/dp/3945749581)
 * There is also an online version from [Smashing Magazine.](https://www.smashingmagazine.com/provide/eBooks/design-systems.pdf) 
 
+
+***
 
 ### Video
 
