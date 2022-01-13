@@ -17,6 +17,8 @@ Here are your two first Issues:
 * [My first Issue - Design System Reading](https://github.com/hackforla/design-systems/projects/1#card-74701745)
 * [My first Issue - Design System Video](https://github.com/hackforla/design-systems/projects/1#card-75997306)
 
+**Note for PM or Lead:** If new joiners accidentally delete or override the original tickets, [here is a copy](https://github.com/hackforla/design-systems/wiki/Your-First-Issue--Understanding-Design-Systems) of the content for the Issues.
+
 The second Issues are based on your role. So who are you? Click the link that applies to you to find a sequence of immediate action steps:
 
 * Research
