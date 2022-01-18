@@ -9,19 +9,21 @@ For this project you will need to:
 * Complete a Role area ticket to understand the history, the current status and the future plans.
 * Understand what a design system is and their purpose.
 
-No matter what your role is you will need to explore the world of design systems and understand what they are. This first Issue is broken down into multiple Issues for you to take at your own speed. This first Issue is broken down into multiple Issues for you to take at your own speed. These Issues are the template. Do not use this Issue as your own. Copy this Issue.
+No matter what your role is you will need to explore the world of design systems and understand what they are. These first Issues are broken down into multiple Issues for you to take at your own speed.These Issues are the template. Do not use this Issue as your own. Copy this Issue.
 If you do not know how, ask the PM or a Lead. If by chance you move this ticket or something happens, don't worry just let the PM or Lead know.
 
-Here are your two first Issues:
+Here are your three first Issues:
 
-* [My first Issue - Design System Reading](https://github.com/hackforla/design-systems/projects/1#card-74701745)
-* [My first Issue - Design System Video](https://github.com/hackforla/design-systems/projects/1#card-75997306)
+* [01:A My first Issue - Design System Reading](https://github.com/hackforla/design-systems/projects/1#card-74701745)
+* [01:B My first Issue - Design System Video](https://github.com/hackforla/design-systems/projects/1#card-75997306)
+* [02: My Experience Profile](https://github.com/hackforla/design-systems/issues/274)
+
 
 **Note for PM or Lead:** If new joiners accidentally delete or override the original tickets, [here is a copy](https://github.com/hackforla/design-systems/wiki/Your-First-Issue--Understanding-Design-Systems) of the content for the Issues.
 
 The second Issues are based on your role. So who are you? Click the link that applies to you to find a sequence of immediate action steps:
 
-* Research
-* UX/UI Designer
-* Developer(awaiting)
-* Product Manager
+* Research (coming soon)
+* UX/UI Designer (coming soon)
+* Developer (coming soon)
+* Product Manager (coming soon)
