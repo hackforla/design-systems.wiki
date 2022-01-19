@@ -32,6 +32,7 @@ To view the members of the team visit [Meet the Team](https://github.com/hackfor
 1. Join the [#Design Systems](https://hackforla.slack.com/archives/CH2U1CB9Q) slack channel and introduce yourself.
 1. Accept your [Google Drive](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp?usp=sharing) invite to access the shared folder and admin drive (only if required for your role).
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047). Then, Slack our PM with "Added to Roster",to ensure you get added to our Github (if you don't have a Github account, now's the time). Make sure you enable Two Factor Authentication on your Github Account.
+Make sure you have a profile picture on your Github Account.
 1. Review [How Hack for LA](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit) uses Kanban.
 1. If you have any problems, slack the PM with comments to improve onboarding experiences.
 
