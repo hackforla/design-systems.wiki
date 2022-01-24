@@ -10,7 +10,6 @@ The team is divided into three disciplines:
 | ------------- | ------------- |  
 | Hana Stevenson  | PM  | 
 | Nasim Biglari  | Research Lead  | 
-| Anna Knutson  | Researcher  | 
 | Jeanette Renema  | Researcher  
 | Anthony Navarro-Liu  | Researcher  
 | Ryan Curtis  | UX/UI Lead   
@@ -24,6 +23,7 @@ For contact details of each member and the Alumni please visit the [Roster](http
 | Name          | Role          | Linkedin    |
 | ------------- | ------------- |  ------------- |
 | Anh Hoang  | Designer | [View Profile](https://www.linkedin.com/in/anhhoang-design/)
+| Anna Knutson  | Researcher  | [View Profile](https://www.linkedin.com/in/annavknutson/)
 | Danielle Nedivi  | UX/UI Lead  | [View Profile](https://www.linkedin.com/in/daniellenedivi/)
 | Qiqi Zheng  | Dev Lead  | [View Profile](https://www.linkedin.com/in/daniellenedivi/)
 | Anastasia Nekrasova  | Designer  | [View Profile](https://www.linkedin.com/in/nekrasovaanastasia/)
