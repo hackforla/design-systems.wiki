@@ -37,7 +37,7 @@ Here is a helpful menu for you to easily navigate between content.
 
 + **[Research Role Overview](https://github.com/hackforla/design-systems/wiki/Research-Role-Overview)**
 + **[Research Discovery Phase](https://github.com/hackforla/design-systems/wiki/Research-Discovery-phase)**
-+ **[How we recruit](https://github.com/hackforla/design-systems/wiki/How-to-we-recruit)**
++ **[How we recruit our target users](https://github.com/hackforla/design-systems/wiki/Recruitment-process-and-target-Users)**
 + **[How we interview and collect insights](https://github.com/hackforla/design-systems/wiki/Interview-Guide)**
 + **[Research Lead responsibilities](https://github.com/hackforla/design-systems/wiki/Research-Lead-responsibilities)**
 
