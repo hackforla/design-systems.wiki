@@ -13,3 +13,13 @@ Origin of Project
 * For the revival of the Design System project, the main project stakeholder wanted a design system built out for all projects that could just be pulled from as needed. This is similar to the stakeholder need in Stage 1A, however there was more pushback on this need at this point since it was recognized building a design system from scratch required a high amount of research, documentation, and collaboration.
 
 *Project stalled due to low team counts and focus on other projects*
+
+## Stage 1c of Project - Project Revival, August 2021 - Universal Design System
+
+UI/UX lead looked to move to research design systems and wanted everyone on the team to start with a basic understanding of how a design system was constructed. 
+
+### The objectives of this phase
+Get an understanding of how some established design systems worked and then use that knowledge to build out examples of various pieces of a design system
+
+**The following was done to build understanding of the workings of a design system and how to create them:**
+
