@@ -1,12 +1,21 @@
-Taken from [here](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/product-manager.md)
+# Design System PM responsibilities
 
-## Product Manager
-The Product Manager is responsible for product planning and execution throughout the entirety of the Product Lifecycle. This includes: gathering and prioritizing product and stakeholder requirements, defining the product vision, and working closely with engineering, design, marketing, and support to ensure product and stakeholder satisfaction goals are met. The Product Manager also ensures that the product supports HfLA's overall mission and goals.
+Please check in with Bonnie and read the Product Management section.
 
-Hack For LA brings together civic-minded technologists to build digital products, programs and services with community partners and local government to address issues in the LA region. This is done by using the web as a platform for local government and community service.
+_Here are a few quick reminders of your role_:
+* Lead and present status updates at the Weekly meeting.
+* Discuss weekly agendas with Leads.
+* Required to attend the weekly stakeholder meeting.
+* Continue to update and add content to the Project Inventory. 
+* Create the All team meeting agenda at least 1 day before the meeting.
+* Allocate a team member to take meeting notes
+* Keep the Project Overview in the Wiki updated with progress.
+* Keep the All team meeting calendar update with correct members.
+* Get team members to create their own tickets at the end of the meeting. Review New Issue Approval. Review Issues and if needed discuss with Leads.
+* Post on the meeting agendas and notes on the main Design-Systems slack channel.
+* Make sure new joiners read the Get Started page before engaging and adding them to the Google Drive. Make sure they can commit to the time needed.
+* If team members leave the project - ask them to read this page on Wiki It is the Lead's responsibility to make sure the items on the list are completed. However check in with Leads to confirm that the work has been completed.
+* Remove their name from the current team and place them on the Alumni team in Meet the team on the Wiki.
+* Update permission Roles on the Figma Project, Google Drive and Github.
+* For open roles for the team there are examples in each Role specific area. Leads are responsible for placing it on the appropriate Community page. If you are happy to do so, just communicate. 
 
-## Responsibilities
-Define the product strategy and roadmap Stakeholder meeting scheduling and facilitation Deliver MVP with prioritized features and corresponding justification Run beta and pilot programs with early-stage products and samples Knowledge sharing with other product leads Communicate with HfLA Leadership for resource needs, updates etc Mentorship/Training of Team Members Internal presentations
-
-## Basic Qualifications
-Interest in defining and launching excellent products Interest working in a fast-paced collaborative environment Excellent written and verbal communication skills Technical background a plus but not required Interest in mastering excellent teamwork skills Influence cross-functional teams without formal authority Please attach any documents you may have about these positions. We will share this with students, so PDF files are best.
