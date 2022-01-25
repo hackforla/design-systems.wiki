@@ -6,3 +6,10 @@ Origin of Project
 * The first attempt at implementing a design system was to ask individual projects to take on the task of making their own design systems, **but it was found the results were very inconsistent**
 * The decision was then made that the Community of Practice should work on making a design system
 * However, there was not enough shared knowledge on how to properly build a design system from the ground up and the  project came to a halt for a few months
+
+## Stage 1B of Project - Project Revival, May 2021
+
+* UI/UX lead decided documentation and notes were needed to guide people on the basics of what a design system is, how it functions, and how it’s built
+* For the revival of the Design System project, the main project stakeholder wanted a design system built out for all projects that could just be pulled from as needed. This is similar to the stakeholder need in Stage 1A, however there was more pushback on this need at this point since it was recognized building a design system from scratch required a high amount of research, documentation, and collaboration.
+
+*Project stalled due to low team counts and focus on other projects*
