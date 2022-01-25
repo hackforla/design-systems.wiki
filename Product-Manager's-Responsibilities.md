@@ -1,6 +1,6 @@
 # Design System PM responsibilities
 
-Please check in with Bonnie and read the Product Management section.
+Please check in with Bonnie and read the [Product Management section.](https://github.com/hackforla/product-management/wiki)
 
 _Here are a few quick reminders of your role_:
 * Lead and present status updates at the Weekly meeting.
