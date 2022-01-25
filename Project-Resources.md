@@ -20,6 +20,7 @@
 * [Design System Guide Google Doc](https://docs.google.com/document/d/14BZYFEa5s5FESeASNorEDLH6zEW0LTYcpD1NVyE66iM/edit#heading=h.hatmo7on93ey)
 * [UX/UI System Working Figma File](https://www.figma.com/file/UvUJ0zT2EEIOoDQVdn6ApN/Design-Systems-Team-Figma)
 * [UX/UI Exploratory FigJam File](https://www.figma.com/file/mmvbxZ6lctjQneEeqTjC8O/UX-UI-Discovery-FigJam)
+* [Double Diamond](https://www.nngroup.com/articles/discovery-phase/)
 
 
 ## Design Systems Branding and Assets
