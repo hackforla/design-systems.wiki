@@ -44,3 +44,20 @@ There is one preferred option (Draft V3) with typography displayed horizontally 
 * Headings, Body, and other categories are separated
 * Easy comparison of different sizes in different viewpoints (i.e. desktop vs. mobile size)
 
+**Icons, Grids, Spacing**
+* **Rationale for choosing MVP option**
+
+Drafts of Grids were chosen because:
+* Grid display was clean
+* Included descriptions/grid info on the side
+* Uses device mockups to display grid (easier for visualization)
+Icons example was chosen because:
+* It followed established design system standards to make a template
+* Simple categorization of icons as either filled vs. outlined (HfLA only needs simple categorization)
+Spacing example was chosen because:
+* The root size in most websites is 16px, which is what this spacing chart follows
+* Followed established design system standards
+* Elements are kept to multiples of 2, 4, 8, or 16
+
+
+
