@@ -6,10 +6,10 @@ _Here are a few quick reminders of your role_:
 * Lead and present status updates at the Weekly meeting.
 * Discuss weekly agendas with Leads.
 * Required to attend the weekly stakeholder meeting.
-* Continue to update and add content to the Project Inventory. 
+* Continue to update and add content to the [Project Inventory.](https://github.com/hackforla/product-management/issues/270) 
 * Create the All team meeting agenda at least 1 day before the meeting.
 * Allocate a team member to take meeting notes
-* Keep the Project Overview in the Wiki updated with progress.
+* Keep the [Project Introduction](https://github.com/hackforla/design-systems/wiki/Introduction-and-History) in the Wiki updated with progress.
 * Keep the All team meeting calendar update with correct members.
 * Get team members to create their own tickets at the end of the meeting. Review New Issue Approval. Review Issues and if needed discuss with Leads.
 * Post on the meeting agendas and notes on the main Design-Systems slack channel.
