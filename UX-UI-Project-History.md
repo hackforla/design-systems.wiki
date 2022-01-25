@@ -23,3 +23,24 @@ Get an understanding of how some established design systems worked and then use 
 
 **The following was done to build understanding of the workings of a design system and how to create them:**
 
+Began to draft the different pieces of a standard design system
+* Over a period of 6-8 weeks, the team went section by section and created the pieces of a standard design system based on our research of established design systems. We built out the following sections so that volunteers from other projects will be able to follow its example when they work on their own design systems and to include this information in the Design Systems Guide:
+
+**Colors**
+* **Rationale for choosing MVP option**
+
+* Had usage examples
+* Included design tokens
+* Included functional colors
+* 100/200/300 number values for multiples color variants
+
+**Typography**
+
+* **Rationale for choosing MVP option**
+
+There is one preferred option (Draft V3) with typography displayed horizontally this was voted as most preferred by the team because:
+* Easier to understand at a glance
+* Breakpoints are easily sorted
+* Headings, Body, and other categories are separated
+* Easy comparison of different sizes in different viewpoints (i.e. desktop vs. mobile size)
+
