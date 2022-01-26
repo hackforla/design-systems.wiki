@@ -1,8 +1,8 @@
-## Stage 1A of Project
+# UX UI Project History
 
 <details>
   
-<summary>Click to expand</summary>
+<summary>Stage 1A of Project</summary>
 
 Origin of Project
 * The Hack for [LA Website Project](https://www.hackforla.org/projects/website) ran into a roadblock where they needed to find a way to componentize the website for developers to work faster
@@ -14,11 +14,9 @@ Origin of Project
 
 </details>
 
-## Stage 1B of Project - Project Revival, May 2021
-
 <details>
   
-<summary>Click to expand</summary>
+<summary>Stage 1B of Project - Project Revival, May 2021</summary>
 
 * UI/UX lead decided documentation and notes were needed to guide people on the basics of what a design system is, how it functions, and how it’s built
 * For the revival of the Design System project, the main project stakeholder wanted a design system built out for all projects that could just be pulled from as needed. This is similar to the stakeholder need in Stage 1A, however there was more pushback on this need at this point since it was recognized building a design system from scratch required a high amount of research, documentation, and collaboration.
@@ -28,6 +26,10 @@ Origin of Project
 </details>
 
 ## Stage 1c of Project - Project Revival, August 2021 - Universal Design System
+
+<details>
+  
+<summary>Click to expand</summary>
 
 UI/UX lead looked to move to research design systems and wanted everyone on the team to start with a basic understanding of how a design system was constructed. 
 
@@ -80,6 +82,8 @@ Spacing example was chosen because:
 After each section was created, the UI/UX team would vote for and receive feedback from stakeholders on the work they had done to determine which examples could potentially be included in the guide
 
 ***It should be noted that the work done in this stage (1c) was centered around creating an advanced guide, not an actual design system to be used across HfLA***
+
+</details>
 
 ##  Stage 2A of Project
 
