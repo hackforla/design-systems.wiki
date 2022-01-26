@@ -50,9 +50,9 @@ Here is a helpful menu for you to easily navigate between content.
 <br>
 
 + **[UX/UI Role Overview](https://github.com/hackforla/design-systems/wiki/UX-UI-Role-Overview)**
++ **[UX/UI Project History](https://github.com/hackforla/design-systems/wiki/UX-UI-Project-History)**
 + **[Design Team Figma Project](https://github.com/hackforla/design-systems/wiki/Design-System-Figma-Project)**
 + **[UX/UI Lead Responsibilities](https://github.com/hackforla/design-systems/wiki/UX-UI-Lead-Responsibilities)**
-
 
 
 
