@@ -24,12 +24,9 @@ Origin of Project
 *Project stalled due to low team counts and focus on other projects*
 
 </details>
-
-## Stage 1c of Project - Project Revival, August 2021 - Universal Design System
-
 <details>
   
-<summary>Click to expand</summary>
+<summary>Stage 1C of Project - Project Revival, August 2021 - Universal Design System</summary>
 
 UI/UX lead looked to move to research design systems and wanted everyone on the team to start with a basic understanding of how a design system was constructed. 
 
