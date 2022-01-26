@@ -59,5 +59,15 @@ Spacing example was chosen because:
 * Followed established design system standards
 * Elements are kept to multiples of 2, 4, 8, or 16
 
+**[Shadows, Radius](https://www.figma.com/file/UvUJ0zT2EEIOoDQVdn6ApN/?node-id=2%3A10)**
+* **Rationale for choosing MVP option**
+
+**[Component Libraries](https://www.figma.com/file/UvUJ0zT2EEIOoDQVdn6ApN/?node-id=2%3A8)**
+* **Rationale for choosing MVP option**
+After each section was created, the UI/UX team would vote for and receive feedback from stakeholders on the work they had done to determine which examples could potentially be included in the guide
+
+***It should be noted that the work done in this stage (1c) was centered around creating an advanced guide, not an actual design system to be used across HfLA***
+
+
 
 
