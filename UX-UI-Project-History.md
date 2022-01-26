@@ -119,4 +119,13 @@ During the research and brainstorming for the checklist, the team came to the re
 
 Knowing the state of the wikis was important because it allowed a report to go back to HfLA leaders so they could implement changes on how project wikis were being built/maintained. Enabling projects to have more detailed and uniform wiki layouts would help to ensure that the Design System foundations detailed in the next step would be successful since part of starting off a successful design system was an understanding of the project, team, and project guidelines
 
+* The team then developed a list of requirements that each design system should have in order to be built up correctly:
+  * Project set up
+  * Figma Cover image status
+  * Indications where to start
+  * Table of Contents/Menu
+  * How the Figma File was organized
+* [Results of Figma Audit](https://docs.google.com/spreadsheets/d/1FLMtxKobteA-dJ7ZK59-Ddn5abVOxJQFCZCJRNNvKM4/edit#gid=1650105889)
+  * [Insights of the Figma Audit (Slide 4)](https://docs.google.com/presentation/d/1eJTsd8kCjJpmP4iVvmsrhQXxenDC3BqDSibAKCFLRKM/edit#slide=id.g106810decb1_0_370)
+
 
