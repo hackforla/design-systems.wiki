@@ -16,10 +16,16 @@ Origin of Project
 
 ## Stage 1B of Project - Project Revival, May 2021
 
+<details>
+  
+<summary>Click to expand</summary>
+
 * UI/UX lead decided documentation and notes were needed to guide people on the basics of what a design system is, how it functions, and how it’s built
 * For the revival of the Design System project, the main project stakeholder wanted a design system built out for all projects that could just be pulled from as needed. This is similar to the stakeholder need in Stage 1A, however there was more pushback on this need at this point since it was recognized building a design system from scratch required a high amount of research, documentation, and collaboration.
 
 *Project stalled due to low team counts and focus on other projects*
+
+</details>
 
 ## Stage 1c of Project - Project Revival, August 2021 - Universal Design System
 
