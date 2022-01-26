@@ -130,3 +130,6 @@ Knowing the state of the wikis was important because it allowed a report to go b
   * [Insights of the Figma Audit (Slide 4)](https://docs.google.com/presentation/d/1eJTsd8kCjJpmP4iVvmsrhQXxenDC3BqDSibAKCFLRKM/edit#slide=id.g106810decb1_0_370)
 
 </details>
+
+## Foundations Work (Ongoing as of 01/2022)
+
