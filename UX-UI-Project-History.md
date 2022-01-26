@@ -93,7 +93,30 @@ Needed to determine the “definition of done” for each DS element
 To determine the “definition of done” the team researched different design systems
 * How different design systems determine when an element is done
 * What is common to include across different design systems
-Team brainstormed checklists based off research conducted around what defined “done” to apply knowledge to HfLA design systems
+* Team brainstormed checklists based off research conducted around what defined “done” to apply knowledge to HfLA design systems
 
+**The research and brainstorming for the following section can be found the the projects [FigJam file]( https://www.figma.com/file/mmvbxZ6lctjQneEeqTjC8O/UX%2FUI-Discovery-FigJam?node-id=0%3A1) under the “Design System Foundations Research & Brainstorming”, “Figma Audit Insights”, and “Wiki Insights” section**
+
+
+During the research and brainstorming for the checklist, the team came to the realization that since many projects at HfLA were at different stages and had different baseline metrics of “done”  there needed to be better unified guidance on documentation of decisions as well as guidance on how to create the foundations of a design system.
+* Since each HfLA project was supposed to have a wiki that would aid in documentation for project onboarding/offboardiing, roles, work done, project history, etc. Work for improving documentation was centered around project wikis
+
+* The design systems team began with an audit and developed guidelines on what each successful Wiki should have:
+    * Project Definition/Context
+   * History
+   * Glossary
+   * Objectives of the project
+   * Onboarding
+   * Offboarding
+   * Team info (meetings, agendas, etc)
+   * Guide for specific roles
+  * Resources/Links
+
+
+* [Results of Wiki Audit](https://docs.google.com/spreadsheets/d/1Fc4TvyZA3uukK7461Q_VSwtKEGS-i7UIaWvBt1W7keU/edit?usp=sharing)
+   * [Insights of the wiki audit (Slide 6)](https://docs.google.com/presentation/d/1eJTsd8kCjJpmP4iVvmsrhQXxenDC3BqDSibAKCFLRKM/edit#slide=id.g106810decb1_0_0)
+
+
+Knowing the state of the wikis was important because it allowed a report to go back to HfLA leaders so they could implement changes on how project wikis were being built/maintained. Enabling projects to have more detailed and uniform wiki layouts would help to ensure that the Design System foundations detailed in the next step would be successful since part of starting off a successful design system was an understanding of the project, team, and project guidelines
 
 
