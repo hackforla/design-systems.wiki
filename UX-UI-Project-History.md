@@ -81,8 +81,9 @@ After each section was created, the UI/UX team would vote for and receive feedba
 ***It should be noted that the work done in this stage (1c) was centered around creating an advanced guide, not an actual design system to be used across HfLA***
 
 </details>
+<details>
+<summary>Stage 2A of Project</summary>
 
-##  Stage 2A of Project
 
 ***The research and brainstorming for the following section can be found the the projects [FigJam](https://www.figma.com/file/mmvbxZ6lctjQneEeqTjC8O/UX%2FUI-Discovery-FigJam?node-id=0%3A1) file under the “Design System Checklist Research & Brainstorming” section***
 
@@ -128,4 +129,4 @@ Knowing the state of the wikis was important because it allowed a report to go b
 * [Results of Figma Audit](https://docs.google.com/spreadsheets/d/1FLMtxKobteA-dJ7ZK59-Ddn5abVOxJQFCZCJRNNvKM4/edit#gid=1650105889)
   * [Insights of the Figma Audit (Slide 4)](https://docs.google.com/presentation/d/1eJTsd8kCjJpmP4iVvmsrhQXxenDC3BqDSibAKCFLRKM/edit#slide=id.g106810decb1_0_370)
 
-
+</details>
