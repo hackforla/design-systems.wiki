@@ -10,4 +10,5 @@
 * However, there was not enough shared knowledge on how to properly build a design system from the ground up and the project came to a halt for a few months
 
 For role specific history select:
-[UX/UI History](https://github.com/hackforla/design-systems/wiki/UX-UI-Project-History)
+* [UX/UI History](https://github.com/hackforla/design-systems/wiki/UX-UI-Project-History)
+* [Research History]
