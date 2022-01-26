@@ -1,4 +1,9 @@
 ## Stage 1A of Project
+
+<details>
+  
+<summary>Click to expand</summary>
+
 Origin of Project
 * The Hack for [LA Website Project](https://www.hackforla.org/projects/website) ran into a roadblock where they needed to find a way to componentize the website for developers to work faster
 * Project contributors came to the realization that it is known as a Design System
@@ -6,6 +11,8 @@ Origin of Project
 * The first attempt at implementing a design system was to ask individual projects to take on the task of making their own design systems, **but it was found the results were very inconsistent**
 * The decision was then made that the Community of Practice should work on making a design system
 * However, there was not enough shared knowledge on how to properly build a design system from the ground up and the  project came to a halt for a few months
+
+</details>
 
 ## Stage 1B of Project - Project Revival, May 2021
 
