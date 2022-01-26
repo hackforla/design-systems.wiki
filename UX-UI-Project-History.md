@@ -68,6 +68,18 @@ After each section was created, the UI/UX team would vote for and receive feedba
 
 ***It should be noted that the work done in this stage (1c) was centered around creating an advanced guide, not an actual design system to be used across HfLA***
 
+##  Stage 2A of Project
+
+***The research and brainstorming for the following section can be found the the projects [FigJam](https://www.figma.com/file/mmvbxZ6lctjQneEeqTjC8O/UX%2FUI-Discovery-FigJam?node-id=0%3A1) file under the “Design System Checklist Research & Brainstorming” section***
+
+Began working to get an understanding of what design systems are like across the whole org
+Needed to determine the “definition of done” for each DS element
+* This requirement came about because of the realization that different HfLA project’s definitions of a complete design system and the parts that made up a design system could vary wildly
+* We needed to develop a unifying “definition of done” so we could have a baseline to evaluate each project and determine the state of each design system across HfLA
+To determine the “definition of done” the team researched different design systems
+* How different design systems determine when an element is done
+* What is common to include across different design systems
+Team brainstormed checklists based off research conducted around what defined “done” to apply knowledge to HfLA design systems
 
 
 
