@@ -12,3 +12,6 @@
 For role specific history select:
 * [UX/UI History](https://github.com/hackforla/design-systems/wiki/UX-UI-Project-History)
 * [Research History]
+
+
+![we are](https://user-images.githubusercontent.com/6236085/151894082-937ad028-1df0-4628-9c78-6f01c8188f8a.png)
