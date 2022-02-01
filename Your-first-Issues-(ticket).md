@@ -24,6 +24,6 @@ Here are your three first Issues:
 The second Issues are based on your role. So who are you? Click the link that applies to you to find a sequence of immediate action steps:
 
 * [Research](https://github.com/hackforla/design-systems/issues/267)
-* UX/UI Designer (coming soon)
+* [UX/UI Designer](https://github.com/hackforla/design-systems/issues/269)
 * Developer (coming soon)
 * Product Manager (coming soon)
