@@ -19,4 +19,6 @@ Here is the [Roadmap](https://docs.google.com/spreadsheets/d/1sClBkxwUtvLNAM0Mpn
 
 <img width="1245" alt="Screenshot 2022-02-02 at 11 06 20" src="https://user-images.githubusercontent.com/6236085/152233788-caa81da9-6943-4492-a9ee-50b8ca4ac28a.png">
 
+
+## Scope Boundaries
 ![we are](https://user-images.githubusercontent.com/6236085/151894082-937ad028-1df0-4628-9c78-6f01c8188f8a.png)
