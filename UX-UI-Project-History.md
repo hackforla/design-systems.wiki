@@ -82,7 +82,7 @@ After each section was created, the UI/UX team would vote for and receive feedba
 
 </details>
 <details>
-<summary>Stage 2A of Project</summary>
+<summary>Stage 2A of Project - Figma Checklist</summary>
 
 
 ***The research and brainstorming for the following section can be found the the projects [FigJam](https://www.figma.com/file/mmvbxZ6lctjQneEeqTjC8O/UX%2FUI-Discovery-FigJam?node-id=0%3A1) file under the “Design System Checklist Research & Brainstorming” section***
@@ -133,3 +133,14 @@ Knowing the state of the wikis was important because it allowed a report to go b
 
 ## Foundations Work (Ongoing as of 01/2022)
 
+We are working on the Figma Foundations template based on the Figma and Wiki insights. View presentation [here](https://github.com/hackforla/design-systems/wiki/UX-UI-Role-Overview)
+
+Here are the screen shots from the final slides. 
+
+<img width="700" alt="Screenshot 2022-02-07 at 10 54 50" src="https://user-images.githubusercontent.com/6236085/152855126-57745a4c-5a7e-41f0-b421-576feb68c44c.png">
+
+<img width="700" alt="Screenshot 2022-02-07 at 10 55 20" src="https://user-images.githubusercontent.com/6236085/152855610-4304155f-a95d-4ee1-8e11-1734a58ea44f.png">
+
+
+
+**ONCE THE FIGMA FOUNDATIONS MILESTONE IS COMPLETE MOVE THE ABOVE CONTENT INTO A 'STAGE SECTION'**
