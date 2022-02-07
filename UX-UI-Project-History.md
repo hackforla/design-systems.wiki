@@ -26,7 +26,7 @@ Origin of Project
 </details>
 <details>
   
-<summary>   Universal Design System</summary - August 2021 >
+<summary>   Universal Design System</summary, August 2021 >
 
 UI/UX lead looked to move to research design systems and wanted everyone on the team to start with a basic understanding of how a design system was constructed. 
 
