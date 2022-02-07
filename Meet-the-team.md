@@ -9,11 +9,18 @@ The team is divided into three disciplines:
 | Name          | Role          | 
 | ------------- | ------------- |  
 | Hana Stevenson  | PM  | 
-| Nasim Biglari  | Research Lead  | 
-| Jeanette Renema  | Researcher  
+| Nasim Biglari  | Co Research Lead  | 
+| Jeanette Renema  | Co Research Lead 
 | Anthony Navarro-Liu  | Researcher  
+| Rosalie Chung  | Researcher  
+| Kashmiri Medhi  | Researcher  
+| Dongchen Hou  | Researcher  
+| Kelene Lee | Researcher  
+| Eric J Cunningham | Researcher  
 | Ryan Curtis  | UX/UI Lead   
 |Bernard Adesina  | Designer  | 
+|Wataru Inoue | Designer  | 
+|Alena Yanovich  | Designer  | 
 
 
 For contact details of each member and the Alumni please visit the [Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047) in the Google drive. 
