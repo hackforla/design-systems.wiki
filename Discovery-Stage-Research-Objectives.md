@@ -8,8 +8,9 @@
 1. How can the design system be implemented for different projects( in progress and new)?
 1. What are users' pain points for users that are on the projects as well as new joiners?
 
-We later updated the research objectives as we gathered more insight and data about the project.
- **Here is the recent research objective for this project:**
+Based on the insights gathered from the stakeholder interview the team revisited the initial research objective and edited the goals for this project.
+
+ **This is the latest research objective for this project:**
 
 1. How is the interaction between designers, developers, and PMs, both within their project teams and across the HfLA organization?
 1. What are the current design and development practices of each project team, and what role does documentation play in them?
