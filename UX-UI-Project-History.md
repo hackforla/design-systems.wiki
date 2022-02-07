@@ -141,6 +141,8 @@ Here are the screen shots from the final slides.
 
 <img width="700" alt="Screenshot 2022-02-07 at 10 55 20" src="https://user-images.githubusercontent.com/6236085/152855610-4304155f-a95d-4ee1-8e11-1734a58ea44f.png">
 
+<img width="700" alt="Screenshot 2022-02-07 at 10 57 00" src="https://user-images.githubusercontent.com/6236085/152857937-ede00c9c-99d9-4167-b739-f97e3a1044cc.png">
 
+<img width="700" alt="Screenshot 2022-02-07 at 10 57 12" src="https://user-images.githubusercontent.com/6236085/152858071-f7681190-fb9d-418f-9a01-e7f2a56f68c2.png">
 
 **ONCE THE FIGMA FOUNDATIONS MILESTONE IS COMPLETE MOVE THE ABOVE CONTENT INTO A 'STAGE SECTION'**
