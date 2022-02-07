@@ -1,4 +1,4 @@
-[Our One Sheet](https://docs.google.com/document/d/1DsKRts479ibNi2EIdOzGeWv9sEY_eMMmy6mw_x6fFqo/edit)
+Oh hello there, welcome to the project. 
 
 ## Origin of Project
 
@@ -8,6 +8,8 @@
 * The first attempt at implementing a design system was to ask individual projects to take on the task of making their own design systems, but it was found the results were very inconsistent
 * The decision was then made that the Community of Practice should work on making a design system
 * However, there was not enough shared knowledge on how to properly build a design system from the ground up and the project came to a halt for a few months
+
+The project was revived in 2021, please take a look at the projects [Our One Sheet](https://docs.google.com/document/d/1DsKRts479ibNi2EIdOzGeWv9sEY_eMMmy6mw_x6fFqo/edit).
 
 For role specific history select:
 * [UX/UI History](https://github.com/hackforla/design-systems/wiki/UX-UI-Project-History)
