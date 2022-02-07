@@ -82,7 +82,7 @@ After each section was created, the UI/UX team would vote for and receive feedba
 
 </details>
 <details>
-<summary> Figma Checklist</summary>
+<summary> Figma Checklist, Dec 2021</summary>
 
 
 ***The research and brainstorming for the following section can be found the the projects [FigJam](https://www.figma.com/file/mmvbxZ6lctjQneEeqTjC8O/UX%2FUI-Discovery-FigJam?node-id=0%3A1) file under the “Design System Checklist Research & Brainstorming” section***
