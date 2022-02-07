@@ -1,4 +1,4 @@
-Coming Soon.
+
 
 + **[Discovery Phase Research plan](https://github.com/hackforla/design-systems/wiki/Research-Plan)**
 + **[Discovery Phase Research Objectives](https://github.com/hackforla/design-systems/wiki/Discovery-Stage-Research-Objectives)**
