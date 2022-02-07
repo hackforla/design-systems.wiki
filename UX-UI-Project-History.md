@@ -2,7 +2,7 @@
 
 <details>
   
-<summary> Early stages of the Project</summary>
+<summary> Origin of Project, 2020</summary>
 
 Origin of Project
 * The Hack for [LA Website Project](https://www.hackforla.org/projects/website) ran into a roadblock where they needed to find a way to componentize the website for developers to work faster
