@@ -13,7 +13,7 @@ The project was revived in 2021, please take a look at the projects [Our One She
 
 For role specific history select:
 * [UX/UI History](https://github.com/hackforla/design-systems/wiki/UX-UI-Project-History)
-* [Research History]
+* [Research History](https://github.com/hackforla/design-systems/wiki/Research-project-history)
 
 ## Roadmap
 
