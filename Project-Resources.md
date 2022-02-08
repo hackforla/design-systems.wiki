@@ -21,6 +21,8 @@
 * [UX/UI System Working Figma File](https://www.figma.com/file/UvUJ0zT2EEIOoDQVdn6ApN/Design-Systems-Team-Figma)
 * [UX/UI Exploratory FigJam File](https://www.figma.com/file/mmvbxZ6lctjQneEeqTjC8O/UX-UI-Discovery-FigJam)
 * [Double Diamond](https://www.nngroup.com/articles/discovery-phase/)
+* [What I’ve Learned About Learning Design](https://sfagency.medium.com/what-ive-learned-about-learning-design-7d1b2126d5b5)
+
 
 
 ## Design Systems Branding and Assets
