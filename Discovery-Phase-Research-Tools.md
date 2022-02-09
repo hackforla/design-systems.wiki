@@ -1,4 +1,5 @@
-As a team we use FigJam to ...... XXX here is the link .....
+Research team use FigJam as a tool for collaboration.If there are any topics needs brainstorming we create a section for it and do a jam session to be able to make a unanimous decision as a team. We also use figjam to conduct affinity sorting for our thematic analysis.
+
 
 https://www.figma.com/file/DWs6sVSCJvH1y6J5FvapfO/UXR?node-id=0%3A1
 
