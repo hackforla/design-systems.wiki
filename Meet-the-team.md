@@ -8,7 +8,7 @@ The team is divided into three disciplines:
 ##  Current Team
 | Name          | Role          | 
 | ------------- | ------------- |  
-| Hana Stevenson  | PM  | 
+| Yasaman Roostaeian  | PM  | 
 | Nasim Biglari  | Co Research Lead  | 
 | Jeanette Renema  | Co Research Lead 
 | Anthony Navarro-Liu  | Researcher  
@@ -29,6 +29,7 @@ For contact details of each member and the Alumni please visit the [Roster](http
 
 | Name          | Role          | Linkedin    |
 | ------------- | ------------- |  ------------- |
+| Hana Stevenson  | PM | [View Profile](https://www.linkedin.com/in/hanastevenson/)
 | Anh Hoang  | Designer | [View Profile](https://www.linkedin.com/in/anhhoang-design/)
 | Anna Knutson  | Researcher  | [View Profile](https://www.linkedin.com/in/annavknutson/)
 | Danielle Nedivi  | UX/UI Lead  | [View Profile](https://www.linkedin.com/in/daniellenedivi/)
