@@ -15,8 +15,7 @@ The team is divided into three disciplines:
 | Rosalie Chung  | Researcher   
 | Dongchen Hou  | Researcher  
 | Kelene Lee | Researcher  
-| Eric J Cunningham | Researcher  
-|Bernard Adesina  | Designer  | 
+| Eric J Cunningham | Researcher   
 |Wataru Inoue | Designer  | 
 
 
@@ -36,3 +35,4 @@ For contact details of each member and the Alumni please visit the [Roster](http
 | Danielle Nedivi  | UX/UI Lead  | [View Profile](https://www.linkedin.com/in/daniellenedivi/)
 | Qiqi Zheng  | Dev Lead  | [View Profile](https://www.linkedin.com/in/daniellenedivi/)
 | Anastasia Nekrasova  | Designer  | [View Profile](https://www.linkedin.com/in/nekrasovaanastasia/)
+|Bernard Adesina  | Designer  | [View Profile](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2/)
