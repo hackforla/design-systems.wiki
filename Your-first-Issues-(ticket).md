@@ -14,7 +14,7 @@ If you do not know how, ask the PM or a Lead. If by chance you move this ticket 
 
 Here are your three first Issues:
 
-* [01:A My first Issue - Design System Reading](https://github.com/hackforla/design-systems/projects/1#card-74701745)
+* [01:A My first Issue - Design System Reading](https://github.com/hackforla/design-systems/issues/260#issue-1101028028)
 * [01:B My first Issue - Design System Video](https://github.com/hackforla/design-systems/projects/1#card-75997306)
 * [02: My Experience Profile](https://github.com/hackforla/design-systems/issues/274)
 
