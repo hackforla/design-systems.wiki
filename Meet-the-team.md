@@ -16,9 +16,9 @@ The team is divided into three disciplines:
 | Dongchen Hou  | Researcher  
 | Kelene Lee | Researcher  
 | Eric J Cunningham | Researcher   
-|Wataru Inoue | Designer  | 
-
-
+|Wataru Inoue | Lead Designer  | 
+|Tammy Trinh | Designer  |
+|Nana Yaa Ansah | Designer  |
 
 For contact details of each member and the Alumni please visit the [Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047) in Google drive. 
 
