@@ -6,6 +6,7 @@ _Hack for LA was a great resource for me as a recent UX bootcamp graduate with l
 
 A couple of other highlights:
 
+* Rosalie will be working as a researcher for J.P. Morgan & Chase
 * Anna now works as a researcher for Workday
 * Ciara now works at Google for the Google Accessibility team
 * Ryan has been accepted onto the Microsoft Lead Apprenticeship Programme 
