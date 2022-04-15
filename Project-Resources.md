@@ -7,7 +7,7 @@
 
 ## Research
 * [Research Discovery Stage FigJam File](https://www.figma.com/file/DWs6sVSCJvH1y6J5FvapfO/Research-Discovery-Phase-FigJam)
-
+* [Research Plan](https://github.com/hackforla/design-systems/wiki/Research-Plan)
 
 ## Product Manager
 
@@ -28,9 +28,3 @@
 ## Design Systems Branding and Assets
 * [Branding and Assets folder](https://drive.google.com/drive/folders/1Fbqa5nAgt1KoOsIAYgfQXwGBRPCTnjOd?usp=sharing)
 * Logo font credit: [Sax Mono](https://www.fontsquirrel.com/fonts/saxMono)
-
-
-
-
-
-
