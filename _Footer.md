@@ -1,1 +1,1 @@
-The Wiki is a working document and we would love to improve it. Please compile any questions and suggestions you may have and submit it to the  PM.
+This page should only be edited by the PM, the Leads and Bonnie. The Wiki is a working document and we would love to improve it. Please send any questions and suggestions you may have to the PM.
