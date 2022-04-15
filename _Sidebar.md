@@ -34,7 +34,7 @@
 + [Stage 2 Research, Findings & Conclusion: Documentation Tools](Documentation-Tools)
 </details>
 
-<details><summary>Product Manager's Guides</summary><br>
+<details><summary>Product Manager Guides</summary><br>
 
 + [Product Manager Role Overview](https://github.com/hackforla/design-systems/wiki/Product-Manager-Role-Overview)
 + [Product Manager's Responsibilities](https://github.com/hackforla/design-systems/wiki/Product-Manager's-Responsibilities)
