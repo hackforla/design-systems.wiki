@@ -25,7 +25,7 @@ For **labels**, apply the following:
 
 If you have any questions, feel free to @ a PM or lead, or message them in Slack!
 
-## Templates
+## Issue Templates
 * [1a. Design System Reading](https://github.com/hackforla/design-systems/issues/260)
 * [1b. Design System Video](https://github.com/hackforla/design-systems/issues/261)
 * [2. My Experience Profile](https://github.com/hackforla/design-systems/issues/274)
