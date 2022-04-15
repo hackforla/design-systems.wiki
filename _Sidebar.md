@@ -4,9 +4,10 @@
 + [Your first tickets](https://github.com/hackforla/design-systems/wiki/Your-first-Issues-(ticket))
 + [Project Terminology](https://github.com/hackforla/design-systems/wiki/Project-terminology)
 + [History](https://github.com/hackforla/design-systems/wiki/Introduction-and-History)
++ [Project Resources](https://github.com/hackforla/design-systems/wiki/Project-Resources)
 + [Offboarding](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)
 
-## Role Specific Guides
+## Role-Specific Guides
 <details><summary>Researcher Guides</summary><br>
 
 + [Research Role Overview](https://github.com/hackforla/design-systems/wiki/Research-Role-Overview)
@@ -38,8 +39,3 @@
 + [Product Manager Role Overview](https://github.com/hackforla/design-systems/wiki/Product-Manager-Role-Overview)
 + [Product Manager's Responsibilities](https://github.com/hackforla/design-systems/wiki/Product-Manager's-Responsibilities)
 </details>
-
-## Tools & Resources
-+ [Resources](https://github.com/hackforla/design-systems/wiki/Project-Resources)
-+ [Design Systems Talks, Articles, Books](https://github.com/hackforla/design-systems/wiki/Design-System-Blogs-Websites)
-+ [A list of External Design Systems](https://github.com/hackforla/design-systems/wiki/A-list-of-External-Design-Systems)
