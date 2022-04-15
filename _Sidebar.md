@@ -7,21 +7,25 @@
 + [Offboarding](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)
 
 ## Role Specific Guides
-<details><summary>Researchers' Guides</summary><br>
+<details><summary>Researcher Guides</summary><br>
+
 + [Research Role Overview](https://github.com/hackforla/design-systems/wiki/Research-Role-Overview)
 + [How we recruit our target users](https://github.com/hackforla/design-systems/wiki/Recruitment-process-and-target-Users)
 + [How we interview and collect insights](https://github.com/hackforla/design-systems/wiki/Interview-Guide)
 + [Research Lead responsibilities](https://github.com/hackforla/design-systems/wiki/Research-Lead-responsibilities)
+
 </details>
 
-<details><summary>UX/UI' Guides</summary><br>
+<details><summary>UX/UI Guides</summary><br>
+
 + [UX/UI Role Overview](https://github.com/hackforla/design-systems/wiki/UX-UI-Role-Overview)
 + [UX/UI Project History](https://github.com/hackforla/design-systems/wiki/UX-UI-Project-History)
 + [Design Team Figma Project](https://github.com/hackforla/design-systems/wiki/Design-System-Figma-Project)
 + [UX/UI Lead Responsibilities](https://github.com/hackforla/design-systems/wiki/UX-UI-Lead-Responsibilities)
 </details>
 
-<details><summary>Developers' Guides</summary><br>
+<details><summary>Developer Guides</summary><br>
+
 + [Developer Role Overview](https://github.com/hackforla/design-systems/wiki/Developer-Role-Overview)
 + [Contributing to the Design Systems Repository](Developer-Contributing-Guide)
 + [What are DEV Responsibilities](DEV-Responsibilities)
@@ -30,6 +34,7 @@
 </details>
 
 <details><summary>Product Manager's Guides</summary><br>
+
 + [Product Manager Role Overview](https://github.com/hackforla/design-systems/wiki/Product-Manager-Role-Overview)
 + [Product Manager's Responsibilities](https://github.com/hackforla/design-systems/wiki/Product-Manager's-Responsibilities)
 </details>
