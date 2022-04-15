@@ -1,9 +1,9 @@
-## Onboarding
+## Introduction
 + [Getting Started](https://github.com/hackforla/design-systems/wiki/Getting-Started)
 + [Meet the team](https://github.com/hackforla/design-systems/wiki/Meet-the-team)
 + [Your first tickets](https://github.com/hackforla/design-systems/wiki/Your-first-Issues-(ticket))
 + [Project Terminology](https://github.com/hackforla/design-systems/wiki/Project-terminology)
-+ [Introduction and history](https://github.com/hackforla/design-systems/wiki/Introduction-and-History)
++ [History](https://github.com/hackforla/design-systems/wiki/Introduction-and-History)
 + [Offboarding](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)
 
 ## Role Specific Guides
