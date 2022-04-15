@@ -1,0 +1,36 @@
+## What are issues?
+Issues are basically tasks. For every task someone does, an issue should be created. You'll commonly see tech companies use issues to manage their projects. [Read more about issues on Github's blog.](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
+
+## Why are issues important? 
+Issues help the team understand what each member is doing, and track the team's overall progress in a project. When you document your tasks in issues, it's easier to remember your contributions and accomplishments.
+
+## Issues at HfLA DS
+At HfLA, issues generally fall into 3 types: 
+1. to-do: you haven't started yet (Prioritized Backlog, Ice Box, New Issue Approval)
+2. in progress: you're in the middle of doing it
+3. done: you finished the task. 
+
+Those categories, arranged in **columns**, live on a **board** that unifies everything under a much bigger task. This system is called **Kanban**.
+
+## Practicing making issues
+Each new volunteer will practice creating issues on the [Onboarding project board](https://github.com/hackforla/design-systems/projects/4). Make a new issue out of each of the issue templates.
+
+Paste the template into the main body. Select "Onboarding" as the **project**, and "01 - Velocity" as the **milestone**. 
+
+For **labels**, apply the following: 
+* Feature - Onboarding
+* good first issue
+* size: 1pts 
+* Role: [whatever role you plan to work as]
+
+If you have any questions, feel free to @ a PM or lead, or message them in Slack!
+
+## Templates
+* [1a. Design System Reading](https://github.com/hackforla/design-systems/issues/260)
+* [1b. Design System Video](https://github.com/hackforla/design-systems/issues/261)
+* [2. My Experience Profile](https://github.com/hackforla/design-systems/issues/274)
+* This last issue you complete will be different depending on your role.
+  * [3. Researcher](https://github.com/hackforla/design-systems/issues/267)
+  * [3. UX/UI Designer](https://github.com/hackforla/design-systems/issues/269)
+  * Developer (coming soon)
+  * Product Manager (coming soon)
