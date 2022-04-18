@@ -1,7 +1,7 @@
 ## Introduction
 + [Getting started](https://github.com/hackforla/design-systems/wiki/Getting-Started)
 + [Team roster](https://github.com/hackforla/design-systems/wiki/Meet-the-team)
-+ [Your first issues](https://github.com/hackforla/design-systems/wiki/Your-first-Issues-(ticket))
++ [Your first issues](https://github.com/hackforla/design-systems/wiki/Your-first-issues)
 + [Project terminology](https://github.com/hackforla/design-systems/wiki/Project-terminology)
 + [History](https://github.com/hackforla/design-systems/wiki/Introduction-and-History)
 + [Project resources](https://github.com/hackforla/design-systems/wiki/Project-Resources)
