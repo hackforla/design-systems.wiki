@@ -23,7 +23,7 @@ For **labels**, apply the following:
 * size: 1pts 
 * Role: [whatever role you plan to work as]
 
-If you have any questions, feel free to @ a PM or lead, or message them in Slack!
+If you have any questions, feel free to @ a PM or lead, or message them in Slack. (Slack messages disappear after a few weeks.)
 
 ## Issue Templates
 * [1a. Design System Reading](https://github.com/hackforla/design-systems/issues/260)
