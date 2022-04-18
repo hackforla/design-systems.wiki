@@ -34,10 +34,14 @@ For _labels_, apply the following:
 If you have any questions, feel free to @ a PM or lead, or message them in Slack. (Slack messages are auto-deleted after a few weeks.)
 
 ## Issue Templates
-* [1a. Design System Reading](https://github.com/hackforla/design-systems/issues/260)
-* [1b. Design System Video](https://github.com/hackforla/design-systems/issues/261)
-* [2. My Experience Profile](https://github.com/hackforla/design-systems/issues/274)
-* This last issue you complete will be different depending on your role.
+
+[1a. Design System Reading](https://github.com/hackforla/design-systems/issues/260)
+
+[1b. Design System Video](https://github.com/hackforla/design-systems/issues/261)
+
+[2. My Experience Profile](https://github.com/hackforla/design-systems/issues/274)
+
+This last issue you complete will depend on your role:
   * [3. Researcher](https://github.com/hackforla/design-systems/issues/267)
   * [3. UX/UI Designer](https://github.com/hackforla/design-systems/issues/269)
   * Developer (coming soon)
