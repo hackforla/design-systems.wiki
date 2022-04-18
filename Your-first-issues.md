@@ -3,9 +3,9 @@
 Issues are basically tasks. For every task someone does, an issue should be created. You'll commonly see tech companies use issues to manage their projects. [Read more about issues on Github's blog.](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
 
 Issues generally fall into 3 types: 
-1. **to-do**: you haven't started yet* 
-2. **in progress**: you're in the middle of doing it
-3. **done**: you finished the task. 
+1. _to-do_: you haven't started yet* 
+2. _in progress_: you're in the middle of doing it
+3. _done_: you finished the task. 
 
 *at HfLA, this includes "Prioritized Backlog," "Ice Box," and "New Issue Approval"
 
