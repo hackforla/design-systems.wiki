@@ -1,9 +1,8 @@
-## Orientation
-
 * [Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047)
 * [Project Terminology](https://github.com/hackforla/design-systems/wiki/Project-terminology)
 * [Google Drive](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp)
 * [Design System Figma Project](https://www.figma.com/files/project/39879901/Team-project?fuid=865434236598798678)
+* [Glossary of project terms](https://github.com/hackforla/design-systems/wiki/Glossary-of-project-terms)
 
 ## Research
 * [Research Discovery Stage FigJam File](https://www.figma.com/file/DWs6sVSCJvH1y6J5FvapfO/Research-Discovery-Phase-FigJam)
