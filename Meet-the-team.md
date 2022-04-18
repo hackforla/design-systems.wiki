@@ -1,9 +1,12 @@
-The team is divided into three disciplines:
+##Meeting Schedule (Pacific Time)
 
-1. Research (UXR)
-1. UX/UI Design (UXD)
-1. Development
+**All Hands:** Mondays 5:30-6:30pm [[Zoom](https://us02web.zoom.us/j/88447401964?pwd=cUkyNFNKVGZRckxzRkdrT1luVVJ3dz09)] [[Agenda](https://github.com/hackforla/design-systems/projects/1#card-76062165)] 
 
+**Research (UXR):** Tuesdays 11-11:45am [[Zoom](https://us02web.zoom.us/j/82633978299?pwd=YnVzUXFiTzFGUS9vQU5zek54T1c1dz09)] [[Agenda](https://github.com/hackforla/design-systems/projects/1#card-70599045)]
+
+**UX/UI:** Tuesdays 6-7pm [[Zoom](https://zoom.us/j/97202651148?pwd=TVo1bSsvQ3Q4VXJyaDlOR0RQTzM5QT09)]
+
+**Development:** arranged on a weekly basis.
 
 ##  Current Team
 | Name          | Role          | 
