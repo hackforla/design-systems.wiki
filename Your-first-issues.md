@@ -5,8 +5,8 @@ Issues are basically tasks. For every task someone does, an issue should be crea
 Issues help the team understand what each member is doing, and track the team's overall progress in a project. When you document your tasks in issues, it's easier to remember your contributions and accomplishments.
 
 ## Issues at HfLA DS
-At HfLA, issues generally fall into 3 types: 
-1. **to-do**: you haven't started yet (Prioritized Backlog, Ice Box, New Issue Approval)
+Issues generally fall into 3 types: 
+1. **to-do**: you haven't started yet (at HfLA this includes Prioritized Backlog, Ice Box, and New Issue Approval)
 2. **in progress**: you're in the middle of doing it
 3. **done**: you finished the task. 
 
