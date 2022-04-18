@@ -1,4 +1,4 @@
-##Meeting Schedule (Pacific Time)
+## Meeting Schedule (Pacific Time)
 
 **All Hands:** Mondays 5:30-6:30pm [[Zoom](https://us02web.zoom.us/j/88447401964?pwd=cUkyNFNKVGZRckxzRkdrT1luVVJ3dz09)] [[Agenda](https://github.com/hackforla/design-systems/projects/1#card-76062165)] 
 
