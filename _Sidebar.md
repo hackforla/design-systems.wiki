@@ -39,3 +39,7 @@
 + [Product Manager Role Overview](https://github.com/hackforla/design-systems/wiki/Product-Manager-Role-Overview)
 + [Product Manager's Responsibilities](https://github.com/hackforla/design-systems/wiki/Product-Manager's-Responsibilities)
 </details>
+
+## Boards
+* [Main project board](https://github.com/hackforla/design-systems/projects/1)
+* [Onboarding board](https://github.com/hackforla/design-systems/projects/4)
