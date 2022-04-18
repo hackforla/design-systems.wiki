@@ -2,7 +2,7 @@ Welcome to the Design Systems team! This guide will help get you up to speed on 
 
 ## Expectations
 
-* Abide by the [HfLA code of conduct](https://github.com/hackforla/codeofconduct)our [Norms](https://github.com/hackforla/internship/wiki/Norms)
+* Abide by the [HfLA code of conduct](https://github.com/hackforla/codeofconduct) and our [Norms](https://github.com/hackforla/internship/wiki/Norms)
 * Contribute the number of hours agreed to ([Hack for LA onboarding slides](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gc50dc3b32b_1_40))
 * Join only one HfLA project team at a time
 * Attend the weekly meetings (see 'Team Meetings' below)
