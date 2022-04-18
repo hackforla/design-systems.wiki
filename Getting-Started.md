@@ -12,12 +12,12 @@ If you are coming to our meetings to figure out if you want to be on our team, p
 The more you put in the more you get out. This team has seen many success stories from the time and effort dedicated to this project. Read a couple of our [success stories.](https://github.com/hackforla/design-systems/wiki/Success-Stories) 
 
 ## Team meetings
-Please make sure you are able to join the entire team meeting as well as your role based team meeting.
+Please make sure you are able to join the all-hands meeting, as well as your role-based meeting.
 
-* The entire team meeds on Mondays 5:30pm - 6:30pm PST
-* The Research team meet on Tuesdays 11:00am - 11:45am PST
-* The UX/UI team within this project meet on Tuesdays 6-7pm PST
-* The Development team do not have a fixed day of the week.
+* All-hands: Mondays 5:30pm - 6:30pm PST
+* Research: Tuesdays 11:00am - 11:45am PST
+* UX/UI: Tuesdays 6-7pm PST
+* Development: no fixed day of the week
 
 ## Getting Started
 1. Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started).
