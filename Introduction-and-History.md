@@ -1,5 +1,3 @@
-Oh hello there, welcome to the project. 
-
 ## Origin of Project
 
 * The Hack for LA Website Project ran into a roadblock where they needed to find a way to componentize the website for developers to work faster
