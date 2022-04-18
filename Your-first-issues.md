@@ -6,7 +6,7 @@ Issues help the team understand what each member is doing, and track the team's 
 
 ## Issues at HfLA DS
 Issues generally fall into 3 types: 
-1. **to-do**: you haven't started yet (at HfLA this includes Prioritized Backlog, Ice Box, and New Issue Approval)
+1. **to-do**: you haven't started yet (at HfLA, this includes Prioritized Backlog, Ice Box, and New Issue Approval)
 2. **in progress**: you're in the middle of doing it
 3. **done**: you finished the task. 
 
