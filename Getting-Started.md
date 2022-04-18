@@ -19,7 +19,7 @@ Please make sure you are able to join the all-hands meeting, as well as your rol
 * UX/UI: Tuesdays 6-7pm PST
 * Development: no fixed day of the week
 
-## Getting Started
+## Onboarding
 1. Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started).
 1. Read the [Project One Sheet](https://docs.google.com/document/d/1DsKRts479ibNi2EIdOzGeWv9sEY_eMMmy6mw_x6fFqo/edit).
 1. Slack our PM [Yasaman Roostaeian](https://hackforla.slack.com/archives/D034GFF6Z9S) asking if there are available volunteer opportunities and send your Linkedin or portfolio link.
