@@ -1,7 +1,7 @@
 ## What are issues?
 Issues are basically tasks. For every task someone does, an issue should be created. You'll commonly see tech companies use issues to manage their projects. [Read more about issues on Github's blog.](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
 
-## Why are issues important? 
+### Why are issues important? 
 Issues help the team understand what each member is doing, and track the team's overall progress in a project. When you document your tasks in issues, it's easier to remember your contributions and accomplishments.
 
 ## Issues at HfLA DS
@@ -15,15 +15,14 @@ Those categories, arranged in columns, live on a board that unifies everything u
 ## Practicing making issues
 Each new volunteer will practice creating issues on the [Onboarding project board](https://github.com/hackforla/design-systems/projects/4). Make a new issue out of each of the issue templates. Paste the template into the main body. 
 
-Select "Onboarding" as the **project**, and "01 - Velocity" as the **milestone**. 
+Select **"Onboarding"** as the _project_, and **"01 - Velocity"** as the _milestone_. 
 
-For **labels**, apply the following: 
-* Feature - Onboarding
-* good first issue
-* size: 1pts 
-* Role: [whatever role you plan to work as]
+For _labels_, apply the following: 
+* **Feature - Onboarding**
+* **size: 1pts**
+* **Role:** [whatever role you plan to work as]
 
-If you have any questions, feel free to @ a PM or lead, or message them in Slack. (Slack messages disappear after a few weeks.)
+If you have any questions, feel free to @ a PM or lead, or message them in Slack. (Slack messages are auto-deleted after a few weeks.)
 
 ## Issue Templates
 * [1a. Design System Reading](https://github.com/hackforla/design-systems/issues/260)
