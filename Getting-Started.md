@@ -22,11 +22,14 @@ Please make sure you are able to join the all-hands meeting, as well as your rol
 ## Onboarding
 1. Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started) and the [Project One Sheet](https://docs.google.com/document/d/1DsKRts479ibNi2EIdOzGeWv9sEY_eMMmy6mw_x6fFqo/edit).
 1. Slack our PM [Yasaman Roostaeian](https://hackforla.slack.com/archives/D034GFF6Z9S) asking if there are available volunteer opportunities and send your Linkedin or portfolio link.
-1. Once the PM has accepted you into the project, join the [#Design Systems](https://hackforla.slack.com/archives/CH2U1CB9Q) Slack and introduce yourself.
+
+### Once the PM has accepted you into the project: 
+
+1. Join the [#Design Systems](https://hackforla.slack.com/archives/CH2U1CB9Q) Slack and introduce yourself.
 1. Accept your [Google Drive](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp?usp=sharing) invite.
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047). Slack the PM with "Added to Roster",to ensure you get added to our Github.
 1. In your Github account, enable Two Factor Authentication and upload a profile picture.
-1. Review [How Hack for LA uses Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit) and [glossary of project terms](https://github.com/hackforla/design-systems/wiki/Glossary-of-project-terms).
+1. Read [How Hack for LA uses Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit) and [glossary of project terms](https://github.com/hackforla/design-systems/wiki/Glossary-of-project-terms).
 1. Complete [your first issues](https://github.com/hackforla/design-systems/wiki/Your-first-issues).
 
 If you have any problems, slack the PM.
