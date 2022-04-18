@@ -13,9 +13,9 @@ At HfLA, issues generally fall into 3 types:
 Those categories, arranged in columns, live on a board that unifies everything under a much bigger task. This system is called Kanban.
 
 ## Practicing making issues
-Each new volunteer will practice creating issues on the [Onboarding project board](https://github.com/hackforla/design-systems/projects/4). Make a new issue out of each of the issue templates.
+Each new volunteer will practice creating issues on the [Onboarding project board](https://github.com/hackforla/design-systems/projects/4). Make a new issue out of each of the issue templates. Paste the template into the main body. 
 
-Paste the template into the main body. Select "Onboarding" as the **project**, and "01 - Velocity" as the **milestone**. 
+Select "Onboarding" as the **project**, and "01 - Velocity" as the **milestone**. 
 
 For **labels**, apply the following: 
 * Feature - Onboarding
