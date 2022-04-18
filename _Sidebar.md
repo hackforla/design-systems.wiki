@@ -2,7 +2,7 @@
 + [Getting started](https://github.com/hackforla/design-systems/wiki/Getting-Started)
 + [Team roster](https://github.com/hackforla/design-systems/wiki/Meet-the-team)
 + [Your first issues](https://github.com/hackforla/design-systems/wiki/Your-first-issues)
-+ [Project terminology](https://github.com/hackforla/design-systems/wiki/Project-terminology)
++ [Glossary of project terms](https://github.com/hackforla/design-systems/wiki/Glossary-of-project-terms)
 + [History](https://github.com/hackforla/design-systems/wiki/Introduction-and-History)
 + [Project resources](https://github.com/hackforla/design-systems/wiki/Project-Resources)
 + [Offboarding](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)
