@@ -4,7 +4,7 @@
 + [Your first issues](https://github.com/hackforla/design-systems/wiki/Your-first-issues)
 + [Glossary of project terms](https://github.com/hackforla/design-systems/wiki/Glossary-of-project-terms)
 + [History](https://github.com/hackforla/design-systems/wiki/Introduction-and-History)
-+ [Project resources](https://github.com/hackforla/design-systems/wiki/Project-Resources)
++ [Design System resources](https://github.com/hackforla/design-systems/wiki/DS-Resources)
 + [Offboarding](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)
 
 ## Role-Specific Guides
