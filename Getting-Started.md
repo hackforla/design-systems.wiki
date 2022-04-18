@@ -25,7 +25,7 @@ Please make sure you are able to join the all-hands meeting, as well as your rol
 
 ### Once the PM has accepted you into the project: 
 
-1. Join the [#Design Systems](https://hackforla.slack.com/archives/CH2U1CB9Q) Slack and introduce yourself.
+1. Join the [Design Systems Slack](https://hackforla.slack.com/archives/CH2U1CB9Q) and introduce yourself.
 1. Accept your [Google Drive](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp?usp=sharing) invite.
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047). Slack the PM with "Added to Roster",to ensure you get added to our Github.
 1. In your Github account, enable Two Factor Authentication and upload a profile picture.
