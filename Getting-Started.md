@@ -1,28 +1,23 @@
-## Welcome to the Design Systems team! 
-This guide will help get you up to speed on what you need to know to get started as a project team member.
+Welcome to the Design Systems team! This guide will help get you up to speed on what you need to know to get started as a project team member.
 
-Whilst we are a volunteer organization we do have some expectations:  
+## Expectations
 
-* Abide by our [Norms](https://github.com/hackforla/internship/wiki/Norms)
-* Contribute the number of hours agreed to (see [Hack for LA onboarding slides](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gc50dc3b32b_1_40))
-* Join only one project team at Hack for LA
-* Attend the weekly meetings for this team (different roles have different meetings. See 'Team Meetings' below for details)
-* Work on the issue (ticket) assigned to you
-* Update the issue (ticket) with your progress
-* Comply with the Hack for LA [code of conduct](https://github.com/hackforla/codeofconduct)
-* If you are coming to our meetings to figure out if you want to be on our team, please let the PM know you are observing.
+* Abide by the [HfLA code of conduct](https://github.com/hackforla/codeofconduct)our [Norms](https://github.com/hackforla/internship/wiki/Norms)
+* Contribute the number of hours agreed to ([Hack for LA onboarding slides](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gc50dc3b32b_1_40))
+* Join only one HfLA project team at a time
+* Attend the weekly meetings (see 'Team Meetings' below)
+* Work on the issue assigned to you and update the issue with your progress
 
-Ok great, this sounds pretty straight forward, now what do you get from joining? It's simple, for whatever reason you are joining, the more you put in the more you get out. This team has seen many success stories from the time and effort dedicated to this project. Read a couple of our [success stories.](https://github.com/hackforla/design-systems/wiki/Success-Stories) 
+If you are coming to our meetings to figure out if you want to be on our team, please let the PM know you are observing.
+The more you put in the more you get out. This team has seen many success stories from the time and effort dedicated to this project. Read a couple of our [success stories.](https://github.com/hackforla/design-systems/wiki/Success-Stories) 
 
 ## Team meetings
-Please make sure you are able to join the entire team meeting as well as your role based team meeting. We understand you have an outside life and on the odd occasion you might not be able to make it, but it is expected that you attend the meetings.
+Please make sure you are able to join the entire team meeting as well as your role based team meeting.
 
-* The entire team has a weekly meeting on Monday's 5:30pm - 6:30pm PST via Zoom
-* The Research team meet on Tuesday's 11:00am - 11:45am PST via Zoom.  A new research team is being compiled, once all members have been onboarded, the new members will decide on a time.
-* The UX/UI team within this project meet on Tuesday's at 6:00pm - 7:00pm PST via Zoom.
-* The Development team do not have a fixed day of the week. Together team decided on a day.
-
-To view the members of the team visit [Meet the Team](https://github.com/hackforla/design-systems/wiki/Meet-the-team)
+* The entire team meeds on Mondays 5:30pm - 6:30pm PST
+* The Research team meet on Tuesdays 11:00am - 11:45am PST
+* The UX/UI team within this project meet on Tuesdays 6-7pm PST
+* The Development team do not have a fixed day of the week.
 
 ## Getting Started
 1. If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), please do so.
