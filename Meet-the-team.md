@@ -6,6 +6,7 @@ The team is divided into three disciplines:
 
 
 ##  Current Team
+[Roster (Google Sheet)](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047)
 | Name          | Role          | 
 | ------------- | ------------- |  
 | Yasaman Roostaeian  | PM  | 
