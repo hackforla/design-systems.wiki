@@ -28,5 +28,6 @@ Please make sure you are able to join the all-hands meeting, as well as your rol
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047). Slack the PM with "Added to Roster",to ensure you get added to our Github.
 1. In your Github account, enable Two Factor Authentication and upload a profile picture.
 1. Review [How Hack for LA uses Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit).
+1. Complete [your first issues](https://github.com/hackforla/design-systems/wiki/Your-first-issues).
 
 If you have any problems, slack the PM.
