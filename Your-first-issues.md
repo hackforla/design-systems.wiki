@@ -1,14 +1,17 @@
+## What are issues?
+
 Issues are basically tasks. For every task someone does, an issue should be created. You'll commonly see tech companies use issues to manage their projects. [Read more about issues on Github's blog.](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
 
-Issues help the team understand what each member is doing, and track the team's overall progress in a project. When you document your tasks in issues, it's easier to remember your contributions and accomplishments.
-
-## Issues at HfLA DS
 Issues generally fall into 3 types: 
 1. **to-do**: you haven't started yet (at HfLA, this includes Prioritized Backlog, Ice Box, and New Issue Approval)
 2. **in progress**: you're in the middle of doing it
 3. **done**: you finished the task. 
 
-Those categories, arranged in columns, live on a board that unifies everything under a much bigger task. This system is called Kanban.
+Those categories, arranged in columns, live on a board that unifies everything under a much bigger task. This system is called [Kanban](https://www.google.com/search?client=firefox-b-1-d&q=kanban).
+
+
+## Why are issues important?
+Issues help the team understand what each member is doing, and track the team's overall progress in a project. When you document your tasks in issues, it's easier to remember your contributions and accomplishments.
 
 ## Practicing making issues
 Each new volunteer will practice creating issues on the [Onboarding project board](https://github.com/hackforla/design-systems/projects/4). Make a new issue out of each of the issue templates. Paste the template into the main body. 
