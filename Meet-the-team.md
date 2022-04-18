@@ -6,7 +6,6 @@ The team is divided into three disciplines:
 
 
 ##  Current Team
-[Roster (Google Sheet)](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047)
 | Name          | Role          | 
 | ------------- | ------------- |  
 | Yasaman Roostaeian  | PM  | 
@@ -20,8 +19,6 @@ The team is divided into three disciplines:
 |Wataru Inoue | Lead Designer  | 
 |Tammy Trinh | Designer  |
 |Nana Yaa Ansah | Designer  |
-
-For contact details of each member and the Alumni please visit the [Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047) in Google drive. 
 
 ##  Latest Alumni
 
@@ -37,3 +34,6 @@ For contact details of each member and the Alumni please visit the [Roster](http
 | Qiqi Zheng  | Dev Lead  | [View Profile](https://www.linkedin.com/in/daniellenedivi/)
 | Anastasia Nekrasova  | Designer  | [View Profile](https://www.linkedin.com/in/nekrasovaanastasia/)
 |Bernard Adesina  | Designer  | [View Profile](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2/)
+
+
+For contact details of each member and the Alumni please visit the [Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047) in Google drive. 
