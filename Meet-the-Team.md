@@ -1,4 +1,3 @@
-##  Current Team
 | Name          | Role          | 
 | ------------- | ------------- |  
 | Yasaman Roostaeian  | PM  | 
