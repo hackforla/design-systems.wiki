@@ -3,12 +3,11 @@
 | Yasaman Roostaeian  | PM  | 
 | Eric J Cunningham | Lead Researcher
 | Anthony Navarro-Liu  | Researcher  
-| Rosalie Chung  | Researcher   
 | Dongchen Hou  | Researcher  
 | Kelene Lee | Researcher  
-|Wataru Inoue | Lead Designer  | 
-|Tammy Trinh | Designer  |
-|Nana Yaa Ansah | Designer  |
+| Wataru Inoue | Lead Designer  | 
+| Tammy Trinh | Designer  |
+| Nana Yaa Ansah | Designer  |
 
 ##  Latest Alumni
 
@@ -26,6 +25,7 @@
 |Bernard Adesina  | Designer  | [View Profile](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2/)
 | Nasim Biglari  | Co Research Lead  | 
 | Jeanette Renema  | Co Research Lead |
+| Rosalie Chung  | Researcher   
 
 
 For contact details of each member and the Alumni please visit the [Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047) in Google drive. 
