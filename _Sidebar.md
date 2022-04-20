@@ -9,14 +9,8 @@
 + [Figma files](https://www.figma.com/files/project/39879901/Team-project?fuid=913139172394832663)
 + [Other resources](https://github.com/hackforla/design-systems/wiki/DS-Resources)
 + [Project board](https://github.com/hackforla/design-systems/projects/1)
-<details><summary>Researcher Guides</summary><br>
-
-+ [Research role overview](https://github.com/hackforla/design-systems/wiki/Research-Role-Overview)
-+ [How we recruit our target users](https://github.com/hackforla/design-systems/wiki/Recruitment-process-and-target-Users)
-+ [How we interview and collect insights](https://github.com/hackforla/design-systems/wiki/Interview-Guide)
++ [Research plan](https://docs.google.com/document/d/1peRWmKWLpYEjqtlszfqmSSpsPm95qagnsFCJdiyereo/edit#heading=h.np7qv52pj0ao)
 + [Research lead responsibilities](https://github.com/hackforla/design-systems/wiki/Research-Lead-responsibilities)
-
-</details>
 
 <details><summary>UX/UI Guides</summary><br>
 
