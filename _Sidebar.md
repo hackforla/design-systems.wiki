@@ -12,6 +12,7 @@
 + [Research plan](https://docs.google.com/document/d/1peRWmKWLpYEjqtlszfqmSSpsPm95qagnsFCJdiyereo/edit#heading=h.np7qv52pj0ao)
 + [Research lead responsibilities](https://github.com/hackforla/design-systems/wiki/Research-Lead-responsibilities)
 + [UX/UI lead responsibilities](https://github.com/hackforla/design-systems/wiki/UX-UI-Lead-Responsibilities)
++ [Product Manager role overview](https://github.com/hackforla/design-systems/wiki/Product-Manager-Role-Overview)
 
 <details><summary>Developer Guides</summary><br>
 
@@ -19,10 +20,4 @@
 + [Developer responsibilities](DEV-Responsibilities)
 + [Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)
 + [Stage 2 Research, Findings & Conclusion: Documentation Tools](Documentation-Tools)
-</details>
-
-<details><summary>Product Manager Guides</summary><br>
-
-+ [Product Manager role overview](https://github.com/hackforla/design-systems/wiki/Product-Manager-Role-Overview)
-+ [Product Manager responsibilities](https://github.com/hackforla/design-systems/wiki/Product-Manager's-Responsibilities)
 </details>
