@@ -11,3 +11,11 @@
 [KanBan set up presentation](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5fb2eb59b0_0_62)
 
 [Design Systems Branding and Assets](https://drive.google.com/drive/folders/1Fbqa5nAgt1KoOsIAYgfQXwGBRPCTnjOd?usp=sharing)
+
+[Developer onboarding guide](https://github.com/hackforla/design-systems/wiki/Developer-Contributing-Guide)
+
+[Developer responsibilities](https://github.com/hackforla/design-systems/wiki/DEV-Responsibilities
+
+[React components](https://github.com/hackforla/design-systems/wiki/Hack-for-LA-React-Project-Components)
+
+[Documentation tools](https://github.com/hackforla/design-systems/wiki/Documentation-Tools)
