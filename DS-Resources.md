@@ -14,7 +14,7 @@
 
 [Developer onboarding guide](https://github.com/hackforla/design-systems/wiki/Developer-Contributing-Guide)
 
-[Developer responsibilities](https://github.com/hackforla/design-systems/wiki/DEV-Responsibilities
+[Developer responsibilities](https://github.com/hackforla/design-systems/wiki/DEV-Responsibilities)
 
 [React components](https://github.com/hackforla/design-systems/wiki/Hack-for-LA-React-Project-Components)
 
