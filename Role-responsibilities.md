@@ -41,6 +41,8 @@ The Product Manager is responsible for product planning and execution throughout
 
 Hack For LA brings together civic-minded technologists to build digital products, programs and services with community partners and local government to address issues in the LA region. This is done by using the web as a platform for local government and community service.
 
+[Glossary of PM Tools](https://docs.google.com/spreadsheets/d/1Co_QhlpT5b2GXTIdbgzNxoFe0EVTCL0cczs2X5PUWF0/edit#gid=0)
+
 Please check in with Bonnie and read the [Product Management section.](https://github.com/hackforla/product-management/wiki)
 
 * Lead and present status updates at the Weekly meeting.
