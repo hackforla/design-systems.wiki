@@ -28,9 +28,15 @@
 * Help them with their first Issue. 
 * If Design team members leave the project - ask them to read this page on Wiki It is your responsibility to make sure the items on the list are completed.Remove their name from the current team and place them on the Alumni team in Meet the team.
 
-Taken from [here](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/product-manager.md)
+The Design Systems team have a [Figma project](https://www.figma.com/files/project/39879901/Team-project?fuid=865434236598798678). Both the PM and the UX/UI Lead have the responsibility of managing this Figma Project. There are  two main files the UX/UI will work on:
+* Design Systems Team Figma - this is the figma file that this team solely use.
+* Design Systems Template for HfLA - this is the figma file where we place final designs/templates for other HfLA projects to use. **This should only be for final designs not exploration.
+* There are a number of 'Unused FigJam' files as Figma is allowing Unlimited files during Beta.
 
 # Product Manager
+
+Taken from [here](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/product-manager.md)
+
 The Product Manager is responsible for product planning and execution throughout the entirety of the Product Lifecycle. This includes: gathering and prioritizing product and stakeholder requirements, defining the product vision, and working closely with engineering, design, marketing, and support to ensure product and stakeholder satisfaction goals are met. The Product Manager also ensures that the product supports HfLA's overall mission and goals.
 
 Hack For LA brings together civic-minded technologists to build digital products, programs and services with community partners and local government to address issues in the LA region. This is done by using the web as a platform for local government and community service.
