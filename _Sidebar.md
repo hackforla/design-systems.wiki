@@ -9,9 +9,6 @@
 + [Other resources](https://github.com/hackforla/design-systems/wiki/DS-Resources)
 + [Project board](https://github.com/hackforla/design-systems/projects/1)
 + [Research plan](https://docs.google.com/document/d/1peRWmKWLpYEjqtlszfqmSSpsPm95qagnsFCJdiyereo/edit#heading=h.np7qv52pj0ao)
-+ [Research lead responsibilities](https://github.com/hackforla/design-systems/wiki/Research-Lead-responsibilities)
-+ [UX/UI lead responsibilities](https://github.com/hackforla/design-systems/wiki/UX-UI-Lead-Responsibilities)
-+ [Product Manager role overview](https://github.com/hackforla/design-systems/wiki/Product-Manager-Role-Overview)
 
 ## Developer Guides
 + [Contributing to the Design Systems repository](Developer-Contributing-Guide)
