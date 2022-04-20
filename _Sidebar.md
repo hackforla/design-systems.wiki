@@ -4,7 +4,7 @@
 
 ### [History, roadmap, and objectives](https://github.com/hackforla/design-systems/wiki/History,-Roadmap,-and-Objectives)
 
-### [Project board](https://github.com/hackforla/design-systems/projects/1)
+### [Project Kanban board](https://github.com/hackforla/design-systems/projects/1)
 
 ### [Google Drive folder](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp)
 
