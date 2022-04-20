@@ -1,3 +1,11 @@
+# What is a design system?
+
+Design systems manifest from style guides, then expand to UI component libraries for various platforms, such as web, android, iOS, etc… With guidelines and ready-to-go UI components libraries, design systems can help designers and developers expedite their product deployment.
+
+Style guides ensure a continuous brand experience. Stakeholders and UI designers create the style guides to ensure the end users experience consistency across every touchpoint. Every digital touchpoint will be composed of UI components.
+
+What are UI components? They are user interface (UI) elements that are the parts we use to build apps or websites. They add interactivity to a user interface, providing touchpoints for the user as they navigate their way around; think buttons, scrollbars, menu items and checkboxes.
+
 # History
 
 The [Hack for LA Website Project](https://github.com/hackforla/website) ran into a roadblock where they needed to find a way to "componentize" the website for developers to work faster. Project contributors learned that this process is known as a Design System. The HfLA stakeholder made the requirement that all projects at HfLA should have a design system. 
