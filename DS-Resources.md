@@ -1,5 +1,3 @@
-* [Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047)
-* [Project Terminology](https://github.com/hackforla/design-systems/wiki/Project-terminology)
 * [Google Drive](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp)
 * [Design System Figma Project](https://www.figma.com/files/project/39879901/Team-project?fuid=865434236598798678)
 * [Glossary of project terms](https://github.com/hackforla/design-systems/wiki/Glossary-of-project-terms)
@@ -9,7 +7,6 @@
 * [Research Plan](https://github.com/hackforla/design-systems/wiki/Research-Plan)
 
 ## Product Manager
-
 
 * [Glossary of PM Tools](https://docs.google.com/spreadsheets/d/1Co_QhlpT5b2GXTIdbgzNxoFe0EVTCL0cczs2X5PUWF0/edit#gid=0)
 * [KanBan set up presentation](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5fb2eb59b0_0_62)
