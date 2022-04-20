@@ -1,10 +1,12 @@
-Hello and welcome to the design-systems wiki!
+## About the HfLA Design Systems team
+We are a team of UX researchers and designers, working to implement a design system that can be used across the HfLA organization.
 
-### Our Guiding Objectives
-* Ensure volunteers are achieving their goals
-* Deliver value to Hack for LA stakeholders/end users
-* Ensure the team is running efficiently and effectively
-* Create inclusive opportunities for professional development
+## Current projects
+* Auditing HfLA teams' use of Figma
+* Writing style guides on design system best practices
+* Interviewing HfLA volunteers to understand needs and pain points
+* Designing component library Figma templates 
 
+## [Want to join the DS team?](https://github.com/hackforla/design-systems/wiki/Getting-Started)
 
 _This page should only be edited by the PM, the Leads and Bonnie._
