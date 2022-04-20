@@ -11,18 +11,18 @@
 
 ##  Latest Alumni
 
-| Name          | Role          | Linkedin    |
-| ------------- | ------------- |  ------------- |
-| [Hana Stevenson](https://www.linkedin.com/in/hanastevenson)  | PM | [View Profile](/)
-| [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis)  | UX/UI Lead | [View Profile](/)
-| [Anh Hoang](https://www.linkedin.com/in/anhhoang-design)  | Designer | [View Profile](/)
-| [Kashmiri Medhi](https://www.linkedin.com/in/kmedhi)  | Researcher | [View Profile](/)
-| [Alena Yanovich](https://www.linkedin.com/in/yanovich)  | Designer  | [View Profile](/)
-| [Anna Knutson](https://www.linkedin.com/in/annavknutson)  | Researcher  | [View Profile](/)
-| [Danielle Nedivi](https://www.linkedin.com/in/daniellenedivi)  | UX/UI Lead  | [View Profile](/)
-| [Qiqi Zheng](https://www.linkedin.com/in/daniellenedivi)  | Dev Lead  | [View Profile](/)
-| [Anastasia Nekrasova](https://www.linkedin.com/in/nekrasovaanastasia)  | Designer  | [View Profile](/)
-| [Bernard Adesina](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2)  | Designer  | [View Profile](/)
+| Name          | Role          |
+| ------------- | ------------- |
+| [Hana Stevenson](https://www.linkedin.com/in/hanastevenson)  | PM | 
+| [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis)  | UX/UI Lead | 
+| [Anh Hoang](https://www.linkedin.com/in/anhhoang-design)  | Designer | 
+| [Kashmiri Medhi](https://www.linkedin.com/in/kmedhi)  | Researcher | 
+| [Alena Yanovich](https://www.linkedin.com/in/yanovich)  | Designer  |
+| [Anna Knutson](https://www.linkedin.com/in/annavknutson)  | Researcher  | 
+| [Danielle Nedivi](https://www.linkedin.com/in/daniellenedivi)  | UX/UI Lead  | 
+| [Qiqi Zheng](https://www.linkedin.com/in/daniellenedivi)  | Dev Lead  | 
+| [Anastasia Nekrasova](https://www.linkedin.com/in/nekrasovaanastasia)  | Designer  | 
+| [Bernard Adesina](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2)  | Designer  |
 | [Nasim Biglari](https://www.linkedin.com/in/nasimbiglari)  | Co Research Lead  | 
 | [Jeanette Renema](https://www.linkedin.com/in/jeanetterenema)  | Co Research Lead |
 | [Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)  | Researcher   
