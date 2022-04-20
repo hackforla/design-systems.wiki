@@ -9,9 +9,3 @@
 + [Other resources](https://github.com/hackforla/design-systems/wiki/DS-Resources)
 + [Project board](https://github.com/hackforla/design-systems/projects/1)
 + [Research plan](https://docs.google.com/document/d/1peRWmKWLpYEjqtlszfqmSSpsPm95qagnsFCJdiyereo/edit#heading=h.np7qv52pj0ao)
-
-## Developer Guides
-+ [Contributing to the Design Systems repository](Developer-Contributing-Guide)
-+ [Developer responsibilities](DEV-Responsibilities)
-+ [Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)
-+ [Stage 2 Research, Findings & Conclusion: Documentation Tools](Documentation-Tools)
