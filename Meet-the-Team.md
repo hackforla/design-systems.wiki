@@ -11,7 +11,7 @@
 
 ##  Latest Alumni
 
-| Name          | Role          |
+| Name & LinkedIn         | Role          |
 | ------------- | ------------- |
 | [Hana Stevenson](https://www.linkedin.com/in/hanastevenson)  | PM | 
 | [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis)  | UX/UI Lead | 
