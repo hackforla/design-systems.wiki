@@ -1,8 +1,5 @@
-* [Glossary of project terms](https://github.com/hackforla/design-systems/wiki/Glossary-of-project-terms)
-
-## Research
-* [Research Discovery Stage FigJam File](https://www.figma.com/file/DWs6sVSCJvH1y6J5FvapfO/Research-Discovery-Phase-FigJam)
-* [Research Plan](https://docs.google.com/document/d/1peRWmKWLpYEjqtlszfqmSSpsPm95qagnsFCJdiyereo/edit#heading=h.np7qv52pj0ao)
+[Glossary of project terms](https://github.com/hackforla/design-systems/wiki/Glossary-of-project-terms)
+[Interview study research Plan](https://docs.google.com/document/d/1peRWmKWLpYEjqtlszfqmSSpsPm95qagnsFCJdiyereo/edit#heading=h.np7qv52pj0ao)
 
 ## Designer
 
