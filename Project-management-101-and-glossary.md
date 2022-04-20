@@ -1,4 +1,36 @@
-The below terms describe parts of the software development lifecycle for the Design System Project.
+# What are issues?
+
+Issues are basically tasks. For every task someone does, an issue should be created. You'll commonly see tech companies use issues to manage their projects. [Read more about issues on Github's blog.](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
+
+Issues generally fall into 3 types: 
+1. _to-do_: you haven't started yet
+2. _in progress_: you're in the middle of doing it
+3. _done_: you finished the task. 
+
+Those categories, arranged in columns, live on a board that unifies everything under a much bigger task. This system is called [Kanban](https://www.google.com/search?client=firefox-b-1-d&q=kanban).
+
+
+### Why are issues important?
+Issues help the team understand what each member is doing, and track the team's overall progress in a project. When you document your tasks in issues, it's easier to remember your contributions and accomplishments. 
+
+Imagine for a moment that you're new to a project, and the team needs you to pick up the work that the previous person, now left, used to own. Where would you go to get up to speed on those tasks? 
+
+Now imagine that the previous person did not document their work, progress, thought process, or where files were located. You can start to see how important documentation is to the success of a team. As someone once said to me, 
+> "If there's a new task, creating an issue is the first thing that happens. If the task isn't in an issue, it's not real."
+
+### Github vs Slack vs Google Docs
+
+When collaborating with your team, you can use Github, the #design-system Slack channel, or our DS Google Drive. Keep in mind that no matter where you work, you will need to document it in Github. If you make a Google Doc, you'll need to do the extra step of pasting that link into Github. Also, HfLA Slack messages are auto-deleted after a few weeks. Basically, if you want to make sure you don't lose something important... put it in Github!
+
+# Making your first DS issue
+Every new volunteer will [make their first issue](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=onboarding.md&title=%5BVOLUNTEER+NAME%5D+onboarding) with DS on our [Onboarding project board](https://github.com/hackforla/design-systems/projects/4).
+
+If you have any questions, feel free to @ a PM or lead, or message them in Slack. Slack messages are auto-deleted after a few weeks.)
+
+
+# Glossary
+
+Words like "issues," "backlog," and "Kanban" are commonly used in the world of software development. This glossary of software development process terms is still a work in progress.
 
 ### feature
 
