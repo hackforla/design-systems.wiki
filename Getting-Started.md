@@ -1,35 +1,25 @@
-Welcome to the Design Systems team! This guide will help get you up to speed on what you need to know to get started as a project team member.
+Interested in joining the Design Systems team? 
 
-## Expectations
+# 1. Agree to the expectations
 
 * Abide by the [HfLA code of conduct](https://github.com/hackforla/codeofconduct) and our [Norms](https://github.com/hackforla/internship/wiki/Norms)
-* Contribute the number of hours agreed to ([Hack for LA onboarding slides](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gc50dc3b32b_1_40))
-* Join only one HfLA project team at a time
-* Attend the weekly meetings
-* Work on the issue assigned to you and update the issue with your progress
+* Join only one HfLA project team at a time and contribute the number of hours agreed to ([Hack for LA onboarding slides](https://docs.google.com/presentation/d/127UC7q5JOgc5oPev4bbEdydchany-rVBkPRn4w6DMek/edit#slide=id.gc50dc3b32b_1_40))
+* Work on what's assigned to you and document your progress
+* Attend the all-hands meeting and your role's team meeting
 
-If you are coming to our meetings to figure out if you want to be on our team, please let the PM know you are observing.
-The more you put in the more you get out. This team has seen many success stories from the time and effort dedicated to this project. Read a couple of our [success stories.](https://github.com/hackforla/design-systems/wiki/Success-Stories) 
-
-## Team meetings
-Please make sure you are able to join the all-hands meeting, as well as your role-based meeting.
+### Meeting schedule 
 
 * All-hands: Mondays 5:30pm - 6:30pm PST
 * Research: Tuesdays 11:00am - 11:45am PST
 * UX/UI: Tuesdays 6-7pm PST
 * Development: no fixed day of the week
 
-## Onboarding
-1. Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started) and the [Project One Sheet](https://docs.google.com/document/d/1DsKRts479ibNi2EIdOzGeWv9sEY_eMMmy6mw_x6fFqo/edit).
-1. Slack our PM [Yasaman Roostaeian](https://hackforla.slack.com/archives/D034GFF6Z9S) asking if there are available volunteer opportunities and send your Linkedin or portfolio link.
+# 2. Contact our PM 
 
-### Once the PM has accepted you into the project: 
+Send a Slack direct message with your LinkedIn profile and portfolio to our Product Manager [Yasaman Roostaeian](https://hackforla.slack.com/archives/D034GFF6Z9S). Ask if there are available volunteer opportunities.
 
-1. Join the [Design Systems Slack](https://hackforla.slack.com/archives/CH2U1CB9Q) and introduce yourself.
-1. Accept your [Google Drive](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp?usp=sharing) invite.
-1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1Y65x1bC8tys80Xf7VjC0dVK7kQshlHwbLm6JpvNcMcI/edit#gid=1806338047). Slack the PM with "Added to Roster",to ensure you get added to our Github.
-1. In your Github account, enable Two Factor Authentication and upload a profile picture.
-1. Read [How Hack for LA uses Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit) and [glossary of project terms](https://github.com/hackforla/design-systems/wiki/Glossary-of-project-terms).
-1. Complete [your first issues](https://github.com/hackforla/design-systems/wiki/Your-first-issues).
+If you've joined HfLA, but you're not sure if you want to join our DS team, you can come by our All-Hands meeting! Let our PM know via Slack. Read the [success stories of our team's alumni](https://github.com/hackforla/design-systems/wiki/Success-Stories).
 
-If you have any problems, slack the PM.
+# 3. Once the PM has accepted you into the project: 
+
+[Submit your first issue](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=onboarding.md&title=%5BVOLUNTEER+NAME%5D+onboarding).
