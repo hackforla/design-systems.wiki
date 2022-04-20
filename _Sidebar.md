@@ -1,6 +1,6 @@
-## Introduction
-+ [Joining our team](https://github.com/hackforla/design-systems/wiki/Getting-Started)
-+ [History, roadmap, and objectives](https://github.com/hackforla/design-systems/wiki/History,-Roadmap,-and-Objectives)
+[Joining our team](https://github.com/hackforla/design-systems/wiki/Getting-Started)
+
+[History, roadmap, and objectives](https://github.com/hackforla/design-systems/wiki/History,-Roadmap,-and-Objectives)
 
 ## Links
 + [Google Drive folder](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp)
