@@ -5,7 +5,9 @@
 
 
 ## Resources
-+ [Design System resources](https://github.com/hackforla/design-systems/wiki/DS-Resources)
++ [Google Drive folder](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp)
++ [Figma files](https://www.figma.com/files/project/39879901/Team-project?fuid=913139172394832663)
++ [Other resources](https://github.com/hackforla/design-systems/wiki/DS-Resources)
 + [Main project board](https://github.com/hackforla/design-systems/projects/1)
 + [Onboarding board](https://github.com/hackforla/design-systems/projects/4)
 <details><summary>Researcher Guides</summary><br>
