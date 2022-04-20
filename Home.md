@@ -12,7 +12,6 @@ We are a team of UX researchers and designers, working to implement a design sys
 [Current project board](https://github.com/hackforla/design-systems/projects/1)
 
 ## Roster
-[Learn more about each role's responsibilities.](https://github.com/hackforla/design-systems/wiki/Role-responsibilities)
 | Name          | Role          | 
 | ------------- | ------------- |  
 | Yasaman Roostaeian  | PM  | 
