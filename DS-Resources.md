@@ -16,7 +16,7 @@
 * [A list of design systems made in Figma](https://www.designsystemsforfigma.com)
 * [Design System Survey](https://designsystemssurvey.seesparkbox.com/2021/)
 * ["Reimagining Atlassian Design System" conference talk](https://www.youtube.com/watch?v=_pfyLVXTVSQ) and DS team members' [discussions on the video](https://github.com/hackforla/design-systems/discussions/170)
-_Design Systems_ by Alla Kholmatova [PDF](https://www.smashingmagazine.com/provide/eBooks/design-systems.pdf) [Kindle](https://www.amazon.com/Design-Systems-Smashing-eBooks-Kholmatova-ebook/dp/B076H49W1G) [Hard cover](https://www.amazon.com/Design-Systems-practical-creating-languages/dp/3945749581)
+* _Design Systems_ by Alla Kholmatova [PDF](https://www.smashingmagazine.com/provide/eBooks/design-systems.pdf) [Kindle](https://www.amazon.com/Design-Systems-Smashing-eBooks-Kholmatova-ebook/dp/B076H49W1G) [Hard cover](https://www.amazon.com/Design-Systems-practical-creating-languages/dp/3945749581)
 * [Double Diamond](https://www.nngroup.com/articles/discovery-phase/) 
 * [What I’ve Learned About Learning Design](https://sfagency.medium.com/what-ive-learned-about-learning-design-7d1b2126d5b5)
 
