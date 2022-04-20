@@ -1,8 +1,6 @@
 ## Introduction
 + [Getting started](https://github.com/hackforla/design-systems/wiki/Getting-Started)
 + [History, roadmap, and objectives](https://github.com/hackforla/design-systems/wiki/History,-Roadmap,-and-Objectives)
-+ [Roster](https://github.com/hackforla/design-systems/wiki/Meet-the-team)
-
 
 ## Links
 + [Google Drive folder](https://drive.google.com/drive/folders/1BE2bwPuBxKWtQPGw-Mn1pEvDGivawaRp)
