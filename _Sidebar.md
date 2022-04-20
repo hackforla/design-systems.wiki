@@ -11,14 +11,7 @@
 + [Project board](https://github.com/hackforla/design-systems/projects/1)
 + [Research plan](https://docs.google.com/document/d/1peRWmKWLpYEjqtlszfqmSSpsPm95qagnsFCJdiyereo/edit#heading=h.np7qv52pj0ao)
 + [Research lead responsibilities](https://github.com/hackforla/design-systems/wiki/Research-Lead-responsibilities)
-
-<details><summary>UX/UI Guides</summary><br>
-
-+ [UX/UI role overview](https://github.com/hackforla/design-systems/wiki/UX-UI-Role-Overview)
-+ [UX/UI project history](https://github.com/hackforla/design-systems/wiki/UX-UI-Project-History)
-+ [Design team Figma project](https://github.com/hackforla/design-systems/wiki/Design-System-Figma-Project)
 + [UX/UI lead responsibilities](https://github.com/hackforla/design-systems/wiki/UX-UI-Lead-Responsibilities)
-</details>
 
 <details><summary>Developer Guides</summary><br>
 
