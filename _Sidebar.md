@@ -14,10 +14,8 @@
 + [UX/UI lead responsibilities](https://github.com/hackforla/design-systems/wiki/UX-UI-Lead-Responsibilities)
 + [Product Manager role overview](https://github.com/hackforla/design-systems/wiki/Product-Manager-Role-Overview)
 
-<details><summary>Developer Guides</summary><br>
-
+## Developer Guides
 + [Contributing to the Design Systems repository](Developer-Contributing-Guide)
 + [Developer responsibilities](DEV-Responsibilities)
 + [Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)
 + [Stage 2 Research, Findings & Conclusion: Documentation Tools](Documentation-Tools)
-</details>
