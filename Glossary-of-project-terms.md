@@ -8,7 +8,11 @@ More information: https://www.aha.io/roadmapping/guide/requirements-management/w
 
 ### user story
 
-A tool used in Agile software development to capture a description of a software feature from an end-user perspective. It describes the type of user, what they want and why and helps to create a simplified description of a requirement.
+A tool used in Agile software development to capture a description of a software feature from an end-user perspective. It describes the type of user, what they want and why and helps to create a simplified description of a requirement. User stories are short, simple descriptions of a feature told from the perspective of the user.
+
+Creating user stories helps the team develop a solution that is always centered around the user’s needs and overall experience.
+
+Epics are a collection of user stories. Think of the concept of user stories in terms of books or films. A story is one single narrative, while an epic is a set of several related, independent stories. Each story tells a specific chronicle, while an epic gives a high-level view of the overall arc.
 
 More information: https://www.atlassian.com/agile/project-management/user-stories
 
