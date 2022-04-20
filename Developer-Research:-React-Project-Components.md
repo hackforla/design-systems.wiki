@@ -32,8 +32,6 @@ Our next steps in making the design system MVP is to finalize tech stack and exp
 * Should we reinvent the wheel?
 * What is our next step in making a design system MVP?
 
-# Findings
-
 ### [311 Data]
 * Material-UI components
    * Typography
