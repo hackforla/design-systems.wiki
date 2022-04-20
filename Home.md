@@ -23,6 +23,6 @@ We are a team of UX researchers and designers, working to implement a design sys
 | Tammy Trinh | Designer  |
 | Nana Yaa Ansah | Designer  |
 
-[Alumni](https://github.com/hackforla/design-systems/wiki/Success-Stories)
+[Alumni and success stories](https://github.com/hackforla/design-systems/wiki/Alumni-&-Success-Stories)
 
 _This page should only be edited by the PM, the Leads and Bonnie._
