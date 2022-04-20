@@ -1,6 +1,6 @@
 ## Introduction
 + [Getting started](https://github.com/hackforla/design-systems/wiki/Getting-Started)
-+ [History](https://github.com/hackforla/design-systems/wiki/Introduction-and-History)
++ [History, Roadmap, and Objectives](https://github.com/hackforla/design-systems/wiki/History,-Roadmap,-and-Objectives)
 + [Team roster](https://github.com/hackforla/design-systems/wiki/Meet-the-team)
 + [Design System resources](https://github.com/hackforla/design-systems/wiki/DS-Resources)
 + [Offboarding](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)
