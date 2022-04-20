@@ -10,6 +10,4 @@
 
 ### [Figma project files](https://www.figma.com/files/project/39879901/Team-project?fuid=913139172394832663)
 
-### [Research plan](https://docs.google.com/document/d/1peRWmKWLpYEjqtlszfqmSSpsPm95qagnsFCJdiyereo)
-
 ### [Other resources](https://github.com/hackforla/design-systems/wiki/DS-Resources)
