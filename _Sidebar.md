@@ -2,10 +2,12 @@
 + [Getting started](https://github.com/hackforla/design-systems/wiki/Getting-Started)
 + [History, roadmap, and objectives](https://github.com/hackforla/design-systems/wiki/History,-Roadmap,-and-Objectives)
 + [Team roster](https://github.com/hackforla/design-systems/wiki/Meet-the-team)
-+ [Design System resources](https://github.com/hackforla/design-systems/wiki/DS-Resources)
-+ [Offboarding](https://github.com/hackforla/design-systems/wiki/Leaving-the-project#we-are-sorry-to-see-you-go)
 
-## Role-Specific Guides
+
+## Resources
++ [Design System resources](https://github.com/hackforla/design-systems/wiki/DS-Resources)
++ [Main project board](https://github.com/hackforla/design-systems/projects/1)
++ [Onboarding board](https://github.com/hackforla/design-systems/projects/4)
 <details><summary>Researcher Guides</summary><br>
 
 + [Research role overview](https://github.com/hackforla/design-systems/wiki/Research-Role-Overview)
@@ -37,7 +39,3 @@
 + [Product Manager role overview](https://github.com/hackforla/design-systems/wiki/Product-Manager-Role-Overview)
 + [Product Manager responsibilities](https://github.com/hackforla/design-systems/wiki/Product-Manager's-Responsibilities)
 </details>
-
-## Boards
-* [Main project board](https://github.com/hackforla/design-systems/projects/1)
-* [Onboarding board](https://github.com/hackforla/design-systems/projects/4)
