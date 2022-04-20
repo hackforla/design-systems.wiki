@@ -15,7 +15,6 @@
 
 <details><summary>Developer Guides</summary><br>
 
-+ [Developer role overview](https://github.com/hackforla/design-systems/wiki/Developer-Role-Overview)
 + [Contributing to the Design Systems repository](Developer-Contributing-Guide)
 + [Developer responsibilities](DEV-Responsibilities)
 + [Stage 1 Research, Findings & Conclusion: Hack for LA React Project Components](Hack-for-LA-React-Project-Components)
