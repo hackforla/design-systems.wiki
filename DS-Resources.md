@@ -1,4 +1,4 @@
-[Lead role responsibilities](https://github.com/hackforla/design-systems/wiki/Role-responsibilities)
+[Responsibilities of DS product managers, lead researchers, and lead designers](https://github.com/hackforla/design-systems/wiki/Role-responsibilities)
 
 [Glossary of project terms](https://github.com/hackforla/design-systems/wiki/Glossary-of-project-terms)
 
@@ -6,9 +6,7 @@
 
 [Style Guide](https://docs.google.com/document/d/14BZYFEa5s5FESeASNorEDLH6zEW0LTYcpD1NVyE66iM/edit#heading=h.hatmo7on93ey)
 
-[Glossary of PM Tools](https://docs.google.com/spreadsheets/d/1Co_QhlpT5b2GXTIdbgzNxoFe0EVTCL0cczs2X5PUWF0/edit#gid=0)
-
-[KanBan set up presentation](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5fb2eb59b0_0_62)
+[Kanban setup](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5fb2eb59b0_0_62)
 
 [Design Systems Branding and Assets](https://drive.google.com/drive/folders/1Fbqa5nAgt1KoOsIAYgfQXwGBRPCTnjOd?usp=sharing)
 
