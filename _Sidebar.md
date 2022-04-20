@@ -1,5 +1,5 @@
 ## Introduction
-+ [Getting started](https://github.com/hackforla/design-systems/wiki/Getting-Started)
++ [Joining our team](https://github.com/hackforla/design-systems/wiki/Getting-Started)
 + [History, roadmap, and objectives](https://github.com/hackforla/design-systems/wiki/History,-Roadmap,-and-Objectives)
 
 ## Links
