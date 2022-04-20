@@ -7,12 +7,12 @@ Interested in joining the Design Systems team?
 * Work on what's assigned to you and document your progress
 * Attend the all-hands meeting and your role's team meeting
 
-### Meeting schedule 
+### Meeting schedule (Pacific Time)
 
-* All-hands: Mondays 5:30pm - 6:30pm PST
-* Research: Tuesdays 11:00am - 11:45am PST
-* UX/UI: Tuesdays 6-7pm PST
-* Development: no fixed day of the week
+* **All-hands:** Mondays 5:30-6:30pm
+* **Research:** Tuesdays 11-11:45am
+* **UX/UI:** Tuesdays 6-7pm
+* **Development:** arranged on a weekly basis
 
 # 2. Contact our PM 
 
