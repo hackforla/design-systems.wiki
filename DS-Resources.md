@@ -1,7 +1,7 @@
+[Responsibilities of DS product managers, lead researchers, lead designers, and developers](https://github.com/hackforla/design-systems/wiki/Role-responsibilities)
 ### Learning about project management and Kanban
 * [Kanban setup](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5fb2eb59b0_0_62)
 * [Glossary of project terms](https://github.com/hackforla/design-systems/wiki/Glossary-of-project-terms)
-* [Responsibilities of DS product managers, lead researchers, and lead designers](https://github.com/hackforla/design-systems/wiki/Role-responsibilities)
 
 ### Artifacts created from DS initiatives
 * [Interview study research plan](https://docs.google.com/document/d/1peRWmKWLpYEjqtlszfqmSSpsPm95qagnsFCJdiyereo/edit#heading=h.np7qv52pj0ao)
