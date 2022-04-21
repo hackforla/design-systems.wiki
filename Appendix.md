@@ -8,9 +8,11 @@
 * ["Reimagining Atlassian Design System" conference talk](https://www.youtube.com/watch?v=_pfyLVXTVSQ) and DS team members' [discussions on the video](https://github.com/hackforla/design-systems/discussions/170)
 * _Design Systems_ by Alla Kholmatova [PDF](https://www.smashingmagazine.com/provide/eBooks/design-systems.pdf) [Kindle](https://www.amazon.com/Design-Systems-Smashing-eBooks-Kholmatova-ebook/dp/B076H49W1G) [Hard cover](https://www.amazon.com/Design-Systems-practical-creating-languages/dp/3945749581)
 
-_Developer research findings, Qiqi Zheng, August 2021_ 
+# Developer research findings
 
-# Part 1: React project components
+_Qiqi Zheng, August 2021_ 
+
+## React project components
 
 <!-- Markdown Reference-links -->
 
@@ -55,7 +57,7 @@ Our next steps in making the design system MVP is to finalize tech stack and exp
 | [Lucky Parking] | - | - | * sidebar    * header    * search bar    * map | sass | PropTypes |
 | [VRMS] | - | - | * Header    * Footer    * Form: new user forms     * Error    * Dashboard    * Check in button    * Create new profile button | sass | - |
 
-# Part 2: Documentation tools
+## Documentation tools
 
 <!-- Markdown Reference-links -->
 
