@@ -1,4 +1,4 @@
-Interested in joining the Design Systems team? 
+Interested in being a part of our Design Systems team? 
 
 # Step 1: agree to the expectations
 
