@@ -96,7 +96,7 @@ Styleguidist is the fastest to setup and integrate with the existing project.
 
 Dev team is done with all research. User research findings and conclusion determine whether dev team is necessary for design systems project.
 
-## Storybook
+### Storybook
 <img src="https://user-images.githubusercontent.com/68657634/136643123-42759c30-de9c-4c0f-99a7-8cccc128fb51.gif">
 
 Exploring from research to base template took 40+ minutes. [Documentation and GitHub ReadMe](https://github.com/storybookjs/storybook/blob/master/app/react/README.md) are easy to understand. The out of the box setting is a boilerplate with button, header, introduction stories and page. [Addons](https://storybook.js.org/docs/react/addons/introduction) are available. 
@@ -110,7 +110,7 @@ Exploring from research to base template took 40+ minutes. [Documentation and Gi
 **Cons:** There are lots of resources, accidentally created a deprecated version of storybook.
 
 
-## Styleguildist 
+### Styleguildist 
 <img src="https://user-images.githubusercontent.com/68657634/136644168-f453cf80-4209-4438-9160-aa78ac5990ec.gif"> 
 
 Exploring from research to base template took 30 minutes. Documentation is relatively easy to understand. All the steps are available to create this documentation tool for the existing components. Out of the box setting points directly to components. No addons available.
@@ -123,25 +123,25 @@ Exploring from research to base template took 30 minutes. Documentation is relat
 
 **Cons:** Not interactive.
 
-## Fractal
+### Fractal
 
 <img width="1473" alt="Screen Shot 2021-08-05 at 7 51 07 PM" src="https://user-images.githubusercontent.com/25972384/130392623-bc60938a-b97e-4d0e-8a94-5201094d589e.png">
 
 5-10 mins to set up the base template. Need extra time to learn Handlebars. Easy to understand documentation. The basic folder structure and config was created by their cli tool. Not necessarily a con, but it uses a template engine. It comes with handlebars out of the box but they have [adapters](https://fractal.build/guide/customisation/template-engines.html#available-adapters) for other template engines. 
 
-## Pattern Lab
+### Pattern Lab
 
 <img src="https://user-images.githubusercontent.com/68657634/136642998-4713d519-4010-4793-9bd3-b647693058f2.gif">
 
 5-10 minute to set up the base template. However need extra time to learn Handlebars or Twig. Documentation is easy to understand. Full pattern template is available out of the box. There are customizable templates. No addon is needed. Need time to learn templating language to use this tool.
 
-## Docusaurus
+### Docusaurus
 
 <img src="https://user-images.githubusercontent.com/68657634/136681436-83f1b5e6-bb87-49e4-bbe8-96e7dbc6c94f.gif">
 
 Exploring from research to base template took 40+ minutes. Documentation was very easy to understand and easy to get started with. Docs are very clear and there are example GitHub repos of bigger projects that use Docusaurus. Using example GitHub repos are not needed to get started. I'd say it would be if you needed to do more advanced styling. Out of the box we use normal react, markdown, and theming(light and dark theme). There are additional plugins that we can use, but I haven't checked those out yet. React Developers can easily get on board and use this tool. In terms of writing content for docs, anyone can come in and write using markdown as well.
 
-## Cupper
+### Cupper
 5-10mins to set up the base template. However need extra time to learn Hugo.io. Easy to understand documentation. Out of the box, it created a copy of it's own [documentation page](https://thepaciellogroup.github.io/cupper/patterns/installation/). Not necessarily a con but it uses a template engine([hugo](https://gohugo.io/)).
 
 #### Pros
@@ -150,7 +150,7 @@ Exploring from research to base template took 40+ minutes. Documentation was ver
 * Automated Github Pages deployment.
 * Includes a single-page printable version suitable for PDF conversion.
 
-## Bit
+### Bit
 
 <img src="https://user-images.githubusercontent.com/68657634/136646136-3c364082-26f0-464f-b0f4-7a497b2eb116.gif">
 
@@ -165,6 +165,6 @@ Exploring from research to base template took 1 hour. Documentation was relative
  
 **Cons:** need to learn the Bit ecosystem.
 
-## React DocGen
+### React DocGen
 
 Exploring from research to base template took 10 minutes. Styleguidist uses react-docgen to parse source files (not transpiled). react-docgen finds exported React components and generates documentation based on PropTypes or Flow annotations.
