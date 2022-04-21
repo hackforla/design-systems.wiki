@@ -2,7 +2,7 @@
 
 ### [Joining our team](https://github.com/hackforla/design-systems/wiki/Getting-Started)
 
-### [History, roadmap, and objectives](https://github.com/hackforla/design-systems/wiki/History,-Roadmap,-and-Objectives)
+### [Objectives, roadmap, and history](https://github.com/hackforla/design-systems/wiki/Objectives,-Roadmap,-and-History)
 
 ### Documentation
 * [Project Kanban board](https://github.com/hackforla/design-systems/projects/1)
