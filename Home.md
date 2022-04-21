@@ -1,7 +1,7 @@
 # About the HfLA Design Systems team
 We are a team of UX researchers and designers, working to implement a design system that can be used across the HfLA organization.
 
-[Want to join the DS team?](https://github.com/hackforla/design-systems/wiki/Getting-Started)
+[Want to join the DS team?](https://github.com/hackforla/design-systems/wiki/How-to-join-the-HfLA-DS-team)
 
 # Initiatives
 * Auditing HfLA teams' use of Figma
