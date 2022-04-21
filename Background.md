@@ -57,10 +57,7 @@ The first attempt at implementing a design system was to ask individual projects
   
 <summary>   Universal Design System, August 2021</summary>
 
-UI/UX lead looked to move to research design systems and wanted everyone on the team to start with a basic understanding of how a design system was constructed. 
-
-### The objectives of this phase
-Get an understanding of how some established design systems worked and then use that knowledge to build out examples of various pieces of a design system
+UI/UX lead looked to move to research design systems and wanted everyone on the team to start with a basic understanding of how a design system was constructed. In this phase, the objectives were to understand how some established design systems worked, and then use that knowledge to build out examples of various pieces of a design system
 
 **The following was done to build understanding of the workings of a design system and how to create them:**
 
@@ -263,7 +260,7 @@ As we operate in an agile environment we were expecting to edit these objectives
 <details>
 <summary>Stakeholder interview insights</summary>
 
-## Stakeholder interview
+### Stakeholder interview
 In order to fully understand the stakeholders' expectations and perspective on this project, we conducted an interview with her early in the discovery phase. The questions were designed to:
 
 * Identify business Goals and expectations.
@@ -275,7 +272,7 @@ In order to fully understand the stakeholders' expectations and perspective on t
 
 Following the interview the team came together to extract themes, patterns and interesting finds from the interview. After a session of affinity sorting all the findings were organized in multiple categories and the analysis was delivered to the product manager in a form of presentation. 
 
-## Stakeholder interview impact
+#### Impact
 One interesting theme that emerged from this interview was the lack of documentation which was causing an institutional memory loss with each cycle of active volunteers.
 The team revisited the **research objectives and problem statement**. Based on the information gathered in the discovery phase we revisited the problem statement with an open coding activity. The idea behind this exercise was to gain clarity on the initial problem statement and research objectives. This helped the UX research team to entangle the organizational and user needs from the research objectives. 
 
