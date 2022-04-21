@@ -12,9 +12,10 @@ We are a team of UX researchers and designers, working to implement a design sys
 [Current project board](https://github.com/hackforla/design-systems/projects/1)
 
 # Roster
+
 | Name          | Role          | 
 | ------------- | ------------- |  
-| Yasaman Roostaeian  | PM  | 
+| Yasaman Roostaeian  | Product Manager  | 
 | Eric J Cunningham | Lead Researcher
 | Anthony Navarro-Liu  | Researcher  
 | Dongchen Hou  | Researcher  
