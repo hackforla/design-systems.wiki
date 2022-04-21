@@ -9,7 +9,7 @@ Issues generally fall into 3 types:
 2. _in progress_: you're in the middle of doing it
 3. _done_: you finished the task. 
 
-Those categories, arranged in columns, live on a _project_ board that unifies everything under a much bigger task. This system is called [Kanban](https://www.google.com/search?client=firefox-b-1-d&q=kanban).
+Those categories, arranged in columns, live on a _project_ board that unifies everything under a much bigger task. This system is called [Kanban](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5fb2eb59b0_0_62).
 
 Issues are usually categorized with _milestones_, which are trackable goals that issues progress toward. Issues can also have _labels_ if they need to be categorized further.
 
