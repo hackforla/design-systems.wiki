@@ -2,7 +2,7 @@
 
 ### [How to join our team](https://github.com/hackforla/design-systems/wiki/How-to-join-the-HfLA-DS-team)
 
-### [Objectives, roadmap, and history](https://github.com/hackforla/design-systems/wiki/Objectives,-Roadmap,-and-History)
+### [Objectives, roadmap, and history](https://github.com/hackforla/design-systems/wiki/Background)
 
 ### Documentation
 * [Project Kanban board](https://github.com/hackforla/design-systems/projects/1)
