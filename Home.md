@@ -1,5 +1,5 @@
-# About the HfLA Design Systems team
-We are a team of UX researchers and designers, working to implement a design system that can be used across the HfLA organization.
+# Welcome!
+The Design Systems (DS) team is composed of researchers and designers, working to implement a design system that can be used across the Hack for LA (HfLA) organization.
 
 [Want to join the DS team?](https://github.com/hackforla/design-systems/wiki/How-to-join-the-HfLA-DS-team)
 
@@ -13,6 +13,17 @@ We are a team of UX researchers and designers, working to implement a design sys
 
 # Roster
 
+| _Role_ | _People_ |
+| :- | :- |
+| **Product Manager** | Yasaman Roostaeian | 
+| **Researchers** | Eric J Cunningham (Lead)<br>Anthony Navarro-Liu<br>Dongchen Hou<br>Kelene Lee
+| **Designers** | Wataru Inoue (Lead)<br>Tammy Trinh<br>Sandra Berjan
+
+<!--
+
+| Product Manager | Researchers | Designers |
+| :- | :- | :- |
+| Yasaman Roostaeian | Eric J Cunningham, lead<br><br>Anthony Navarro-Liu<br>Dongchen Hou<br>Kelene Lee | Wataru Inoue, lead<br><br>Tammy Trinh<br>Sandra Berjan |
 | Name          | Role          | 
 | ------------- | ------------- |  
 | Yasaman Roostaeian  | Product Manager  | 
@@ -22,7 +33,7 @@ We are a team of UX researchers and designers, working to implement a design sys
 | Kelene Lee | Researcher  
 | Wataru Inoue | Lead Designer  | 
 | Tammy Trinh | Designer  |
-| Sandra Berjan | Designer  |
+| Sandra Berjan | Designer  | -->
 
 ### Alumni
 
