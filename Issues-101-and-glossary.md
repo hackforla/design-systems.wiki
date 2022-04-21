@@ -28,7 +28,7 @@ When collaborating with your team, you can use Github, the `#design-system` Slac
 # Glossary
 _This section is a work in progress._
 
-Words like "issues," "backlog," and "Kanban" are commonly used in the world of software development. This glossary of software development process terminology is meant to help newbies get accustomed to the lingo. The terms are less intimidating than they seem.
+Words like "issues," "backlog," and "Kanban" are commonly used in the world of software development. 
 
 #### feature
 
