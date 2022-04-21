@@ -32,109 +32,14 @@ Our next steps in making the design system MVP is to finalize tech stack and exp
 * Should we reinvent the wheel?
 * What is our next step in making a design system MVP?
 
-### [311 Data]
-* Material-UI components
-   * Typography
-   * Container
-   * Chip
-   * Card
-   * Icons
-   * AppBar
-   * Button
-   * Toolbar
-   * Menu
-   * MenuItem
-
-* In-house built on Material-UI
-   * Searchbar
-   * Footer 
-   * Header
-   * MultiSelect
-
-* Styling with Material-UI styling
-* Type checking with PropTypes
-
-### [Civic Tech Index]
-* Material-UI components
-   * Typography
-   * Box
-   * Grid
-   * Icons
-   * Container
-* Styling with Material-UI styling
-* No type checking
-
-### [Engage]
-* Engage uses Semantic-UI-React components
-* Type Checking with PropTypes
-
-### [Expunge Assist]
-* Material-UI components
-   * Button
-   * Checkbox
-   * Container
-   * Input
-   * Popup
-   * Progress Bar
-   * Radio Buttons
-   * Textfield
-
-* In-house built with Material-UI
-   * Header
-   * Navbar
-
-* Styling with Material UI styling
-* Type checking with TypeScript
-
-### [Food Oasis]
-* Material-UI components
-* Type checking with PropTypes
-* storybook for documentation
-
-### [Home Unite Us]
-* Material-UI components
-   * Textfield
-   * Divider
-   * Button
-   * Modal
-   * Card
-   * Checkbox
-   * Radio Buttons
-   * Styled Components
-   * Button
-   * Container
-   * Link
-   * Table
-* Type checking with TypeScript
-
-### [LA TDM Calculator]
-* creates in-house components
-   * About
-   * Errorpage
-   * Footer
-   * Header
-   * Nav
-   * Pagination
-   * sidebar
-* Uses react-jss(cssinjs) for all their styling & Uses clsx constructing className string conditionally
-* Type checking with Proptypes
-
-### [Lucky Parking]
-* creates in-house components
-   * sidebar
-   * header
-   * search bar
-   * map
-* Uses sass for all their styling
-* Type checking with PropTypes
-
-### [VRMS]
-* creates In-house Components:
-   * Header
-   * Footer
-   * Form: new user forms 
-   * Error
-   * Dashboard
-   * Check in button
-   * Create new profile button
-* Uses SASS for all their styling
+| HfLA Team | Library | Components | Customized (in-house) components | Styling | Type checking |
+| - | - | - | - | - | - |
+| [311 Data] | Material-UI | * Typography * Container   * Chip   * Card   * Icons   * AppBar   * Button   * Toolbar   * Menu   * MenuItem |    * Searchbar   * Footer    * Header   * MultiSelect | Material-UI | Proptypes |
+| [Civic Tech Index] | Material-UI | * Typography * Box * Grid   * Icons   * Container | - | - | - |
+| [Engage] | Semantic-UI-React | - | - | - | PropTypes |
+| [Expunge Assist] | Material-UI | * Button    * Checkbox    * Container    * Input    * Popup    * Progress Bar    * Radio Buttons    * Textfield | * Header    * Navbar | Material-UI | TypeScript |
+| [Food Oasis] (uses Storybook for documentation) | Material-UI | - | - | - | PropTypes |
+| [Home Unite Us] | Material-UI | * Textfield    * Divider    * Button    * Modal    * Card    * Checkbox    * Radio Buttons    * Styled Components    * Button    * Container    * Link    * Table | - | - | TypeScript |
+| [LA TDM Calculator] | - | - | * About    * Errorpage    * Footer    * Header    * Nav    * Pagination    * sidebar | react-jss(cssinjs) for all their styling & Uses clsx constructing className string conditionally | Proptypes |
+| [Lucky Parking] | - | - | * sidebar    * header    * search bar    * map | sass | PropTypes |
+| [VRMS] | - | - | * Header    * Footer    * Form: new user forms     * Error    * Dashboard    * Check in button    * Create new profile button | sass | - |
