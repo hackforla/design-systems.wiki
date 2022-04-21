@@ -22,7 +22,7 @@ If you've joined HfLA, but you're not sure if you want to join our DS team, you 
 
 # Step 3: complete your first issue
 
-Once the PM has accepted you into the project, you'll be ready to [submit your first issue](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=onboarding.md&title=%5BVOLUNTEER+NAME%5D+onboarding) and complete the tasks.
+Once the PM has accepted you into the project, you'll be ready to [submit your first issue](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=1-onboarding.md&title=Onboarding) and complete the tasks.
 
 <!--
 In case the [onboarding issue template file](https://github.com/hackforla/design-systems/blob/main/.github/ISSUE_TEMPLATE/onboarding.md) is ever lost
