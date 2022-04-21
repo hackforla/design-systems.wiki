@@ -28,7 +28,7 @@ The [Hack for LA Website Project](https://github.com/hackforla/website) ran into
 
 The first attempt at implementing a design system was to ask individual projects to take on the task of making their own design systems, but it was found the results were very inconsistent. The decision was then made that the Community of Practice should work on making a design system. However, there was not enough shared knowledge on how to properly build a design system from the ground up and the project came to a halt for a few months. The project was revived in 2021.
 
-### UX/UI History
+## UX/UI History
 
 <details>
   
@@ -175,7 +175,7 @@ Here are the screen shots from the final slides.
 
 </details>
 
-### Developer History 
+## Developer History 
 _Qiqi Zheng, Sept 2021_
 
 <details>
@@ -209,7 +209,7 @@ Styleguidist is the fastest to setup and integrate with the existing project.
 Dev team is done with all research. User research findings and conclusion determine whether dev team is necessary for design systems project.
 </details>
 
-### Research History
+## Research History
 
 <details>
 <summary>Background</summary>
