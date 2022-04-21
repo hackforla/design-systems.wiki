@@ -46,6 +46,15 @@ We are a team of UX researchers and designers, working to implement a design sys
 | [Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)  | Researcher at J.P. Morgan & Chase
 | Ciara Salmon | Accessibility Team at Google |
 
+<!--
+
+    Rosalie will be working as a researcher for J.P. Morgan & Chase
+    Anna now works as a researcher for Workday
+    Ciara now works at Google for the Google Accessibility team
+    Ryan has been accepted onto the Microsoft Lead Apprenticeship Programme
+    Jeanette now works as a User Experience Researcher for Caterpillar.
+-->
+
 For success stories from other HfLA projects, check out the [wins page on HfLA's site](https://www.hackforla.org/wins/).
 
 ###### _This page should only be edited by the PM, the Leads and Bonnie._
