@@ -1,6 +1,6 @@
 ### [Home](https://github.com/hackforla/design-systems/wiki)
 
-### [Joining our team](https://github.com/hackforla/design-systems/wiki/Getting-Started)
+### [How to join our team](https://github.com/hackforla/design-systems/wiki/Getting-Started)
 
 ### [Objectives, roadmap, and history](https://github.com/hackforla/design-systems/wiki/Objectives,-Roadmap,-and-History)
 
