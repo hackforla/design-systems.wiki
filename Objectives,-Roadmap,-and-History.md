@@ -308,6 +308,8 @@ Although the structure of the interviews for all the roles were similar, the que
 
 # Role responsibilities 
 
+_This section of the wiki is still a work in progress._
+
 ## Research Lead 
 * Keep the Research Guide Overview updated with progress.
 * Get Research team members to create their own tickets at the end of the meeting. Review New Issue Approval.
