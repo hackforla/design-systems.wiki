@@ -57,4 +57,6 @@ We are a team of UX researchers and designers, working to implement a design sys
 
 For success stories from other HfLA projects, check out the [wins page on HfLA's site](https://www.hackforla.org/wins/).
 
-###### _This page should only be edited by the PM, the Leads and Bonnie._
+***
+
+_This page should only be edited by the PM, the Leads and Bonnie._
