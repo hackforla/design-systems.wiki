@@ -7,6 +7,10 @@
 * [Design System Survey](https://designsystemssurvey.seesparkbox.com/2021/)
 * ["Reimagining Atlassian Design System" conference talk](https://www.youtube.com/watch?v=_pfyLVXTVSQ) and DS team members' [discussions on the video](https://github.com/hackforla/design-systems/discussions/170)
 * [_Design Systems_ by Alla Kholmatova](https://www.smashingmagazine.com/provide/eBooks/design-systems.pdf)
+* [Invision's Design Systems Handbook](https://www.designbetter.co/design-systems-handbook)
+* [Defining Design Systems](https://medium.com/eightshapes-llc/defining-design-systems-6dd4b03e0ff6)
+* [Design Systems podcast](https://podcast.clearleft.com/season01/episode01/) (15 min)
+* [Picking Parts, Products & People](https://medium.com/eightshapes-llc/picking-parts-products-people-a06721e81742)
 
 # Developer research findings
 
