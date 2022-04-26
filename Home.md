@@ -7,7 +7,7 @@ The Design Systems (DS) team is composed of researchers and designers, working t
 * **Research:** Tuesdays 11-11:45am
 * **UX/UI:** Tuesdays 6-7pm
 
-If you're interested in joining our team, [complete HfLA onboarding first](https://www.hackforla.org/getting-started). Next, let our PM know via Slack that you want to observe our next All-Hands meeting. Lastly, visit [this page](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=1-onboarding.md&title=Onboarding) and click the **green button** `Submit new issue`.
+If you're interested in joining our team, [complete HfLA onboarding first](https://www.hackforla.org/getting-started). Next, let our PM know via Slack that you want to observe our next All-Hands meeting. Lastly, [visit this page](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=1-onboarding.md&title=Onboarding) and click the **green button** `Submit new issue`.
 
 # Initiatives
 * Auditing HfLA teams' use of Figma
