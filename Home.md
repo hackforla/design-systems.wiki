@@ -30,7 +30,7 @@ If you're interested in joining our team, let our PM know via Slack that you wan
 
 | Product Manager | Researchers | Designers |
 | :- | :- | :- |
-| Yasaman Roostaeian | Eric J Cunningham, lead<br><br>Anthony Navarro-Liu<br>Dongchen Hou<br>Kelene Lee | Wataru Inoue, lead<br><br>Tammy Trinh<br>Sandra Berjan |
+| Yasaman Roostaeian | Eric J Cunningham, lead<br><br>Anthony Navarro-Liu<br>Dongchen Hou<br>Kelene Lee | Wataru Inoue, lead<br><br>Tammy Trinh<br>Sandra Berjan (UX Writer) |
 | Name          | Role          | 
 | ------------- | ------------- |  
 | Yasaman Roostaeian  | Product Manager  | 
@@ -40,7 +40,7 @@ If you're interested in joining our team, let our PM know via Slack that you wan
 | Kelene Lee | Researcher  
 | Wataru Inoue | Lead Designer  | 
 | Tammy Trinh | Designer  |
-| Sandra Berjan | Designer  | -->
+| Sandra Berjan | UX Writer  | -->
 
 ### Alumni
 
