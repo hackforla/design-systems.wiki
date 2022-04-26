@@ -1,13 +1,13 @@
 # Welcome!
 The Design Systems (DS) team is composed of researchers and designers, working to implement a design system that can be used across the Hack for LA (HfLA) organization.
 
-Want to join the DS team? Let our PM know via Slack that you want to observe our next All-Hands meeting.
-
 ### Meeting schedule (Pacific Time)
 
 * **All-hands:** Mondays 5:30-6:30pm
 * **Research:** Tuesdays 11-11:45am
 * **UX/UI:** Tuesdays 6-7pm
+
+If you're interested in joining our team, let our PM know via Slack that you want to observe our next All-Hands meeting.
 
 # Initiatives
 * Auditing HfLA teams' use of Figma
