@@ -23,7 +23,7 @@ If you're interested in joining our team, let our PM know via Slack that you wan
 | _Role_ | _People_ |
 | :- | :- |
 | **Product Manager** | Yasaman Roostaeian | 
-| **Researchers** | Eric J Cunningham (Lead)<br>Anthony Navarro-Liu<br>Dongchen Hou<br>Kelene Lee
+| **Researchers** | Eric J Cunningham (Lead)<br>Dongchen Hou (Lead)<br>Anthony Navarro-Liu<br>Kelene Lee
 | **Designers** | Wataru Inoue (Lead)<br>Tammy Trinh<br>Sandra Berjan
 
 <!--
@@ -51,17 +51,17 @@ If you're interested in joining our team, let our PM know via Slack that you wan
 | Name & LinkedIn | DS Role / Where they are now          |
 | ------------- | ------------- |
 | [Hana Stevenson](https://www.linkedin.com/in/hanastevenson)  | PM | 
-| [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis)  | Microsoft Lead Apprenticeship Program | 
+| [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis)  |DS Lead UX Designer / Microsoft Leap Apprenticeship Program | 
 | [Anh Hoang](https://www.linkedin.com/in/anhhoang-design)  | Designer | 
 | [Kashmiri Medhi](https://www.linkedin.com/in/kmedhi)  | Researcher | 
-| [Alena Yanovich](https://www.linkedin.com/in/yanovich)  | Designer  |
-| [Anna Knutson](https://www.linkedin.com/in/annavknutson)  | Researcher at Workday 
+| [Alena Yanovich](https://www.linkedin.com/in/yanovich)  | UX Designer at Best Buy  |
+| [Anna Knutson](https://www.linkedin.com/in/annavknutson)  | Senior UX Researcher at Workday 
 | [Danielle Nedivi](https://www.linkedin.com/in/daniellenedivi)  | UX/UI Lead  | 
 | [Qiqi Zheng](https://www.linkedin.com/in/daniellenedivi)  | Dev Lead  | 
 | [Anastasia Nekrasova](https://www.linkedin.com/in/nekrasovaanastasia)  | Designer  | 
 | [Bernard Adesina](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2)  | Designer  |
-| [Nasim Biglari](https://www.linkedin.com/in/nasimbiglari)  | Co Research Lead  | 
-| [Jeanette Renema](https://www.linkedin.com/in/jeanetterenema)  | Researcher for Caterpillar |
+| [Nasim Biglari](https://www.linkedin.com/in/nasimbiglari)  | DS Co Research Lead / Inovation Researcher at Snap Finance | 
+| [Jeanette Renema](https://www.linkedin.com/in/jeanetterenema)  | DS Co Research Lead / Researcher for Caterpillar |
 | [Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)  | Researcher at J.P. Morgan & Chase
 | Ciara Salmon | Accessibility Team at Google |
 
