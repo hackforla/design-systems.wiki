@@ -32,6 +32,12 @@ Words like "issues," "backlog," and "Kanban" come from the world of software dev
 
 ## Product development terms
 
+**[product management](https://www.hotjar.com/blog/product-management)** Product management concerns defining the why, when, and what of a product. A product manager is responsible for setting a product's vision and strategy. A product manager leads cross-functional teams from a product's conception to launch.
+
+**[project management](https://www.pmi.org/about/learn-about-pmi/what-is-project-management)** the practice of initiating, planning, executing, controlling, and closing the work of a team to achieve specific goals and meet specific success criteria at the specified time.
+
+**[software development, development](https://en.wikipedia.org/wiki/Software_development)** the process of conceiving, specifying, designing, programming, documenting, testing, and bug-fixing to create and maintain applications, frameworks, or other software components.
+
 **[quality assurance (QA)](https://www.mindfulqa.com/qa-sdlc)** The process of ensuring software quality. It often includes tasks like functional testing and source code quality and performance testing.
 
 **[product analytics](https://mixpanel.com/topics/what-is-product-analytics)** refers to capturing and analyzing quantitative data through embedded tools that record how users interact with a product.
@@ -40,20 +46,13 @@ Words like "issues," "backlog," and "Kanban" come from the world of software dev
 
 **[launch](https://en.wikipedia.org/wiki/Soft_launch)** A software launch can be staged into a soft launch before its final release. In a soft launch, a small release is made to a limited group of individuals for beta testing.
 
-**[product management](https://www.hotjar.com/blog/product-management)** Product management concerns defining the why, when, and what of a product. A product manager is responsible for setting a product's vision and strategy. A product manager leads cross-functional teams from a product's conception to launch.
-
-**[project management](https://www.pmi.org/about/learn-about-pmi/what-is-project-management)** the practice of initiating, planning, executing, controlling, and closing the work of a team to achieve specific goals and meet specific success criteria at the specified time.
-
-**[software development, development](https://en.wikipedia.org/wiki/Software_development)** the process of conceiving, specifying, designing, programming, documenting, testing, and bug-fixing to create and maintain applications, frameworks, or other software components.
-
 **[feature](https://www.aha.io/roadmapping/guide/requirements-management/what-are-product-features)** a characteristic of your product that describe its appearance, components, and capabilities. Put another way, it is a slice of business functionality that has a corresponding benefit or set of benefits for that product's end user.
 
 ## UX terms
+**[user-centered design](https://en.wikipedia.org/wiki/User-centered_design)** a framework of processes (not restricted to interfaces or technologies) in which usability goals, user characteristics, environment, tasks and workflow of a product, service or process are given extensive attention at each stage of the design process.
 **user experience (UX)** the internal experience a person has as they interact with a product or service
 
 **[User interface (UI)](https://www.usertesting.com/blog/ui-vs-ux)** is the series of screens, pages, and visual elements, including buttons, icons, typeface, graphics, and images, that enable a person to interact with a product or service.
-
-**[user-centered design](https://en.wikipedia.org/wiki/User-centered_design)** a framework of processes (not restricted to interfaces or technologies) in which usability goals, user characteristics, environment, tasks and workflow of a product, service or process are given extensive attention at each stage of the design process.
 
 **[customer research](https://www.interaction-design.org/literature/topics/customer-research)** the process of identifying customer segments, needs, and behaviors. Customer research may be carried out as part of market research, user research, or design research.
 
