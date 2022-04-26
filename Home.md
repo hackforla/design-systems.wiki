@@ -3,7 +3,7 @@ The Design Systems (DS) team is composed of researchers and designers, working t
 
 ### Meeting schedule (Pacific Time)
 
-* **All-hands:** Mondays 5:30-6:30pm
+* **All-Hands:** Mondays 5:30-6:30pm
 * **Research:** Tuesdays 11-11:45am
 * **UX/UI:** Tuesdays 6-7pm
 
