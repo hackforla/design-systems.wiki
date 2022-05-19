@@ -23,24 +23,8 @@ If you're interested in joining our team, [complete HfLA onboarding first](https
 | _Role_ | _People_ |
 | :- | :- |
 | **Product Manager** | Yasaman Roostaeian | 
-| **Researchers** | Eric J Cunningham (Lead)<br>Dongchen Hou (Lead)<br>Anthony Navarro-Liu<br>Kelene Lee
-| **Designers** | Wataru Inoue (Lead)<br>Tammy Trinh<br>Sandra Berjan
-
-<!--
-
-| Product Manager | Researchers | Designers |
-| :- | :- | :- |
-| Yasaman Roostaeian | Eric J Cunningham, lead<br><br>Anthony Navarro-Liu<br>Dongchen Hou<br>Kelene Lee | Wataru Inoue, lead<br><br>Tammy Trinh<br>Sandra Berjan (UX Writer) |
-| Name          | Role          | 
-| ------------- | ------------- |  
-| Yasaman Roostaeian  | Product Manager  | 
-| Eric J Cunningham | Lead Researcher
-| Anthony Navarro-Liu  | Researcher  
-| Dongchen Hou  | Researcher  
-| Kelene Lee | Researcher  
-| Wataru Inoue | Lead Designer  | 
-| Tammy Trinh | Designer  |
-| Sandra Berjan | UX Writer  | -->
+| **Researchers** | Eric J Cunningham (Lead)<br>Dongchen Hou (Lead)<br>Anthony Navarro-Liu<br>Kelene Lee |
+| **Designers** | Wataru Inoue, lead<br>Tammy Trinh<br>Sandra Berjan
 
 ### Alumni
 
