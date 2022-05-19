@@ -32,22 +32,13 @@ If you're interested in joining our team, [complete HfLA onboarding first](https
 > 
 > –Anh Hoang, Design Systems Designer
 
-| Name & LinkedIn | DS Role / Where they are now          |
-| ------------- | ------------- |
-| [Hana Stevenson](https://www.linkedin.com/in/hanastevenson)  | PM | 
-| [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis)  |DS Lead UX Designer / Microsoft Leap Apprenticeship Program | 
-| [Anh Hoang](https://www.linkedin.com/in/anhhoang-design)  | Designer | 
-| [Kashmiri Medhi](https://www.linkedin.com/in/kmedhi)  | Researcher | 
-| [Alena Yanovich](https://www.linkedin.com/in/yanovich)  | UX Designer at Best Buy  |
-| [Anna Knutson](https://www.linkedin.com/in/annavknutson)  | Senior UX Researcher at Workday 
-| [Danielle Nedivi](https://www.linkedin.com/in/daniellenedivi)  | UX/UI Lead  | 
-| [Qiqi Zheng](https://www.linkedin.com/in/daniellenedivi)  | Dev Lead  | 
-| [Anastasia Nekrasova](https://www.linkedin.com/in/nekrasovaanastasia)  | Designer  | 
-| [Bernard Adesina](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2)  | Designer  |
-| [Nasim Biglari](https://www.linkedin.com/in/nasimbiglari)  | DS Co Research Lead / Inovation Researcher at Snap Finance | 
-| [Jeanette Renema](https://www.linkedin.com/in/jeanetterenema)  | DS Co Research Lead / Researcher for Caterpillar |
-| [Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)  | Researcher at J.P. Morgan & Chase
-| Ciara Salmon | Accessibility Team at Google |
+| _Role_ | Name & LinkedIn | Where they are now |
+| - | - | - |
+| PM | [Hana Stevenson](https://www.linkedin.com/in/hanastevenson) | |
+| Design | [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis) (Lead)<br>[Anastasia Nekrasova](https://www.linkedin.com/in/nekrasovaanastasia)<br>[Alena Yanovich](https://www.linkedin.com/in/yanovich)<br>[Bernard Adesina](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2)<br>[Danielle Nedivi](https://www.linkedin.com/in/daniellenedivi) (Lead)<br>[Anh Hoang](https://www.linkedin.com/in/anhhoang-design) | Microsoft<br>Best Buy<br>Esusu<br>CraftTurf<br>Holland America<br>Lumanu | 
+| Accessibility | Ciara Salmon | Google | 
+| Research | [Anna Knutson](https://www.linkedin.com/in/annavknutson)<br>[Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)<br>[Nasim Biglari](https://www.linkedin.com/in/nasimbiglari) (Lead)<br>[Jeanette Renema](https://www.linkedin.com/in/jeanetterenema) (Lead)<br>[Kashmiri Medhi](https://www.linkedin.com/in/kmedhi) | Workday<br>J.P. Morgan & Chase<br>Snap Finance<br>Caterpillar<br>Tech Fleet |
+| Engineering | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) (Lead) | HfLA Engineering CoP |
 
 <!--
 
