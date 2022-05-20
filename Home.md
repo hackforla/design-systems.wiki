@@ -7,9 +7,9 @@ The Design Systems (DS) team is composed of researchers and designers, working t
 * **Research:** Tuesdays 11-11:45am
 * **UX/UI:** Tuesdays 6-7pm
 
-If you're interested in joining our team, [complete HfLA onboarding first](https://www.hackforla.org/getting-started). Next, let our PM know via Slack that you want to observe our next All-Hands meeting. Lastly, [visit this page](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=1-onboarding.md&title=Onboarding) and click the **green button** `Submit new issue`.
+If you're interested in joining our team, [complete HfLA onboarding first](https://www.hackforla.org/getting-started). Next, let our PM know via Slack of your interest. Lastly, [visit this page](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=1-onboarding.md&title=Onboarding) and click the **green button** `Submit new issue`.
 
-# Initiatives
+### Initiatives
 * Auditing HfLA teams' use of Figma
 * Writing style guides on design system best practices
 * Interviewing HfLA volunteers to understand needs and pain points
@@ -26,9 +26,9 @@ If you're interested in joining our team, [complete HfLA onboarding first](https
 | ROLE | CURRENT | FORMER |
 | :- | :- | :- |
 | **Product Manager** | Yasaman Roostaeian | [Hana Stevenson](https://www.linkedin.com/in/hanastevenson) |
-| **Researchers** | Eric J Cunningham*<br>Dongchen Hou*<br>Anthony Navarro-Liu<br>Kelene Lee | [Anna Knutson](https://www.linkedin.com/in/annavknutson)<br>[Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)<br>[Nasim Biglari](https://www.linkedin.com/in/nasimbiglari)*<br>[Jeanette Renema](https://www.linkedin.com/in/jeanetterenema)*<br>[Kashmiri Medhi](https://www.linkedin.com/in/kmedhi) |
-| **Designers** | Wataru Inoue, lead<br>Tammy Trinh<br>Sandra Berjan | [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis)*<br>[Anastasia Nekrasova](https://www.linkedin.com/in/nekrasovaanastasia)<br>[Alena Yanovich](https://www.linkedin.com/in/yanovich)<br>[Bernard Adesina](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2)<br>[Danielle Nedivi](https://www.linkedin.com/in/daniellenedivi)*<br>[Anh Hoang](https://www.linkedin.com/in/anhhoang-design) |
-| **Engineering** | | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) (Lead) |
+| **Researchers** | * Eric J Cunningham<br> * Dongchen Hou<br>Anthony Navarro-Liu<br>Kelene Lee | [Anna Knutson](https://www.linkedin.com/in/annavknutson)<br>[Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)<br>* [Nasim Biglari](https://www.linkedin.com/in/nasimbiglari) <br>* [Jeanette Renema](https://www.linkedin.com/in/jeanetterenema) <br>[Kashmiri Medhi](https://www.linkedin.com/in/kmedhi) |
+| **Designers** | * Wataru Inoue<br>Tammy Trinh<br>Sandra Berjan | * [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis) <br>[Anastasia Nekrasova](https://www.linkedin.com/in/nekrasovaanastasia)<br>[Alena Yanovich](https://www.linkedin.com/in/yanovich)<br>[Bernard Adesina](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2)<br>* [Danielle Nedivi](https://www.linkedin.com/in/daniellenedivi) <br>[Anh Hoang](https://www.linkedin.com/in/anhhoang-design) |
+| **Engineering** | | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) |
 | **Accessibility** | | Ciara Salmon |
 
 ### Alumni
@@ -37,34 +37,20 @@ If you're interested in joining our team, [complete HfLA onboarding first](https
 > 
 > –Anh Hoang, Design Systems Designer
 
-<!-- backups
-| _Role_ | Name & LinkedIn | Where they are now |
-| - | - | - |
-| PM | [Hana Stevenson](https://www.linkedin.com/in/hanastevenson) | |
-| Design | [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis) (Lead)<br>[Anastasia Nekrasova](https://www.linkedin.com/in/nekrasovaanastasia)<br>[Alena Yanovich](https://www.linkedin.com/in/yanovich)<br>[Bernard Adesina](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2)<br>[Danielle Nedivi](https://www.linkedin.com/in/daniellenedivi) (Lead)<br>[Anh Hoang](https://www.linkedin.com/in/anhhoang-design) | Microsoft<br>Best Buy<br>Esusu<br>CraftTurf<br>Holland America<br>Lumanu | 
-| Accessibility | Ciara Salmon | Google | 
-| Research | [Anna Knutson](https://www.linkedin.com/in/annavknutson)<br>[Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)<br>[Nasim Biglari](https://www.linkedin.com/in/nasimbiglari) (Lead)<br>[Jeanette Renema](https://www.linkedin.com/in/jeanetterenema) (Lead)<br>[Kashmiri Medhi](https://www.linkedin.com/in/kmedhi) | Workday<br>J.P. Morgan & Chase<br>Snap Finance<br>Caterpillar<br>Tech Fleet |
-| Engineering | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) (Lead) | HfLA Engineering CoP |
-
-| _Role_ | Name & LinkedIn | Where they are now |
-| - | - | - |
-| PM | [Hana Stevenson](https://www.linkedin.com/in/hanastevenson) | |
-| Design | [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis) (Lead)<br>[Anastasia Nekrasova](https://www.linkedin.com/in/nekrasovaanastasia)<br>[Alena Yanovich](https://www.linkedin.com/in/yanovich)<br>[Bernard Adesina](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2)<br>[Danielle Nedivi](https://www.linkedin.com/in/daniellenedivi) (Lead)<br>[Anh Hoang](https://www.linkedin.com/in/anhhoang-design) | Microsoft<br>Best Buy<br>Esusu<br>CraftTurf<br>Holland America<br>Lumanu | 
-| Accessibility | Ciara Salmon | Google | 
-| Research | [Anna Knutson](https://www.linkedin.com/in/annavknutson)<br>[Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)<br>[Nasim Biglari](https://www.linkedin.com/in/nasimbiglari) (Lead)<br>[Jeanette Renema](https://www.linkedin.com/in/jeanetterenema) (Lead)<br>[Kashmiri Medhi](https://www.linkedin.com/in/kmedhi) | Workday<br>J.P. Morgan & Chase<br>Snap Finance<br>Caterpillar<br>Tech Fleet |
-| Engineering | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) (Lead) | HfLA Engineering CoP |
+- Rosalie will be working as a researcher for J.P. Morgan & Chase
+- Anna now works as a researcher for Workday
+- Ciara now works at Google for the Google Accessibility team
+- Ryan has been accepted onto the Microsoft Lead Apprenticeship Programme
+- Jeanette now works as a User Experience Researcher for Caterpillar.
 
 
-    Rosalie will be working as a researcher for J.P. Morgan & Chase
-    Anna now works as a researcher for Workday
-    Ciara now works at Google for the Google Accessibility team
-    Ryan has been accepted onto the Microsoft Lead Apprenticeship Programme
-    Jeanette now works as a User Experience Researcher for Caterpillar.
--->
-
-For success stories from other HfLA projects, check out the [wins page on HfLA's site](https://www.hackforla.org/wins/).
+For more HfLA testimonials, check out the [wins page on HfLA's site](https://www.hackforla.org/wins/).
 
 ***
+
+<--backups
+Microsoft<br>Best Buy<br>Esusu<br>CraftTurf<br>Holland America<br>Lumanu | Google |  Workday<br>J.P. Morgan & Chase<br>Snap Finance<br>Caterpillar<br>Tech Fleet | HfLA Engineering CoP |
+-->
 
 <!--
 In case the [onboarding issue template file](https://github.com/hackforla/design-systems/blob/main/.github/ISSUE_TEMPLATE/onboarding.md) is ever lost
