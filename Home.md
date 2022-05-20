@@ -1,27 +1,24 @@
-The Design Systems (DS) team is composed of researchers and designers, working to implement a design system that can be used across the Hack for LA (HfLA) organization.
+The _**Design Systems**_ (DS) team is composed of researchers and designers, working to implement a design system that can be used across the Hack for LA (HfLA) organization. 
 
-Our past and current initiatives include: 
+### Our initiatives have included: 
 * Auditing HfLA teams' use of Figma
 * Writing style guides on design system best practices
 * Interviewing HfLA volunteers to understand needs and pain points
 * Designing component library Figma templates 
 * GitHub heuristic evaluation for non-developer end users
 
-## Meeting schedule (Pacific Time)
+### Joining our team
 
-* **All-Hands:** Mondays 5:30-6:30pm
-* **Research:** Tuesdays 11-11:45am
-* **UX/UI:** Tuesdays 6-7pm
+You must have completed [HfLA onboarding](https://www.hackforla.org/getting-started) first, be available to attend our meetings, and spoken with the current PM on Slack. If you've done all of that, you can [proceed to this page](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=1-onboarding.md&title=Onboarding) and click the **green button** `Submit new issue`.
 
-If you're interested in joining our team, [complete HfLA onboarding first](https://www.hackforla.org/getting-started). Next, let our PM know via Slack of your interest. Lastly, [visit this page](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=1-onboarding.md&title=Onboarding) and click the **green button** `Submit new issue`.
+* **All-hands** meet Mondays 5:30-6:30pm PST
+* **Researchers** meet Tuesdays 11-11:45am PST
+* **Designers** meet Tuesdays 6-7pm PST
 
-[Current project board](https://github.com/hackforla/design-systems/projects/1)
+# Roster
 
-## Roster
+[Github accounts of team members](https://github.com/orgs/hackforla/teams/design-system-write/members)
 
-[Github accounts](https://github.com/orgs/hackforla/teams/design-system-write/members)
-
-*Asterisk denotes lead rank
 | ROLE | CURRENT | FORMER |
 | :- | :- | :- |
 | **Product Manager** | Yasaman Roostaeian | [Hana Stevenson](https://www.linkedin.com/in/hanastevenson) |
@@ -30,11 +27,9 @@ If you're interested in joining our team, [complete HfLA onboarding first](https
 | **Engineering** | | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) |
 | **Accessibility** | | Ciara Salmon |
 
-### Alumni
+###### * Asterisk denotes lead rank
 
-> Hack for LA was a great resource for me as a recent UX bootcamp graduate with limited real world experience in the field. Thanks to HfLA, I was able to contribute to shipped products as well as collaborate with fellow designers, developers, and researchers. I was also fortunate to receive mentorship from PM Hana Stevenson, whose career advice was keen and invaluable. I can say with confidence that my work on the Design Systems project helped me land my new job as a Product Designer at Lumanu, where I will be taking lead on their design system!
-> 
-> –Anh Hoang, Design Systems Designer
+# Alumni Testimonials
 
 - Rosalie will be working as a researcher for J.P. Morgan & Chase
 - Anna now works as a researcher for Workday
@@ -42,14 +37,15 @@ If you're interested in joining our team, [complete HfLA onboarding first](https
 - Ryan has been accepted onto the Microsoft Lead Apprenticeship Programme
 - Jeanette now works as a User Experience Researcher for Caterpillar.
 
+> Hack for LA was a great resource for me as a recent UX bootcamp graduate with limited real world experience in the field. Thanks to HfLA, I was able to contribute to shipped products as well as collaborate with fellow designers, developers, and researchers. I was also fortunate to receive mentorship from PM Hana Stevenson, whose career advice was keen and invaluable. I can say with confidence that my work on the Design Systems project helped me land my new job as a Product Designer at Lumanu, where I will be taking lead on their design system!
+> 
+> –Anh Hoang, former Design Systems Designer
 
 For more HfLA testimonials, check out the [wins page on HfLA's site](https://www.hackforla.org/wins/).
 
 ***
 
-<--backups
-Microsoft<br>Best Buy<br>Esusu<br>CraftTurf<br>Holland America<br>Lumanu | Google |  Workday<br>J.P. Morgan & Chase<br>Snap Finance<br>Caterpillar<br>Tech Fleet | HfLA Engineering CoP |
--->
+
 
 <!--
 In case the [onboarding issue template file](https://github.com/hackforla/design-systems/blob/main/.github/ISSUE_TEMPLATE/onboarding.md) is ever lost
@@ -122,4 +118,10 @@ If your role is one of the following, complete the tasks for that role.
 # Once you've completed the above tasks
 - [ ] Comment on this issue and @ the PM or your team lead.
 ```
+-->
+
+<!--
+
+Microsoft<br>Best Buy<br>Esusu<br>CraftTurf<br>Holland America<br>Lumanu | Google |  Workday<br>J.P. Morgan & Chase<br>Snap Finance<br>Caterpillar<br>Tech Fleet | HfLA Engineering CoP |
+
 -->
