@@ -20,6 +20,7 @@ If you're interested in joining our team, [complete HfLA onboarding first](https
 
 # Roster
 
+[Github accounts](https://github.com/orgs/hackforla/teams/design-system-write/members)
 | _Role_ | _People_ |
 | :- | :- |
 | **Product Manager** | Yasaman Roostaeian | 
