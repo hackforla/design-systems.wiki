@@ -15,7 +15,7 @@ The _**Design Systems**_ (DS) team is composed of researchers and designers, wor
 
 # Roster
 
-[Github accounts of team members](https://github.com/orgs/hackforla/teams/design-system-write/members)
+[Team members' Github accounts](https://github.com/orgs/hackforla/teams/design-system-write/members)
 
 | ROLE | CURRENT | FORMER |
 | :- | :- | :- |
@@ -25,7 +25,7 @@ The _**Design Systems**_ (DS) team is composed of researchers and designers, wor
 | **Engineering** | | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) |
 | **Accessibility** | | Ciara Salmon |
 
-_* Asterisk denotes lead rank_
+* _Asterisk denotes lead rank_
 
 # Alumni Testimonials
 
