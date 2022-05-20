@@ -21,17 +21,29 @@ If you're interested in joining our team, [complete HfLA onboarding first](https
 # Roster
 
 [Github accounts](https://github.com/orgs/hackforla/teams/design-system-write/members)
-| _Role_ | _People_ |
-| :- | :- |
+*lead
+| ROLE | CURRENT | FORMER |
+| :- | :- | :- |
 | **Product Manager** | Yasaman Roostaeian | 
-| **Researchers** | Eric J Cunningham (Lead)<br>Dongchen Hou (Lead)<br>Anthony Navarro-Liu<br>Kelene Lee |
-| **Designers** | Wataru Inoue, lead<br>Tammy Trinh<br>Sandra Berjan
+| **Researchers** | Eric J Cunningham*<br>Dongchen Hou*<br>Anthony Navarro-Liu<br>Kelene Lee | [Anna Knutson](https://www.linkedin.com/in/annavknutson)<br>[Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)<br>[Nasim Biglari](https://www.linkedin.com/in/nasimbiglari)*<br>[Jeanette Renema](https://www.linkedin.com/in/jeanetterenema)*<br>[Kashmiri Medhi](https://www.linkedin.com/in/kmedhi) |
+| **Designers** | Wataru Inoue, lead<br>Tammy Trinh<br>Sandra Berjan | [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis)*<br>[Anastasia Nekrasova](https://www.linkedin.com/in/nekrasovaanastasia)<br>[Alena Yanovich](https://www.linkedin.com/in/yanovich)<br>[Bernard Adesina](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2)<br>[Danielle Nedivi](https://www.linkedin.com/in/daniellenedivi)*<br>[Anh Hoang](https://www.linkedin.com/in/anhhoang-design) |
+| **Engineering** | | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) (Lead) |
+| **Accessibility** | | Ciara Salmon |
 
 ### Alumni
 
 > Hack for LA was a great resource for me as a recent UX bootcamp graduate with limited real world experience in the field. Thanks to HfLA, I was able to contribute to shipped products as well as collaborate with fellow designers, developers, and researchers. I was also fortunate to receive mentorship from PM Hana Stevenson, whose career advice was keen and invaluable. I can say with confidence that my work on the Design Systems project helped me land my new job as a Product Designer at Lumanu, where I will be taking lead on their design system!
 > 
 > –Anh Hoang, Design Systems Designer
+
+<!-- backups
+| _Role_ | Name & LinkedIn | Where they are now |
+| - | - | - |
+| PM | [Hana Stevenson](https://www.linkedin.com/in/hanastevenson) | |
+| Design | [Ryan Curtis](https://www.linkedin.com/in/ryan-curtis) (Lead)<br>[Anastasia Nekrasova](https://www.linkedin.com/in/nekrasovaanastasia)<br>[Alena Yanovich](https://www.linkedin.com/in/yanovich)<br>[Bernard Adesina](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2)<br>[Danielle Nedivi](https://www.linkedin.com/in/daniellenedivi) (Lead)<br>[Anh Hoang](https://www.linkedin.com/in/anhhoang-design) | Microsoft<br>Best Buy<br>Esusu<br>CraftTurf<br>Holland America<br>Lumanu | 
+| Accessibility | Ciara Salmon | Google | 
+| Research | [Anna Knutson](https://www.linkedin.com/in/annavknutson)<br>[Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)<br>[Nasim Biglari](https://www.linkedin.com/in/nasimbiglari) (Lead)<br>[Jeanette Renema](https://www.linkedin.com/in/jeanetterenema) (Lead)<br>[Kashmiri Medhi](https://www.linkedin.com/in/kmedhi) | Workday<br>J.P. Morgan & Chase<br>Snap Finance<br>Caterpillar<br>Tech Fleet |
+| Engineering | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) (Lead) | HfLA Engineering CoP |
 
 | _Role_ | Name & LinkedIn | Where they are now |
 | - | - | - |
@@ -41,7 +53,6 @@ If you're interested in joining our team, [complete HfLA onboarding first](https
 | Research | [Anna Knutson](https://www.linkedin.com/in/annavknutson)<br>[Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)<br>[Nasim Biglari](https://www.linkedin.com/in/nasimbiglari) (Lead)<br>[Jeanette Renema](https://www.linkedin.com/in/jeanetterenema) (Lead)<br>[Kashmiri Medhi](https://www.linkedin.com/in/kmedhi) | Workday<br>J.P. Morgan & Chase<br>Snap Finance<br>Caterpillar<br>Tech Fleet |
 | Engineering | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) (Lead) | HfLA Engineering CoP |
 
-<!--
 
     Rosalie will be working as a researcher for J.P. Morgan & Chase
     Anna now works as a researcher for Workday
