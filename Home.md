@@ -1,15 +1,13 @@
 The _**Design Systems**_ (DS) team is composed of researchers and designers, working to implement a design system that can be used across the Hack for LA (HfLA) organization. 
 
-### Our initiatives have included: 
+**Our initiatives have included:**
 * Auditing HfLA teams' use of Figma
 * Writing style guides on design system best practices
 * Interviewing HfLA volunteers to understand needs and pain points
 * Designing component library Figma templates 
 * GitHub heuristic evaluation for non-developer end users
 
-### Joining our team
-
-You must have completed [HfLA onboarding](https://www.hackforla.org/getting-started) first, be available to attend our meetings, and spoken with the current PM on Slack. If you've done all of that, you can [proceed to this page](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=1-onboarding.md&title=Onboarding) and click the **green button** `Submit new issue`.
+**To join our team,** you must have completed [HfLA onboarding](https://www.hackforla.org/getting-started) first, be available to attend our meetings, and spoken with the current PM on Slack. If you've done all of that, you can [proceed to this page](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=1-onboarding.md&title=Onboarding) and click the **green button** `Submit new issue`.
 
 * **All-hands** meet Mondays 5:30-6:30pm PST
 * **Researchers** meet Tuesdays 11-11:45am PST
