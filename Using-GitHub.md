@@ -77,7 +77,7 @@ You can access all project board via the [Projects page](https://github.com/hack
 
 # How you should document
 
-**Any task you're doing should be documented somewhere in an issue.** After you’ve finished working on something, write a blurb about it while it’s still fresh in your mind. To get a sense of how detailed your documentation needs to be, imagine what a brand new team member might need to know to not be totally confused. Link any Google Drive documents or Figma files.
+**Any task you're doing should be documented somewhere in an issue.** After you’ve finished working on something, write a blurb about it while it’s still fresh in your mind. To get a sense of how detailed your documentation needs to be, imagine what a brand new team member might need to know to not be totally confused. Link any **Google Drive** documents or **Figma** files.
 
 Here's an example:
 
@@ -85,20 +85,15 @@ Here's an example:
 
 As of spring 2022 we're still in the process of determining best practice for our Drive's organization, so don't paste folder links - they will break.
 
-**Note about Google Docs and Slack:**
-
-- Slack is private but auto-deletes everything after a few weeks
-- GitHub is public and frequently monitored by HfLA product managers and stakeholders 
-
-The DS team uses Slack to send instant messages, which has the advantage of being more private and user-friendly. But, the messages get difficult to sift through, and they disappear forever. So don't make important decisions in Slack - they will be gone and there is no retrieving them.
+The DS team uses **Slack** to send instant messages, which has the advantage of being more private and user-friendly. But, the messages get difficult to sift through, and they disappear forever. So don't make important decisions in Slack - they will be gone and there is no retrieving them.
 
 # GitHub's learning curve 
 
-GitHub is not easy for some people to learn, and this is normal. The short story is, GitHub is a platform meant for software engineers, not UX researchers and designers. Due to GitHub's powerful features and price of 0, HfLA is using it as a documentation tool. 
+GitHub is not easy for some people to learn, and this is normal - long story short, GitHub is a platform meant for software engineers, not UX researchers and designers. Due to GitHub's powerful features and price of 0, HfLA is using it as the official documentation platform. The HfLA stakeholder and product managers rely on it to monitor volunteer productivity and output. 
 
-If you're feeling overwhelmed, just focus on the [`Issues` page](https://github.com/issues) in the global navigation bar at the very top of the screen.
+If you're feeling overwhelmed, just focus on the [`Issues` page](https://github.com/issues) in the global navigation bar at the very top of the website.
 
-In the future, if you work for a company that sells a digital product, they'll likely use a form of Agile or Scrum. GitHub can be a pain to use, but practicing to use it now will help better prepare you for your next job in tech.
+GitHub can be a pain to use, but practicing now will help better prepare you for your next job in tech, where the companies follow similar practices.
 
 # Glossary of product management & Agile/Scrum terms
 
