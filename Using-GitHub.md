@@ -77,8 +77,20 @@ Each issue appears as a card in the column.
 
 Our team also uses separate project boards, since the columns can get cluttered fast.
 
+# GitHub's learning curve 
+
+GitHub is not easy for some people to learn, and this is normal. The short story is, GitHub is a platform meant for software engineers, not UX researchers and designers. Due to GitHub's powerful features and price of 0, HfLA is using it as a documentation tool. 
+
+If you're feeling overwhelmed, just focus on the [`Issues` page](https://github.com/issues) in the global navigation bar at the very top of the screen.
+
 # Glossary of product management & Agile/Scrum terms
-_This section is a work in progress. If you've read up to this point as part of your onboarding, you can stop here._
+
+In the future, if you work for a company that sells a digital product, they'll likely use some flavor of Agile or Scrum. The overall methodology HfLA and GitHub uses is the same, with some of the names changed: 
+
+- There are 4 tiers, called Initiative, Epic, Story, and Subtask
+- All tiers are considered issues
+
+_This next part is a work in progress. If you've read up to this point as part of your onboarding, you can stop here._
 
 ### Product development terms
 
