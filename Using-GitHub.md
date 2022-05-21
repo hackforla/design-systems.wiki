@@ -2,7 +2,7 @@ Before we talk about GitHub specifically, let’s take a step back and imagine a
 
 > You just joined a startup and are expected to pick up the work of a previous member who has left. 
 >
-> You’re looking through a mountain of their old files to try to understand their work, but their writing makes references to things that aren’t explained. You ask your teammates for help, but they can’t make sense of the docs, either. **The team has little choice but to redo the previous person’s work from scratch, setting back the project by a year.**
+> You’re looking through a mountain of their old files to try to understand their work, but their writing makes references to things that aren’t explained. You ask your teammates for help, but they can’t make sense of the docs, either. **The team has little choice but to redo the previous person’s work from scratch, setting back the project by a quarter.**
 >
 > Months of hard work later, the startup has new management that wants to take the team’s work in a new direction. Management’s proposals mean well, but will negate the work your team has spent so much time catching up on. Luckily, you’ve been taking notes on your thought process and decisions. **Everyone is able to get the management up to speed on the project history, and align on the startup’s future plans.**
 
@@ -11,6 +11,8 @@ Before we talk about GitHub specifically, let’s take a step back and imagine a
 Situations like the scenario above happen in the real world more often than you'd think. 
 
 For a project to succeed, it’s _not_ enough to complete the work itself. The _why_ and _what you learned_ need to be explained clearly, too. The success of a team and project is dependent on good **documentation**, or **storytelling**.
+
+This is especially important in an environment like HfLA, where people are constantly coming and going and acquired knowledge is easily lost.
 
 **Documentation has many benefits:**
 - educates workers
