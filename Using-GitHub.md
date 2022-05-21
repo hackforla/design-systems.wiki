@@ -1,18 +1,16 @@
-Before we talk about GitHub specifically, let’s take a step back and imagine a hypothetical scenario:
-
-> You just joined a startup and are expected to pick up the work of a previous member who has left. 
+> _You just joined a startup and are expected to pick up the work of a previous member who has left._
 >
-> You’re looking through a mountain of their old files to try to understand their work, but their writing makes references to things that aren’t explained. You ask your teammates for help, but they can’t make sense of the docs, either. **The team has little choice but to redo the previous person’s work from scratch, setting back the project by a quarter.**
+> _You’re looking through a mountain of their old files to try to understand their work, but their writing makes references to things that aren’t explained. You ask your teammates for help, but they can’t make sense of the docs, either. **The team has little choice but to redo the previous person’s work from scratch, setting back the project by a quarter.**_
 >
-> Months later, the startup has new management that wants to take the team’s work in a new direction. The proposals mean well, but will negate the work your team has spent so much time catching up on. Luckily, you’ve been taking notes on your thought process and decisions. **Everyone is able to get the management up to speed on the project history, and align on the startup’s future plans.**
+> _Months later, the startup has new management that wants to take the team’s work in a new direction. The proposals mean well, but will negate the work your team has spent so much time catching up on. Luckily, you’ve been taking notes on your thought process and decisions. **Everyone is able to get the management up to speed on the project history, and align on the startup’s future plans.**_
 
-# The power of storytelling
+# The power of documentation
 
 Situations like the scenario above happen in the real world more often than you'd think. 
 
-For a project to succeed, it’s _not_ enough to complete the work itself. The _why_ and _what you learned_ need to be explained clearly, too. The success of a team and project is dependent on good **documentation**, or **storytelling**.
+For a project to succeed, it’s _not_ just about completing the work itself. The "why" and "what you learned" need to be explained, too. The success of a team and project is dependent on good **documentation**, or **storytelling**.
 
-This is especially important in an environment like HfLA, where people are constantly coming and going and acquired knowledge is easily lost.
+This is especially important in an environment like HfLA, where people are constantly coming and going, and acquired knowledge is easily lost.
 
 **Documentation has many benefits:**
 - educates workers
@@ -22,9 +20,19 @@ This is especially important in an environment like HfLA, where people are const
 - prevents mistakes, conflict, and hurt feelings
 - tracks your accomplishments 
 
+# GitHub's learning curve
+
+GitHub is **merely a tool** that HfLA uses to write and organize documentation.
+
+You may find GitHub difficult to learn, and this is normal. While documentation is supposed to be about the storytelling, GitHub is a platform created specifically for software engineers. Due to GitHub's powerful features and price of 0, HfLA is using it as the official documentation platform. The HfLA stakeholder and product managers rely on it to monitor volunteer productivity and output. 
+
+If you're feeling overwhelmed, just focus on the [Issues page](https://github.com/issues) in the global navigation bar at the very top of the website.
+
+Getting used to GitHub now will help better prepare you for your next job in tech, where companies follow similar practices using other task management tools like Asana, Jira, and Trello.
+
 # How GitHub structures documentation
 
-GitHub is _merely a tool_ HfLA uses to structure and organize documentation. Each task that the team does is called an **issue**. All issues that this team has ever created will populate on the [DS issue page](https://github.com/hackforla/design-systems/issues). 
+Each task that the team does is called an **issue**. All issues that this team has ever created will populate on the [DS issue page](https://github.com/hackforla/design-systems/issues). 
 
 Issues can be organized and filtered in many different ways:
 
@@ -86,14 +94,6 @@ Here's an example:
 As of spring 2022 we're still in the process of determining best practice for our Drive's organization, so don't paste folder links - they will break.
 
 The DS team uses **Slack** to send instant messages, which has the advantage of being more private and user-friendly. But, the messages get difficult to sift through, and they disappear forever. So don't make important decisions in Slack - they will be gone and there is no retrieving them.
-
-# GitHub's learning curve 
-
-GitHub is not easy for some people to learn, and this is normal - long story short, GitHub is a platform meant for software engineers, not UX researchers and designers. Due to GitHub's powerful features and price of 0, HfLA is using it as the official documentation platform. The HfLA stakeholder and product managers rely on it to monitor volunteer productivity and output. 
-
-If you're feeling overwhelmed, just focus on the [`Issues` page](https://github.com/issues) in the global navigation bar at the very top of the website.
-
-GitHub can be a pain to use, but practicing now will help better prepare you for your next job in tech, where the companies follow similar practices.
 
 # Glossary of product management & Agile/Scrum terms
 
