@@ -17,8 +17,7 @@ Issues are usually categorized with _milestones_, which are trackable goals that
 Issues help the team understand what each member is doing, and track the team's overall progress toward a goal. Imagine for a moment that you're new to a project, and the team needs you to pick up the work that the previous person, now left, used to own. Where would you go to get up to speed on those tasks? 
 
 Now imagine that the previous person did not document their work, progress, thought process, or where files were located. You can start to see how important documentation is to the success of a team. As someone once said to me, 
-> "If there's a new task, creating an issue is the first thing that happens.
-> If the task isn't in an issue, it's not real."
+> "If there's a new task, creating an issue is the first thing that happens.<br>If the task isn't in an issue, it's not real."
 
 Additionally, you can look back on past issues you completed to keep track of your own accomplishments.
 
