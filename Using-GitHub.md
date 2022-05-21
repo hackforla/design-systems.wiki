@@ -38,7 +38,9 @@ After you’ve finished working on something, write a blurb about it while it’
 
 GitHub is _merely a tool_ HfLA uses to structure and organize documentation. 
 
-Each task is an **issue**, and can be organized and filtered in many different ways:
+Each task is an **issue**. All issues that this team has ever created will populate on the [DS issue page](https://github.com/hackforla/design-systems/issues). 
+
+Issues can be organized and filtered in many different ways:
 
 ### By milestone
 
@@ -53,6 +55,8 @@ In Github, the goal is the **milestone**. The “tasks” are the issues. If the
 - Milestone
     - Issue
         - Comments
+
+All milestones can be found on the [milestone page](https://github.com/hackforla/design-systems/milestones). You can also get to the milestones page by clicking `Milestones` from the [DS issues page](https://github.com/hackforla/design-systems/issues).
 
 ### By label 
 
