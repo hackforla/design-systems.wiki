@@ -36,7 +36,7 @@ After you’ve finished working on something, write a blurb about it while it’
 
 # How GitHub structures documentation
 
-GitHub is _merely a tool_ HfLA uses to structure and organize documentation. Each task that the team does is an **issue**. All issues that this team has ever created will populate on the [DS issue page](https://github.com/hackforla/design-systems/issues). 
+GitHub is _merely a tool_ HfLA uses to structure and organize documentation. Each task that the team does is called an **issue**. All issues that this team has ever created will populate on the [DS issue page](https://github.com/hackforla/design-systems/issues). 
 
 Issues can be organized and filtered in many different ways:
 
@@ -67,6 +67,8 @@ Labels are colorful tags for issues. Since they can be very eye-catching to the 
 | puzzle emoji `🧩-` | the product feature that an issue is working on |
 | exclamation `!` | high priority issues |
 | question mark `?` | issues that need help or review |
+
+You can see a list of all labels on the [labels page](https://github.com/hackforla/design-systems/labels). You can get to the labels page by clicking `Labels` on the [DS issues page](https://github.com/hackforla/design-systems/issues). Just don't delete any labels without asking first.
 
 ### By project board column
 
