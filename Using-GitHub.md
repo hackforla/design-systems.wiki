@@ -56,6 +56,8 @@ In Github, the goal is the **milestone**. The “tasks” are the issues. If the
 
 All milestones can be found on the [milestone page](https://github.com/hackforla/design-systems/milestones). You can also get to the milestones page by clicking `Milestones` from the [DS issues page](https://github.com/hackforla/design-systems/issues).
 
+(As of spring 2022, we don't recommend creating issues for "epics" - please use milestones to group tasks into larger goals.)
+
 ### By label 
 
 Labels are colorful tags for issues. Since they can be very eye-catching to the point of distraction, we try to reserve labels for broad categories.
