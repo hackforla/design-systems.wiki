@@ -7,7 +7,7 @@ The _**Design Systems**_ (DS) team is composed of researchers and designers, wor
 * Designing component library Figma templates 
 * GitHub heuristic evaluation for non-developer end users
 
-# Roster
+## Roster
 
 [Team members' Github accounts](https://github.com/orgs/hackforla/teams/design-system-write/members)
 
@@ -21,7 +21,7 @@ The _**Design Systems**_ (DS) team is composed of researchers and designers, wor
 
 `*` _Asterisk denotes lead rank_
 
-# Alumni Testimonials
+## Alumni Testimonials
 
 - Rosalie will be working as a researcher for J.P. Morgan & Chase
 - Anna now works as a researcher for Workday
@@ -35,7 +35,7 @@ The _**Design Systems**_ (DS) team is composed of researchers and designers, wor
 
 For more HfLA testimonials, check out the [wins page on HfLA's site](https://www.hackforla.org/wins/).
 
-# How to join our team
+## How to join our team
 
 You must complete [HfLA onboarding](https://www.hackforla.org/getting-started), be available to attend our meetings, and speak with the current PM on Slack. 
 * **All-hands** meet Mondays 5:30-6:30pm PST
