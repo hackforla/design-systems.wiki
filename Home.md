@@ -25,7 +25,7 @@ The _**Design Systems**_ (DS) team is composed of researchers and designers, wor
 | **Engineering** | | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) |
 | **Accessibility** | | Ciara Salmon |
 
-* _Asterisk denotes lead rank_
+`*` _Asterisk denotes lead rank_
 
 # Alumni Testimonials
 
