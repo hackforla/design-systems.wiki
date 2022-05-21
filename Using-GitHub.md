@@ -8,13 +8,15 @@ Before we talk about GitHub specifically, let’s take a step back and imagine a
 
 # The power of storytelling
 
-Situations like the scenario above happen in the real world quite often. For a project to succeed, it’s _not_ enough to complete the work itself. The _why_ and _what you learned_ need to be explained clearly, too. The success of a team and project is dependent on good **documentation**, or **storytelling**.
+Situations like the scenario above happen in the real world more often than you'd think. 
 
-**Good documentation has many benefits:**
+For a project to succeed, it’s _not_ enough to complete the work itself. The _why_ and _what you learned_ need to be explained clearly, too. The success of a team and project is dependent on good **documentation**, or **storytelling**.
+
+**Documentation has many benefits:**
 - educates workers
 - orients a team towards the end goal
 - minimizes confusion
-- saves time
+- saves time in the long run
 - prevents mistakes, conflict, and hurt feelings
 - tracks your accomplishments 
 
@@ -24,7 +26,7 @@ After you’ve finished working on something, write a blurb about it while it’
 
 > As part of the current project, I worked on tasks x, y, and z. (link here). After brainstorming with my teammate @___, I think we need to revisit how we think about this project and discuss it in the next general meeting, because we might not be serving our end users’ needs anymore, which has implications for our broader goals … …
 
-### Note about using GitHub vs Google Docs and Slack 
+**Note about Google Docs and Slack:**
 
 - Slack is private but auto-deletes everything after a few weeks
 - Google Docs is less cluttered than Github, but its folders get messy easily
@@ -44,7 +46,7 @@ Think about the last to-do list you made. You might have written down a broad go
     - Task
         - Mini-step
 
-In Github, the goal is the **milestone**. The “tasks” are the issues. If there are mini-steps, the team puts them in the comments of the issues.
+In Github, the goal is the **milestone**. The “tasks” are the issues. If there are mini-steps, the team puts them in the comments of the issues:
 
 - Milestone
     - Issue
