@@ -30,7 +30,7 @@ _This section is a work in progress._
 
 Words like "issues," "backlog," and "Kanban" come from the world of software development. If you're new to this, it's way less intimidating than it seems.
 
-## Product development terms
+### Product development terms
 
 **[product management](https://www.hotjar.com/blog/product-management)** Product management concerns defining the why, when, and what of a product. A product manager is responsible for setting a product's vision and strategy. A product manager leads cross-functional teams from a product's conception to launch.
 
@@ -48,7 +48,7 @@ Words like "issues," "backlog," and "Kanban" come from the world of software dev
 
 **[feature](https://www.aha.io/roadmapping/guide/requirements-management/what-are-product-features)** a characteristic of your product that describe its appearance, components, and capabilities. Put another way, it is a slice of business functionality that has a corresponding benefit or set of benefits for that product's end user.
 
-## UX terms
+### UX terms
 **[user-centered design](https://en.wikipedia.org/wiki/User-centered_design)** a framework of processes (not restricted to interfaces or technologies) in which usability goals, user characteristics, environment, tasks and workflow of a product, service or process are given extensive attention at each stage of the design process.
 **user experience (UX)** the internal experience a person has as they interact with a product or service
 
@@ -60,7 +60,7 @@ Words like "issues," "backlog," and "Kanban" come from the world of software dev
 
 **[usability standards](https://www.usability.gov/what-and-why/accessibility.html)** fall under the broader discipline of user experience and refers to the ease of access and/or use of a product or website. These standards include compliance with ADA standards, which refer to the Americans with Disabilities Act Standards for Accessible Design. These standards state that all electronic and information technology, including websites, must be accessible to people with disabilities.
 
-## Agile/Scrum methodology
+### Agile/Scrum methodology
 
 **[agile](https://www.atlassian.com/agile)** an iterative approach to project management and software development that helps teams deliver value to their customers faster and with fewer headaches. Instead of betting everything on a "big bang" launch, an agile team delivers work in small, but consumable, increments.
 
