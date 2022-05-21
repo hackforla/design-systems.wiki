@@ -21,9 +21,11 @@ Now imagine that the previous person did not document their work, progress, thou
 
 Additionally, you can look back on past issues you completed to keep track of your own accomplishments.
 
-### Using Github, vs Slack, vs Google Docs
+### Github vs Slack vs Google Docs
 
-When collaborating with your team, you can use Github, the `#design-system` Slack channel, or our DS Google Drive. Keep in mind that no matter where you work, you will need to document it in Github. If you make a Google Doc, you'll need to do the extra step of pasting that link into Github. Also, HfLA Slack messages are auto-deleted after a few weeks. Basically, if you want to make sure you don't lose something important... put it in Github!
+When collaborating with your team, you can use Github, the `#design-system` Slack channel, or our DS Google Drive. Keep in mind that no matter where you work, you will need to document it in Github. If you make a Google Doc, you'll need to do the extra step of pasting that link into Github. Also, HfLA Slack messages are auto-deleted after a few weeks. 
+
+In other words, if you want to make sure you don't lose something important... put it in Github!
 
 # Glossary
 _This section is a work in progress._
