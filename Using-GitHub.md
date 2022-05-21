@@ -81,7 +81,7 @@ Our team uses multiple project boards, since the columns can get cluttered fast.
 
 You can access all project board via the [Projects page](https://github.com/hackforla/design-systems/projects). If using the gray secondary navigation bar, you'll have to click `Projects` and then `Projects` again under `Projects (beta)`.
 
-(As of spring 2022, HfLA's official policy is to have new issue approval, ice box, and backlog as separate to-do columns, and blocked issues under a questions column. Due to DS team behavior and feedback we don't recommend having too many more columns than the 3 original Kanban method intends. Additionally, having just 3 columns for all issues helps Github generate an accurate progress bar.)
+(As of spring 2022, HfLA's official policy is to have new issue approval, ice box, and backlog as separate to-do columns, and blocked issues under a questions column. Due to DS team behavior and feedback we don't recommend having too many more columns than the 3 that the Kanban method originally intends. Additionally, having just 3 columns for all issues helps Github generate an accurate progress bar.)
 
 # How you should document
 
