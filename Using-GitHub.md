@@ -50,7 +50,7 @@ In Github, the goal is the **milestone**. The “tasks” are the issues. If the
     - Issue
         - Comments
 
-All milestones can be found on the [milestone page](https://github.com/hackforla/design-systems/milestones). You can also get to the milestones page by clicking `Milestones` from the [DS issues page](https://github.com/hackforla/design-systems/issues).
+All milestones can be found on the [milestones page](https://github.com/hackforla/design-systems/milestones). You can also get to the milestones page by clicking `Milestones` from the [DS issues page](https://github.com/hackforla/design-systems/issues).
 
 (As of spring 2022, we don't recommend creating issues for "epics" - please use milestones to group tasks into larger goals.)
 
@@ -79,7 +79,7 @@ Each issue appears as a card in the column.
 
 Our team uses multiple project boards, since the columns can get cluttered fast. Our [main project board](https://github.com/hackforla/design-systems/projects/1) contains most of our issues, while there is a [separate board for onboarding](https://github.com/hackforla/design-systems/projects/4) and a [separate board for documentation practices](https://github.com/hackforla/design-systems/projects/7).
 
-You can access all project board via the [Projects page](https://github.com/hackforla/design-systems/projects). If using the gray secondary navigation bar, you'll have to click `Projects` and then `Projects` again under `Projects (beta)`.
+You can access all project boards via the [Projects page](https://github.com/hackforla/design-systems/projects). If using the gray secondary navigation bar, you'll have to click `Projects` and then `Projects` again under `Projects (beta)`.
 
 (As of spring 2022, HfLA's official policy is to have new issue approval, ice box, and backlog as separate to-do columns, and blocked issues under a questions column. Due to DS team behavior and feedback we don't recommend having too many more columns than the 3 that the Kanban method originally intends. Additionally, having just 3 columns for all issues helps Github generate an accurate progress bar.)
 
