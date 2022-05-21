@@ -68,7 +68,7 @@ Labels are colorful tags for issues. Since they can be very eye-catching to the 
 | exclamation `!` | high priority issues |
 | question mark `?` | issues that need help or review |
 
-You can see a list of all labels on the [labels page](https://github.com/hackforla/design-systems/labels). You can get to the labels page by clicking `Labels` on the [DS issues page](https://github.com/hackforla/design-systems/issues). Just don't delete any labels without asking first.
+You can see a list of all labels on the [labels page](https://github.com/hackforla/design-systems/labels). You can get to the labels page by clicking `Labels` on the [DS issues page](https://github.com/hackforla/design-systems/issues). Just ask first before you create or delete any labels.
 
 ### By project board column
 
@@ -79,7 +79,11 @@ Issues can be organized in a **Kanban**-style project board, which just means th
 
 Each issue appears as a card in the column. 
 
-Our team also uses separate project boards, since the columns can get cluttered fast.
+Our team uses multiple project boards, since the columns can get cluttered fast. Our [main project board](https://github.com/hackforla/design-systems/projects/1) contains most of our issues, while there is a [separate board for onboarding](https://github.com/hackforla/design-systems/projects/4) and a [separate board for documentation practices](https://github.com/hackforla/design-systems/projects/7).
+
+You can access all project board via the [Projects page](https://github.com/hackforla/design-systems/projects). If using the gray secondary navigation bar, you'll have to click `Projects` and then `Projects` again under `Projects (beta)`.
+
+
 
 # GitHub's learning curve 
 
