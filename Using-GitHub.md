@@ -1,36 +1,80 @@
-Every new volunteer will [make their first issue](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=onboarding.md&title=%5BVOLUNTEER+NAME%5D+onboarding) with DS on our [Onboarding project board](https://github.com/hackforla/design-systems/projects/4).
+Before we talk about Github specifically, let’s take a step back and imagine a hypothetical scenario:
 
-# What are issues?
+> You just joined a startup and are expected to pick up the work of a previous member who has left. 
+>
+> You’re looking through a mountain of their old files to try to understand their work, but their writing makes references to things that aren’t explained. You ask your teammates for help, but they can’t make sense of the docs, either. **The team has little choice but to redo the previous person’s work from scratch, setting back the project by a year.**
+>
+> Months of hard work later, the startup has new management that wants to take the team’s work in a new direction. Management’s proposals mean well, but will essentially negate everything your team has spent so much time catching up on. Luckily, you’ve been taking notes on your thought process and decisions. **Everyone is able to get the management up to speed on the project history, and align on the startup’s future plans.**
 
-Issues are basically tasks. For every task someone does, an issue should be created and assigned to them. You'll commonly see tech companies use issues to manage their projects. [Read more about issues on Github's blog.](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
+# The power of storytelling
 
-Issues generally fall into 3 types: 
-1. _to-do_: you haven't started yet
-2. _in progress_: you're in the middle of doing it
-3. _done_: you finished the task. 
+Situations like the scenario above happen in the real world. For a project to succeed, it’s _not_ enough to complete the work itself. The _why_ and _what you learned_ need to be explained clearly, too. The success of a team and project is dependent on good **documentation**, or **storytelling**.
 
-Those categories, arranged in columns, live on a _project_ board that unifies everything under a much bigger task. This system is called [Kanban](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5fb2eb59b0_0_62).
+**Good documentation has many benefits:**
+- educates workers
+- orients a team towards the end goal
+- minimizes confusion
+- saves time
+- prevents mistakes, conflict, and hurt feelings
+- tracks your accomplishments 
 
-Issues are usually categorized with _milestones_, which are trackable goals that issues progress toward. Issues can also have _labels_ if they need to be categorized further.
+# How to document
 
-### Why are issues important?
-Issues help the team understand what each member is doing, and track the team's overall progress toward a goal. Imagine for a moment that you're new to a project, and the team needs you to pick up the work that the previous person, now left, used to own. Where would you go to get up to speed on those tasks? 
+After you’ve finished working on something, write a blurb about it while it’s still fresh in your mind. Imagine what a brand new team member might need to know to not be totally confused. 
 
-Now imagine that the previous person did not document their work, progress, thought process, or where files were located. You can start to see how important documentation is to the success of a team. As someone once said to me, 
-> "If there's a new task, creating an issue is the first thing that happens.<br>If the task isn't in an issue, it's not real."
+> As part of the current project, I worked on tasks x, y, and z. (link here). After brainstorming with my teammate @___, I think we need to revisit how we think about this project and discuss it in the next general meeting, because we might not be serving our end users’ needs anymore, which has implications for our broader goals … …
 
-Additionally, you can look back on past issues you completed to keep track of your own accomplishments.
+### Note about using GitHub vs Google Docs and Slack 
 
-### Github vs Slack vs Google Docs
+- Slack is private but auto-deletes everything after a few weeks
+- Google Docs is less cluttered than Github, but its folders get messy easily
+- GitHub is public and frequently monitored by HfLA product managers and stakeholders 
 
-When collaborating with your team, you can use Github, the `#design-system` Slack channel, or our DS Google Drive. If you work in a Google Doc, you'll need to do the extra step of pasting that link into Github. Also, HfLA Slack messages are auto-deleted after a few weeks. 
+# How GitHub structures documentation
 
-In other words, if you want to make sure you don't lose something important... put it in Github!
+GitHub is _merely a tool_ HfLA uses to structure and organize documentation. 
+
+Each task is an **issue**, and can be organized and filtered in many different ways:
+
+### By milestone
+
+Think about the last to-do list you made. You might have written down a broad goal as the main “tier,” with tasks, and maybe mini-steps within those tasks:
+
+- Goal
+    - Task
+        - Mini-step
+
+In Github, the goal is the **milestone**. The “tasks” are the issues. If there are mini-steps, the team puts them in the comments of the issues.
+
+- Milestone
+    - Issue
+        - Comments
+
+### By label 
+
+Labels are colorful tags for issues. Since they can be very eye-catching we try to reserve labels for broad categories.
+
+| Label category | Meaning |
+| :- | :- | 
+| hourglass emoji `⏳ <# hrs` | how long an issue will take to complete |
+| bust silhouette emoji `👤` |  which team or role is responsible for the work |
+| puzzle emoji `🧩-` | the product feature that an issue is working on |
+| exclamation `!` | high priority issues |
+| question mark `?` | issues that need help or review |
+
+### By project board column
+
+Issues can be organized in a **Kanban**-style project board, which just means that the columns are:
+- not started yet
+- in progress
+- done
+
+Each issue appears as a card in the column. 
+
+Our team also uses separate project boards, since GitHub's project board columns can small and cluttered pretty quickly.
 
 # Glossary of product management & Agile/Scrum terms
 _This section is a work in progress._
-
-Words like "issues," "backlog," and "Kanban" come from the world of software development. If you're new to this, it's way less intimidating than it seems.
 
 ### Product development terms
 
