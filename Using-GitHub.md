@@ -24,7 +24,7 @@ This is especially important in an environment like HfLA, where people are const
 
 GitHub is **merely a tool** that HfLA uses to write and organize documentation.
 
-You may find GitHub difficult to learn, and this is normal. While documentation is supposed to be about the storytelling, GitHub is a platform created specifically for software engineers. Due to GitHub's powerful features and price of 0, HfLA is using it as the official documentation platform. The HfLA stakeholder and product managers rely on it to monitor volunteer productivity and output. 
+You may find GitHub difficult to learn, and this is normal. While documentation is supposed to be about the storytelling, GitHub is a platform created specifically for software engineers. Due to GitHub's powerful features and price of 0, HfLA is using it as the official project management platform. The HfLA stakeholder and product managers rely on it to monitor volunteer productivity and output. 
 
 If you're feeling overwhelmed, just focus on the [Issues page](https://github.com/issues) in the global navigation bar at the very top of the website.
 
@@ -97,7 +97,7 @@ The DS team uses **Slack** to send instant messages, which has the advantage of 
 
 ***
 
-PS. Jira, which many tech companies use, is similar to Github with some of the names changed: 
+PS. Jira, a project management tool that many tech companies use, is similar to Github with some of the names changed. You might hear HfLA volunteers use some of these terms.
 
 - There are 4 tiers of tasks, called Initiative, Epic, Story, and Subtask
 - All tiers are considered issues
