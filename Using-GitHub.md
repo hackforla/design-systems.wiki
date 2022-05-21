@@ -4,7 +4,7 @@ Before we talk about GitHub specifically, let’s take a step back and imagine a
 >
 > You’re looking through a mountain of their old files to try to understand their work, but their writing makes references to things that aren’t explained. You ask your teammates for help, but they can’t make sense of the docs, either. **The team has little choice but to redo the previous person’s work from scratch, setting back the project by a quarter.**
 >
-> Months of hard work later, the startup has new management that wants to take the team’s work in a new direction. Management’s proposals mean well, but will negate the work your team has spent so much time catching up on. Luckily, you’ve been taking notes on your thought process and decisions. **Everyone is able to get the management up to speed on the project history, and align on the startup’s future plans.**
+> Months later, the startup has new management that wants to take the team’s work in a new direction. Management’s proposals mean well, but will negate the work your team has spent so much time catching up on. Luckily, you’ve been taking notes on your thought process and decisions. **Everyone is able to get the management up to speed on the project history, and align on the startup’s future plans.**
 
 # The power of storytelling
 
@@ -21,18 +21,6 @@ This is especially important in an environment like HfLA, where people are const
 - saves time in the long run
 - prevents mistakes, conflict, and hurt feelings
 - tracks your accomplishments 
-
-# How to document
-
-After you’ve finished working on something, write a blurb about it while it’s still fresh in your mind. To get a sense of how detailed your documentation needs to be, imagine what a brand new team member might need to know to not be totally confused. Here's an example:
-
-> As part of the current project, I worked on tasks x, y, and z. (link here). After brainstorming with my teammate @___, I think we need to revisit how we think about this project and discuss it in the next general meeting, because we might not be serving our end users’ needs anymore, which has implications for our broader goals … …
-
-**Note about Google Docs and Slack:**
-
-- Slack is private but auto-deletes everything after a few weeks
-- Google Docs is less cluttered than Github, but its folders get messy easily
-- GitHub is public and frequently monitored by HfLA product managers and stakeholders 
 
 # How GitHub structures documentation
 
@@ -87,17 +75,36 @@ You can access all project board via the [Projects page](https://github.com/hack
 
 (As of spring 2022, HfLA's official policy is to have new issue approval, ice box, and backlog as separate to-do columns, and blocked issues under a questions column. Due to DS team behavior and feedback we don't recommend having too many more columns than the 3 original Kanban method intends. Additionally, having just 3 columns for all issues helps Github generate an accurate progress bar.)
 
+# How you should document
+
+**Any task you're doing should be documented somewhere in an issue.** After you’ve finished working on something, write a blurb about it while it’s still fresh in your mind. To get a sense of how detailed your documentation needs to be, imagine what a brand new team member might need to know to not be totally confused. Link any Google Drive documents or Figma files.
+
+Here's an example:
+
+> As part of the current project, I worked on tasks x, y, and z. (drive.google.c om/file/d/...). After brainstorming with my teammate @___, I think we need to revisit how we think about this project and discuss it in the next general meeting, because we might not be serving our end users’ needs anymore, which has implications for our broader goals … …
+
+As of spring 2022 we're still in the process of determining best practice for our Drive's organization, so don't paste folder links - they will break.
+
+**Note about Google Docs and Slack:**
+
+- Slack is private but auto-deletes everything after a few weeks
+- GitHub is public and frequently monitored by HfLA product managers and stakeholders 
+
+The DS team uses Slack to send instant messages, which has the advantage of being more private and user-friendly. But, the messages get difficult to sift through, and they disappear forever. So don't make important decisions in Slack - they will be gone and there is no retrieving them.
+
 # GitHub's learning curve 
 
 GitHub is not easy for some people to learn, and this is normal. The short story is, GitHub is a platform meant for software engineers, not UX researchers and designers. Due to GitHub's powerful features and price of 0, HfLA is using it as a documentation tool. 
 
 If you're feeling overwhelmed, just focus on the [`Issues` page](https://github.com/issues) in the global navigation bar at the very top of the screen.
 
+In the future, if you work for a company that sells a digital product, they'll likely use a form of Agile or Scrum. GitHub can be a pain to use, but practicing to use it now will help better prepare you for your next job in tech.
+
 # Glossary of product management & Agile/Scrum terms
 
-In the future, if you work for a company that sells a digital product, they'll likely use some flavor of Agile or Scrum. The overall methodology HfLA and GitHub uses is the same, with some of the names changed: 
+At other tech companies, their Agile/Scrum practices are similar to Github's, with some of the names changed: 
 
-- There are 4 tiers, called Initiative, Epic, Story, and Subtask
+- There are 4 tiers of tasks, called Initiative, Epic, Story, and Subtask
 - All tiers are considered issues
 
 _This next part is a work in progress. If you've read up to this point as part of your onboarding, you can stop here._
