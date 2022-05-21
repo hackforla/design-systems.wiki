@@ -95,12 +95,16 @@ As of spring 2022 we're still in the process of determining best practice for ou
 
 The DS team uses **Slack** to send instant messages, which has the advantage of being more private and user-friendly. But, the messages get difficult to sift through, and they disappear forever. So don't make important decisions in Slack - they will be gone and there is no retrieving them.
 
-# Glossary of product management & Agile/Scrum terms
+# Agile & Scrum at other tech companies
 
-Other tech companies have Agile/Scrum practices similar to Github's, with some of the names changed: 
+Jira, which many tech companies use, is similar to Github with some of the names changed: 
 
 - There are 4 tiers of tasks, called Initiative, Epic, Story, and Subtask
 - All tiers are considered issues
+
+<!-- 
+
+### Glossary 
 
 _This next part is a work in progress. If you've read up to this point as part of your onboarding, you can stop here._
 
@@ -156,3 +160,4 @@ _This next part is a work in progress. If you've read up to this point as part o
 **sprint** or **iteration** a short period in which the development team implements and delivers a discrete and potentially shippable application increment (e.g. a working milestone version).
 
 **velocity** The average amount of work a scrum team completes during a sprint. This can be measured in either "story points" or number of issues.
+-->
