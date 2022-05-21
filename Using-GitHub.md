@@ -52,7 +52,7 @@ In Github, the goal is the **milestone**. The “tasks” are the issues. If the
 
 ### By label 
 
-Labels are colorful tags for issues. Since they can be very eye-catching we try to reserve labels for broad categories.
+Labels are colorful tags for issues. Since they can be very eye-catching to the point of distraction, we try to reserve labels for broad categories.
 
 | Label category | Meaning |
 | :- | :- | 
@@ -64,17 +64,17 @@ Labels are colorful tags for issues. Since they can be very eye-catching we try 
 
 ### By project board column
 
-Issues can be organized in a **Kanban**-style project board, which just means that the columns are:
+Issues can be organized in a **Kanban**-style project board, which just means that the board columns are:
 - not started yet
 - in progress
 - done
 
 Each issue appears as a card in the column. 
 
-Our team also uses separate project boards, since GitHub's project board columns can small and cluttered pretty quickly.
+Our team also uses separate project boards, since the columns can get cluttered fast.
 
 # Glossary of product management & Agile/Scrum terms
-_This section is a work in progress._
+_This section is a work in progress. If you've read up to this point as part of your onboarding, you can stop here._
 
 ### Product development terms
 
