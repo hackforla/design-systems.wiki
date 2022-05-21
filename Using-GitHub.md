@@ -36,9 +36,7 @@ After you’ve finished working on something, write a blurb about it while it’
 
 # How GitHub structures documentation
 
-GitHub is _merely a tool_ HfLA uses to structure and organize documentation. 
-
-Each task is an **issue**. All issues that this team has ever created will populate on the [DS issue page](https://github.com/hackforla/design-systems/issues). 
+GitHub is _merely a tool_ HfLA uses to structure and organize documentation. Each task that the team does is an **issue**. All issues that this team has ever created will populate on the [DS issue page](https://github.com/hackforla/design-systems/issues). 
 
 Issues can be organized and filtered in many different ways:
 
