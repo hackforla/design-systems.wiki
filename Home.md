@@ -7,12 +7,6 @@ The _**Design Systems**_ (DS) team is composed of researchers and designers, wor
 * Designing component library Figma templates 
 * GitHub heuristic evaluation for non-developer end users
 
-**To join our team,** you must have completed [HfLA onboarding](https://www.hackforla.org/getting-started) first, be available to attend our meetings, and spoken with the current PM on Slack. If you've done all of that, you can [proceed to this page](https://github.com/hackforla/design-systems/issues/new?assignees=&labels=size%3A+1+pt&template=1-onboarding.md&title=Onboarding) and click the **green button** `Submit new issue`.
-
-* **All-hands** meet Mondays 5:30-6:30pm PST
-* **Researchers** meet Tuesdays 11-11:45am PST
-* **Designers** meet Tuesdays 6-7pm PST
-
 # Roster
 
 [Team members' Github accounts](https://github.com/orgs/hackforla/teams/design-system-write/members)
@@ -41,9 +35,16 @@ The _**Design Systems**_ (DS) team is composed of researchers and designers, wor
 
 For more HfLA testimonials, check out the [wins page on HfLA's site](https://www.hackforla.org/wins/).
 
+# How to join our team
+
+You must complete [HfLA onboarding](https://www.hackforla.org/getting-started), be available to attend our meetings, and speak with the current PM on Slack. 
+* **All-hands** meet Mondays 5:30-6:30pm PST
+* **Researchers** meet Tuesdays 11-11:45am PST
+* **Designers** meet Tuesdays 6-7pm PST
+
+If you've done all of the above, you can [submit an onboarding issue](https://github.com/hackforla/design-systems/issues/new/choose) to begin your first tasks.
+
 ***
-
-
 
 <!--
 In case the [onboarding issue template file](https://github.com/hackforla/design-systems/blob/main/.github/ISSUE_TEMPLATE/onboarding.md) is ever lost
