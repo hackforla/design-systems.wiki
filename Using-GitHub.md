@@ -89,7 +89,7 @@ You can access all project board via the [Projects page](https://github.com/hack
 
 Here's an example:
 
-> As part of the current project, I worked on tasks x, y, and z. (drive.google.c om/file/d/...). After brainstorming with my teammate @___, I think we need to revisit how we think about this project and discuss it in the next general meeting, because we might not be serving our end users’ needs anymore, which has implications for our broader goals … …
+> _As part of the current project, I worked on tasks x, y, and z. (drive.google.c om/file/d/...). After brainstorming with my teammate @Person Person, I think we need to revisit how we think about this project and discuss it in the next general meeting, because we might not be serving our end users’ needs anymore, which has implications for our broader goals_ … …
 
 As of spring 2022 we're still in the process of determining best practice for our Drive's organization, so don't paste folder links - they will break.
 
