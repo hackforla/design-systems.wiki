@@ -97,7 +97,7 @@ The DS team uses **Slack** to send instant messages, which has the advantage of 
 
 # Glossary of product management & Agile/Scrum terms
 
-At other tech companies, their Agile/Scrum practices are similar to Github's, with some of the names changed: 
+Other tech companies have Agile/Scrum practices similar to Github's, with some of the names changed: 
 
 - There are 4 tiers of tasks, called Initiative, Epic, Story, and Subtask
 - All tiers are considered issues
