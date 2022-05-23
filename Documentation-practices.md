@@ -1,6 +1,6 @@
 > You just joined a startup and are expected to pick up the work of a previous member who has left. You’re looking through a mountain of their old files to try to understand their work, but their writing makes references to things that aren’t explained. You ask your teammates for help, but they can’t make sense of the docs, either.
 > 
-> The work is unusable. The team has little choice but to redo the previous person’s work from scratch, setting back the project by a quarter.
+> Without any explanation provided about the work, the work itself is unusable. The team has little choice but to redo the previous person’s work from scratch, setting back the project by a quarter.
 >
 > Months later, the startup has new management that wants to take the team’s work in a new direction. The proposals mean well, but will negate the work your team has spent so much time catching up on.
 > 
