@@ -32,7 +32,7 @@ At the end of the day, GitHub is **merely a tool** to organize documentation. **
 
 Each task that the team does is housed inside an **issue**. It's just a place where you tell the story of the work you did. You can add checklists to them and track how many action items you've completed. All issues that this team has ever created will populate on the [DS issue page](https://github.com/hackforla/design-systems/issues). 
 
-Issues can be **organized and filtered** in many different ways:
+We **organize and filter** issues in a few different ways:
 
 ### By project board column
 
