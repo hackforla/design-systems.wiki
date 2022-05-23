@@ -37,9 +37,9 @@ We **organize and filter** issues in a few different ways:
 ### By project board column
 
 Issues can be organized in a **Kanban**-style project board, which just means that the issues appear as cards inside one of the board's columns:
-1. not started yet
-1. in progress
-1. done
+1. **backlog** (to-do, not started yet)
+1. **in progress** (being completed)
+1. **done** (issue is done and closed)
 
 Our team uses multiple project boards, since the columns can get cluttered fast. Our [main project board](https://github.com/hackforla/design-systems/projects/1) contains most of our issues, while there is a [separate board for onboarding](https://github.com/hackforla/design-systems/projects/4) and a [separate board for documentation practices](https://github.com/hackforla/design-systems/projects/7). You can access all project boards via the [Projects page](https://github.com/hackforla/design-systems/projects). If using the gray secondary navigation bar, you'll have to click `Projects` and then `Projects` again under `Projects (beta)`.
 
