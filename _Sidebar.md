@@ -1,4 +1,4 @@
-Click `Pages` above to navigate our wiki.
+# Click `Pages` above to navigate our wiki.
 
 ### External links
 * [Project Kanban board](https://github.com/hackforla/design-systems/projects/1)
