@@ -79,7 +79,7 @@ You can see a list of all labels on the [labels page](https://github.com/hackfor
 
 # Other documentation platforms 
 
-The other platforms we use are, frankly, more user-friendly for beginners than GitHub is. But in terms of documentation, these platforms are **secondary** to GitHub. If your work is located in one of these platforms, just make sure you return to GitHub to tell the story of the work.
+The other platforms we use are, frankly, more user-friendly for beginners than GitHub is. But in terms of documentation, these platforms are **secondary** to GitHub. If your work is located in one of these platforms, just make sure you return to GitHub to **tell the story** of your work.
 
 | Platform | Uses | Warnings |
 | - | - | - | 
@@ -90,40 +90,15 @@ The other platforms we use are, frankly, more user-friendly for beginners than G
 | **GitHub** | **Our team's main hub for documentation.**<br><br>GitHub is good at tracking the history and progress of an entire project. You can sort tasks in many different views, which helps team members, managers, and stakeholders see an overview of what's going on. | Steep learning curve |
 -->
 
-# Note about Agile/Scrum 
+# Note about Agile and Scrum
 
-When you move on to other tech companies, you'll encounter the software development frameworks Agile and Scrum. Just know that some terms they use will be slightly different than what GitHub uses:
+When you move on to other tech companies, you might encounter the software development frameworks Agile and Scrum and the project management tool Jira. Unlike GitHub, Jira considers all tiers of tasks as "issues," and the tiers are Initiative, Epic, Story, and Subtask. This extra info is only here in case you notice HfLA volunteers using these terms.
 
-- There are 4 tiers of tasks, called Initiative, Epic, Story, and Subtask
-- All tiers are considered issues
-
-<!-- 
-Google Drive is great for drafting word documents with teammates. It stores detailed edit history. It's very easy to use. However, its folders are slow to load, and difficult to navigate if not nested well. Please paste the actual file link instead of folder links - if folders move or get deleted, the links break and a user will not have any context for where to go.
-
-Slack is also great for sending quick updates and announcements. It's also private if you need to talk about something on the down low. However, when there are more messages than thread replies in a channel, the content can get disorganized very quickly. Also, messages are automatically deleted after a few months, which is terrible for preservation of knowledge. If there are important discussions being made in Slack, you'll have to remember to copy them somewhere else - they will be gone and there is no retrieving them.
-
-Figma comments, page names, group names, and frame names can also be used to document. However, Figma is very slow to load on computers. The documentation is not very findable in an infinite whiteboard and can get messy quickly. 
-
-GitHub has the best features for tracking history and progress. You can sort tasks in many different views, which helps team members, managers, and stakeholders see an overview of what's going on. However, its learning curve is steep. The rest of this wiki article is here to help everyone get comfortable with using this powerful tool.
--->
-<!-- 
-Link any **Google Drive** documents or **Figma** files. As of spring 2022 we're still in the process of determining best practice for our Drive's organization, so don't paste folder links - they will break.
-
-The DS team uses **Slack** to send instant messages, which has the advantage of being more private and user-friendly. But, the messages get difficult to sift through, and they disappear forever. So 
--->
-
-
-
-
-<!-- 
-
-### Glossary 
-
-_This next part is a work in progress. If you've read up to this point as part of your onboarding, you can stop here._
+<!--
 
 ### Product development terms
 
-**[product management](https://www.hotjar.com/blog/product-management)** Product management concerns defining the why, when, and what of a product. A product manager is responsible for setting a product's vision and strategy. A product manager leads cross-functional teams from a product's conception to launch.
+**[product management](https://www.hotjar.com/blog/product-management)** defining the why, when, and what of a product. A product manager is responsible for setting a product's vision and strategy. A product manager leads cross-functional teams from a product's conception to launch.
 
 **[project management](https://www.pmi.org/about/learn-about-pmi/what-is-project-management)** the practice of initiating, planning, executing, controlling, and closing the work of a team to achieve specific goals and meet specific success criteria at the specified time.
 
