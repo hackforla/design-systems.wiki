@@ -79,7 +79,7 @@ You can see a list of all labels on the [labels page](https://github.com/hackfor
 
 # Other documentation platforms 
 
-The other documentation platforms we use are, frankly, more user-friendly for beginners than GitHub is. But in terms of telling the story about your work, these platforms are **secondary** to GitHub's documentation abilities. If your work is located in one of these platforms, just make sure you talk about it in GitHub. 
+The other platforms we use are, frankly, more user-friendly for beginners than GitHub is. But in terms of documentation, these platforms are **secondary** to GitHub. If your work is located in one of these platforms, just make sure you return to GitHub to tell the story of the work.
 
 | Platform | Uses | Warnings |
 | - | - | - | 
