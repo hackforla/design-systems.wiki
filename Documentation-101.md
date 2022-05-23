@@ -6,7 +6,7 @@
 > 
 > Luckily, you’ve been taking notes on your thought process and decisions. Everyone is able to get the management up to speed on the project history, and align on the startup’s future plans.
 
-# What is documentation?
+# Documentation is about storytelling
 
 Situations like the above happen in the real world more often than you'd think, and demonstrate the consequences of no or poor documentation. For a project to succeed, it’s _not_ just about completing the work itself. The **why, what you learned, and implications** need to be explained, too. This is especially important in an environment like HfLA, where people are constantly coming and going, and acquired knowledge is easily lost.
 
