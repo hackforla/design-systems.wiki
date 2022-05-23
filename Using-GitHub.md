@@ -36,6 +36,21 @@ Each task that the team does is called an **issue**. All issues that this team h
 
 Issues can be organized and filtered in many different ways:
 
+### By project board column
+
+Issues can be organized in a **Kanban**-style project board, which just means that the board columns are:
+- not started yet
+- in progress
+- done
+
+Each issue appears as a card in the column. 
+
+Our team uses multiple project boards, since the columns can get cluttered fast. Our [main project board](https://github.com/hackforla/design-systems/projects/1) contains most of our issues, while there is a [separate board for onboarding](https://github.com/hackforla/design-systems/projects/4) and a [separate board for documentation practices](https://github.com/hackforla/design-systems/projects/7).
+
+You can access all project boards via the [Projects page](https://github.com/hackforla/design-systems/projects). If using the gray secondary navigation bar, you'll have to click `Projects` and then `Projects` again under `Projects (beta)`.
+
+(As of spring 2022, HfLA's official policy is to have new issue approval, ice box, and backlog as separate to-do columns, and blocked issues under a questions column. Due to DS team behavior and feedback we don't recommend having too many more columns than the 3 that the Kanban method originally intends. Additionally, having just 3 columns for all issues helps Github generate an accurate progress bar.)
+
 ### By milestone
 
 Think about the last to-do list you made. You might have written down a broad goal as the main “tier,” with tasks, and maybe mini-steps within those tasks:
@@ -67,21 +82,6 @@ Labels are colorful tags for issues. Since they can be very eye-catching to the 
 | question mark `?` | issues that need help or review |
 
 You can see a list of all labels on the [labels page](https://github.com/hackforla/design-systems/labels), which you can get to by clicking `Labels` on the [DS issues page](https://github.com/hackforla/design-systems/issues). Just ask first before you create or delete any labels.
-
-### By project board column
-
-Issues can be organized in a **Kanban**-style project board, which just means that the board columns are:
-- not started yet
-- in progress
-- done
-
-Each issue appears as a card in the column. 
-
-Our team uses multiple project boards, since the columns can get cluttered fast. Our [main project board](https://github.com/hackforla/design-systems/projects/1) contains most of our issues, while there is a [separate board for onboarding](https://github.com/hackforla/design-systems/projects/4) and a [separate board for documentation practices](https://github.com/hackforla/design-systems/projects/7).
-
-You can access all project boards via the [Projects page](https://github.com/hackforla/design-systems/projects). If using the gray secondary navigation bar, you'll have to click `Projects` and then `Projects` again under `Projects (beta)`.
-
-(As of spring 2022, HfLA's official policy is to have new issue approval, ice box, and backlog as separate to-do columns, and blocked issues under a questions column. Due to DS team behavior and feedback we don't recommend having too many more columns than the 3 that the Kanban method originally intends. Additionally, having just 3 columns for all issues helps Github generate an accurate progress bar.)
 
 # How you should document
 
