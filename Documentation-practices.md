@@ -10,7 +10,7 @@
 
 Situations like the above happen in the real world more often than you'd think, and demonstrate the consequences of no or poor documentation. For a project to succeed, it’s _not_ just about completing the work itself. The **why, what you learned, and implications** need to be explained, too. This is especially important in an environment like HfLA, where people are constantly coming and going, and acquired knowledge is easily lost.
 
-That's all what documentation is - it's **storytelling**. Good documentation has so many benefits:
+That's all what documentation is - it's **telling the story of the work**. Good documentation has so many benefits:
 
 - increases understanding and communication amongst current, former, and future team members
 - reduces confusion, superfluous work, wasted time, mistakes, conflict, and hurt feelings
