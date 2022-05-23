@@ -50,7 +50,7 @@ In Github, the goal is the **milestone**. The “tasks” are the issues. If the
     - Issue
         - Comments
 
-All milestones can be found on the [milestones page](https://github.com/hackforla/design-systems/milestones). You can also get to the milestones page by clicking `Milestones` from the [DS issues page](https://github.com/hackforla/design-systems/issues).
+All milestones can be found on the [milestones page](https://github.com/hackforla/design-systems/milestones), which you can get to by clicking `Milestones` from the [DS issues page](https://github.com/hackforla/design-systems/issues).
 
 (As of spring 2022, we don't recommend creating issues for "epics" - please use milestones to group tasks into larger goals.)
 
@@ -66,7 +66,7 @@ Labels are colorful tags for issues. Since they can be very eye-catching to the 
 | exclamation `!` | high priority issues |
 | question mark `?` | issues that need help or review |
 
-You can see a list of all labels on the [labels page](https://github.com/hackforla/design-systems/labels). You can get to the labels page by clicking `Labels` on the [DS issues page](https://github.com/hackforla/design-systems/issues). Just ask first before you create or delete any labels.
+You can see a list of all labels on the [labels page](https://github.com/hackforla/design-systems/labels), which you can get to by clicking `Labels` on the [DS issues page](https://github.com/hackforla/design-systems/issues). Just ask first before you create or delete any labels.
 
 ### By project board column
 
