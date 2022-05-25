@@ -11,7 +11,7 @@ The _**Design Systems**_ (DS) team is composed of researchers and designers, wor
 
 Team members' [Github accounts](https://github.com/orgs/hackforla/teams/design-system-write/members)
 
-| ROLE | CURRENT | FORMER |
+| ROLE | CURRENT | Former |
 | - | - | - |
 | **`Product Manager`** | **[Yasaman Roostaeian](https://www.linkedin.com/in/yasaman-roostaeian/)** | [Hana Stevenson](https://www.linkedin.com/in/hanastevenson) |
 | **`Researchers`** | **‡[Eric J Cunningham](https://www.linkedin.com/in/cunninghamej)** <br> **‡[Dongchen Hou](https://www.linkedin.com/in/dongchen-hou/)** <br>**[Kelene Lee](https://www.linkedin.com/in/kelenelee/)** | [Anna Knutson](https://www.linkedin.com/in/annavknutson)<br>[Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)<br> ‡[Nasim Biglari](https://www.linkedin.com/in/nasimbiglari) <br> ‡[Jeanette Renema](https://www.linkedin.com/in/jeanetterenema) <br>[Anthony Navarro-Liu](https://www.linkedin.com/in/anthony-navarro-liu/)<br>[Kashmiri Medhi](https://www.linkedin.com/in/kmedhi) |
