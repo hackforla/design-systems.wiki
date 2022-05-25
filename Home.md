@@ -8,7 +8,7 @@ The _**Design Systems**_ (DS) team is composed of researchers and designers, wor
 
 # Roster
 
-Team members' [Github accounts](https://github.com/orgs/hackforla/teams/design-system-write/members)
+[List of team's Github accounts](https://github.com/orgs/hackforla/teams/design-system-write/members)
 
 | ROLE | Current | Former |
 | - | - | - |
