@@ -19,7 +19,7 @@ Team members' [Github accounts](https://github.com/orgs/hackforla/teams/design-s
 | **`Engineering`** | | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) |
 | **`Accessibility`** | | [Ciara Salmon](https://www.linkedin.com/in/ciara-salmon/) |
 
-`†` _Asterisk denotes lead rank_
+`†` _denotes lead rank_
 
 ## Alumni Testimonials
 
