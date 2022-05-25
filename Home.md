@@ -5,7 +5,6 @@ The _**Design Systems**_ (DS) team is composed of researchers and designers, wor
 * Writing style guides on design system best practices
 * Interviewing HfLA volunteers to understand needs and pain points
 * Designing component library Figma templates 
-* GitHub heuristic evaluation for non-developer end users
 
 ## Roster
 
