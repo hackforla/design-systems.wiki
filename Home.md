@@ -1,4 +1,4 @@
-The _**Design Systems**_ (DS) team is composed of researchers and designers, working to implement a design system that can be used across the Hack for LA (HfLA) organization. 
+The _**Design Systems**_ (DS) team is composed of researchers and designers, working to help every HfLA team create their own design system for their product.
 
 **Our initiatives have included:**
 * Auditing HfLA teams' use of Figma
