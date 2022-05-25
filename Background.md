@@ -302,7 +302,7 @@ Although the structure of the interviews for all the roles were similar, the que
 * What are pain points for users that are on the projects as well as new joiners?
 
 </details>
-
+<!--
 # Role responsibilities 
 
 _This section of the wiki is still a work in progress._
@@ -432,3 +432,5 @@ With our finding, we can figure out the starter codebase for the in-house UI com
 * What is our MVP? 
 * Who is this tool for? UI/Devs/PM?
 * Are Devs happy with the existing UI component libraries, such as Material UI?
+
+-->
