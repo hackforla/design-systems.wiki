@@ -36,7 +36,7 @@ Each task that the team does is housed inside an **issue**. It's just a place wh
 
 All issues that this team has ever created will populate on the [DS issue page](https://github.com/hackforla/design-systems/issues). 
 
-<img width="900" alt="" src="https://user-images.githubusercontent.com/97491788/171457470-fc265fc1-7523-49c3-9569-f485eaf03fab.png">
+<img width="800" alt="" src="https://user-images.githubusercontent.com/97491788/171457470-fc265fc1-7523-49c3-9569-f485eaf03fab.png">
 
 We **organize and filter** issues in a few different ways:
 
@@ -70,7 +70,7 @@ In Github, the "goal" is the **milestone**. The “tasks” are the issues. If t
 
 All milestones can be found on the [milestones page](https://github.com/hackforla/design-systems/milestones), which you can get to by clicking `Milestones` from the [DS issues page](https://github.com/hackforla/design-systems/issues).
 
-<img width="900" alt="" src="https://user-images.githubusercontent.com/97491788/171459042-3e7d68bc-c3f0-47bb-9a35-969e17c1f1f4.png">
+<img width="800" alt="" src="https://user-images.githubusercontent.com/97491788/171459042-3e7d68bc-c3f0-47bb-9a35-969e17c1f1f4.png">
 
 
 (As of spring 2022, we don't recommend creating issues for "epics" - please use milestones to group tasks into larger goals.)
@@ -86,6 +86,10 @@ Labels are colorful tags for issues. Since they can be very eye-catching to the 
 | puzzle emoji `🧩-` | the product feature that an issue is working on |
 | exclamation `!` | high priority issues |
 | question mark `?` | issues that need help or review |
+
+Going back to the example of an individual issue, the sidebar contains all of the filters we talked about: 
+
+<img width="800" alt="" src="https://user-images.githubusercontent.com/97491788/171459512-ebbed1a1-3f6d-4ee5-a525-17f3bdb925ac.png">
 
 You can see a list of all labels on the [labels page](https://github.com/hackforla/design-systems/labels), which you can get to by clicking `Labels` on the [DS issues page](https://github.com/hackforla/design-systems/issues). Just ask first before you create or delete any labels.
 
