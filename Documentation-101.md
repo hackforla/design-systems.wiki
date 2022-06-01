@@ -36,7 +36,7 @@ Each task that the team does is housed inside an **issue**. It's just a place wh
 
 All issues that this team has ever created will populate on the [DS issue page](https://github.com/hackforla/design-systems/issues). 
 
-<img width="800" alt="" src="https://user-images.githubusercontent.com/97491788/171457470-fc265fc1-7523-49c3-9569-f485eaf03fab.png">
+<img width="900" alt="" src="https://user-images.githubusercontent.com/97491788/171457470-fc265fc1-7523-49c3-9569-f485eaf03fab.png">
 
 We **organize and filter** issues in a few different ways:
 
@@ -47,7 +47,7 @@ Issues can be organized in a **Kanban**-style project board, which just means th
 1. **in progress** (being completed)
 1. **done** (issue is done and closed)
 
-![Screenshot 2022-06-01 at 12-30-49 DS Team Initiatives · hackforla_design-systems](https://user-images.githubusercontent.com/97491788/171454844-a5773261-0c28-40bd-9448-dfdef72c5de4.png)
+<img width="900" alt="" src="https://user-images.githubusercontent.com/97491788/171454844-a5773261-0c28-40bd-9448-dfdef72c5de4.png">
 
 Our team uses multiple project boards, since the columns can get cluttered fast. Our [main project board](https://github.com/hackforla/design-systems/projects/1) contains most of our issues, while there is a [separate board for onboarding](https://github.com/hackforla/design-systems/projects/4) and a [separate board for documentation practices](https://github.com/hackforla/design-systems/projects/7). You can access all project boards via the [Projects page](https://github.com/hackforla/design-systems/projects). If using the gray secondary navigation bar, you'll have to click `Projects` and then `Projects` again under `Projects (beta)`.
 
@@ -70,7 +70,8 @@ In Github, the "goal" is the **milestone**. The “tasks” are the issues. If t
 
 All milestones can be found on the [milestones page](https://github.com/hackforla/design-systems/milestones), which you can get to by clicking `Milestones` from the [DS issues page](https://github.com/hackforla/design-systems/issues).
 
-![Screenshot 2022-06-01 at 12-33-34 Issues · hackforla_design-systems](https://user-images.githubusercontent.com/97491788/171455316-4b553d34-cce8-463d-87fc-8b6d6c909d82.png)
+<img width="900" alt="" src="https://user-images.githubusercontent.com/97491788/171459042-3e7d68bc-c3f0-47bb-9a35-969e17c1f1f4.png">
+
 
 (As of spring 2022, we don't recommend creating issues for "epics" - please use milestones to group tasks into larger goals.)
 
