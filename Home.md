@@ -13,7 +13,7 @@ The _**Design Systems**_ (DS) team is composed of researchers and designers, wor
 | ROLE | Current | Former |
 | - | - | - |
 | **`Product Manager`** | **[Yasaman Roostaeian](https://www.linkedin.com/in/yasaman-roostaeian/)** | [Hana Stevenson](https://www.linkedin.com/in/hanastevenson) |
-| **`Researchers`** | ‡**[Eric J Cunningham](https://www.linkedin.com/in/cunninghamej)** <br> ‡**[Dongchen Hou](https://www.linkedin.com/in/dongchen-hou/)** <br>**[Kelene Lee](https://www.linkedin.com/in/kelenelee/)** | [Anna Knutson](https://www.linkedin.com/in/annavknutson)<br>[Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)<br> ‡[Nasim Biglari](https://www.linkedin.com/in/nasimbiglari) <br> ‡[Jeanette Renema](https://www.linkedin.com/in/jeanetterenema) <br>[Anthony Navarro-Liu](https://www.linkedin.com/in/anthony-navarro-liu/)<br>[Kashmiri Medhi](https://www.linkedin.com/in/kmedhi) |
+| **`Researchers`** |‡**[Kelene Lee](https://www.linkedin.com/in/kelenelee/)**<br> **[Eric J Cunningham](https://www.linkedin.com/in/cunninghamej)** <br> **[Dongchen Hou](https://www.linkedin.com/in/dongchen-hou/)** <br> **[Leslie Cintron](https://www.linkedin.com/in/Leslie-cintron/)** <br>**[Hannah Carlan](https://www.linkedin.com/in/hannah-carlan/)** <br> | [Anna Knutson](https://www.linkedin.com/in/annavknutson)<br>[Rosalie Chung](https://www.linkedin.com/in/rosalie-chung-070117/)<br> ‡[Nasim Biglari](https://www.linkedin.com/in/nasimbiglari) <br> ‡[Jeanette Renema](https://www.linkedin.com/in/jeanetterenema) <br>[Anthony Navarro-Liu](https://www.linkedin.com/in/anthony-navarro-liu/)<br>[Kashmiri Medhi](https://www.linkedin.com/in/kmedhi) |
 | **`Designers`** | ‡**[Wataru Inoue](https://www.linkedin.com/in/wataru-inoue/)** <br>**[Tammy Trinh](https://www.linkedin.com/in/tamalatrinh/)**<br>**[Sandra Berjan](https://www.linkedin.com/in/sandraberjan2020/)** | ‡[Ryan Curtis](https://www.linkedin.com/in/ryan-curtis) <br>[Anastasia Nekrasova](https://www.linkedin.com/in/nekrasovaanastasia)<br>[Alena Yanovich](https://www.linkedin.com/in/yanovich)<br>[Bernard Adesina](https://www.linkedin.com/in/olawale-b-adesina-cdmp-739262b2)<br> ‡[Danielle Nedivi](https://www.linkedin.com/in/daniellenedivi) <br>[Anh Hoang](https://www.linkedin.com/in/anhhoang-design) |
 | **`Engineering`** | | [Qiqi Zheng](https://www.linkedin.com/in/qiqiz) |
 | **`Accessibility`** | | [Ciara Salmon](https://www.linkedin.com/in/ciara-salmon/) |
@@ -38,8 +38,8 @@ For more HfLA testimonials, check out the [wins page on HfLA's site](https://www
 
 You must complete [HfLA onboarding](https://www.hackforla.org/getting-started), be available to attend our meetings, and speak with the current PM on Slack. 
 * **All-hands** meet Mondays 5:30-6:30pm PST
-* **Researchers** meet Tuesdays 11-11:45am PST
 * **Designers** meet Tuesdays 6-7pm PST
+* **Researchers** meet Thursdays 5-6pm PST
 
 If you've done all of the above, you can [submit an onboarding issue](https://github.com/hackforla/design-systems/issues/new/choose) to begin your first tasks.
 
