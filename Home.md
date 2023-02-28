@@ -12,6 +12,7 @@ You must complete [HfLA onboarding](https://www.hackforla.org/getting-started), 
 * **All-hands** meet Mondays 5:30-6:30pm PST
 * **Designers** meet Thursdays 10:30-11:30am PST
 * **Researchers** meet Wednesdays 5-6pm PST
+* **Content Designers** meet Wednesdays 3-4pm PST
 
 If you've done all of the above, you can [submit an onboarding issue](https://github.com/hackforla/design-systems/issues/new/choose) to begin your first tasks.
 
